@@ -89,6 +89,7 @@ jobs:
           base: main
           branch: auto/crawler-crypto-headed-update
           title: 'Automated update from crypto_crawler_headed.py'
+          reviewers: yury-dubinin
           body: |
             This PR contains changes made by running `crypto_crawler_headed.py` via GitHub Actions.
 
