@@ -38,12 +38,6 @@
         },
         {
             "company": "Auterion",
-            "title": "Fullstack Web Developer",
-            "location": "Zurich, Switzerland",
-            "link": "https://auterion.com/company/careers-open-position/8891150002?gh_jid=8891150002"
-        },
-        {
-            "company": "Auterion",
             "title": "GNC Engineer",
             "location": "Arlington, Virginia",
             "link": "https://auterion.com/company/careers-open-position/8499744002?gh_jid=8499744002"
@@ -123,6 +117,12 @@
         {
             "company": "Auterion",
             "title": "Supply Chain Specialist",
+            "location": "Munich, Germany",
+            "link": "https://auterion.com/company/careers-open-position/8611867002?gh_jid=8611867002"
+        },
+        {
+            "company": "Auterion",
+            "title": "Supply Chain Specialist",
             "location": "Manassas, Virginia",
             "link": "https://auterion.com/company/careers-open-position/8644958002?gh_jid=8644958002"
         },
@@ -137,6 +137,12 @@
             "title": "Flight Control Intern",
             "location": "Zurich, Switzerland",
             "link": "https://auterion.com/company/careers-open-position/8928210002?gh_jid=8928210002"
+        },
+        {
+            "company": "Auterion",
+            "title": "GNC InternNew",
+            "location": "Munich, Germany",
+            "link": "https://auterion.com/company/careers-open-position/8963913002?gh_jid=8963913002"
         },
         {
             "company": "Auterion",
@@ -169,16 +175,10 @@
             "link": "https://auterion.com/company/careers-open-position/8655231002?gh_jid=8655231002"
         },
         {
-            "company": "Auterion",
-            "title": "Mission Coordinator",
-            "location": "Munich, Germany",
-            "link": "https://auterion.com/company/careers-open-position/8923178002?gh_jid=8923178002"
-        },
-        {
             "company": "eve.legal",
-            "title": "Director, Customer Delivery & Education",
+            "title": "Legal AI Architect",
             "location": "Remote - US",
-            "link": "https://job-boards.greenhouse.io/eve/jobs/4476951009"
+            "link": "https://job-boards.greenhouse.io/eve/jobs/4257562009"
         },
         {
             "company": "eve.legal",
@@ -218,7 +218,7 @@
         },
         {
             "company": "eve.legal",
-            "title": "Principal Technical Recruiter",
+            "title": "Staff/Principal Technical Recruiter",
             "location": "San Francisco (Hybrid)",
             "link": "https://job-boards.greenhouse.io/eve/jobs/4450208009"
         },
@@ -596,7 +596,7 @@
         },
         {
             "company": "cresta",
-            "title": "Applied Data Scientist New",
+            "title": "Applied Data Scientist",
             "location": "US (Remote)",
             "link": "https://job-boards.greenhouse.io/cresta/jobs/5486727008"
         },
@@ -854,7 +854,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Research Engineer, Beneficial DeploymentsNew",
+            "title": "Research Engineer, Beneficial Deployments",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5485188008"
         },
@@ -890,7 +890,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Research Engineer, FinetuningNew",
+            "title": "Research Engineer, Finetuning",
             "location": "San Francisco, CA | New York City, NY | Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008"
         },
@@ -1016,7 +1016,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Research Operations, External ArtifactsNew",
+            "title": "Research Operations, External Artifacts",
             "location": "Remote-Friendly, US",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490492008"
         },
@@ -1196,13 +1196,13 @@
         },
         {
             "company": "anthropic",
-            "title": "Applied AI Architect, Beneficial DeploymentNew",
+            "title": "Applied AI Architect, Beneficial Deployment",
             "location": "Bangalore, India",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
         },
         {
             "company": "anthropic",
-            "title": "Applied AI Architect, Beneficial DeploymentNew",
+            "title": "Applied AI Architect, Beneficial Deployment",
             "location": "Sydney, Australia",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008"
         },
@@ -1400,7 +1400,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Applied AI Engineer, CommercialNew",
+            "title": "Applied AI Engineer, Commercial",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008"
         },
@@ -1496,7 +1496,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Manager, Applied AI ArchitectNew",
+            "title": "Manager, Applied AI Architect",
             "location": "Seoul, South Korea",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008"
         },
@@ -1562,7 +1562,7 @@
         },
         {
             "company": "anthropic",
-            "title": "[Paris] Applied AI Architect, IndustriesNew",
+            "title": "[Paris] Applied AI Architect, Industries",
             "location": "Paris, France",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008"
         },
@@ -1724,7 +1724,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Head of Community Relations, ComputeNew",
+            "title": "Head of Community Relations, Compute",
             "location": "San Francisco, CA | New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5456315008"
         },
@@ -2246,12 +2246,6 @@
         },
         {
             "company": "anthropic",
-            "title": "Director, Revenue Accounting",
-            "location": "San Francisco, CA | Seattle, WA",
-            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008"
-        },
-        {
-            "company": "anthropic",
             "title": "Director, SOX Infrastructure",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5444583008"
@@ -2318,7 +2312,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Finance Systems Production Support LeadNew",
+            "title": "Finance Systems Production Support Lead",
             "location": "San Francisco, CA | Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5483403008"
         },
@@ -2426,7 +2420,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Commercial Counsel, GTM Strategic Alliances New",
+            "title": "Commercial Counsel, GTM Strategic Alliances",
             "location": "San Francisco, CA | New York City, NY | Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490950008"
         },
@@ -2798,12 +2792,6 @@
         },
         {
             "company": "anthropic",
-            "title": "Product Manager (Technical), Product Support Experience",
-            "location": "San Francisco, CA | New York City, NY",
-            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5415822008"
-        },
-        {
-            "company": "anthropic",
             "title": "Product Support Specialist",
             "location": "Tokyo, Japan",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5138042008"
@@ -2906,7 +2894,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Community Engagement Manager, Data Centres (Canada)New",
+            "title": "Community Engagement Manager, Data Centres (Canada)",
             "location": "Alberta, CAN | Remote-Friendly, Canada",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5486907008"
         },
@@ -3212,7 +3200,7 @@
         },
         {
             "company": "anthropic",
-            "title": "AWS Partnerships LeadNew",
+            "title": "AWS Partnerships Lead",
             "location": "London, UK",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5486656008"
         },
@@ -3344,12 +3332,6 @@
         },
         {
             "company": "anthropic",
-            "title": "Enterprise Account Executive, Enterprise Account Executive, Hedge Funds & Quantitative TradingNew",
-            "location": "London, UK",
-            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5484875008"
-        },
-        {
-            "company": "anthropic",
             "title": "Enterprise Account Executive, Federal Civilian Sales",
             "location": "Washington, DC",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5194670008"
@@ -3458,7 +3440,7 @@
         },
         {
             "company": "anthropic",
-            "title": "GTM Strategy & Operations Business PartnerNew",
+            "title": "GTM Strategy & Operations Business Partner",
             "location": "San Francisco, CA | New York City, NY | Washington, DC",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5485591008"
         },
@@ -3716,7 +3698,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Sales Director New",
+            "title": "Sales Director",
             "location": "Seoul, South Korea",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008"
         },
@@ -3776,7 +3758,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Strategic Account Executive, Financial ServicesNew",
+            "title": "Strategic Account Executive, Financial Services",
             "location": "San Francisco, CA | New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5480875008"
         },
@@ -3788,7 +3770,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Strategic Account Executive, HCLSNew",
+            "title": "Strategic Account Executive, HCLS",
             "location": "San Francisco, CA | New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5480893008"
         },
@@ -3800,7 +3782,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Strategic Account Executive, Hedge FundsNew",
+            "title": "Strategic Account Executive, Hedge Funds",
             "location": "New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490572008"
         },
@@ -3830,7 +3812,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Strategic Account Executive, TechNew",
+            "title": "Strategic Account Executive, Tech",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008"
         },
@@ -3848,7 +3830,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Strategic Pursuits Lead, DACHNew",
+            "title": "Strategic Pursuits Lead, DACH",
             "location": "Munich, Germany",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5486380008"
         },
@@ -3869,6 +3851,12 @@
             "title": "VC Partnerships Lead",
             "location": "San Francisco, CA | New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5235692008"
+        },
+        {
+            "company": "anthropic",
+            "title": "Area Lead, Data Center Security Operations (NORAM - North East)New",
+            "location": "New York City, NY",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008"
         },
         {
             "company": "anthropic",
@@ -3920,7 +3908,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Corporate Network EngineerNew",
+            "title": "Corporate Network Engineer",
             "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008"
         },
@@ -4178,7 +4166,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Engineering Manager, Privacy InfrastructureNew",
+            "title": "Engineering Manager, Privacy Infrastructure",
             "location": "San Francisco, CA | New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490122008"
         },
@@ -4196,19 +4184,19 @@
         },
         {
             "company": "anthropic",
-            "title": "Principal Engineer Capacity/ComputeNew",
+            "title": "Principal Engineer Capacity/Compute",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490974008"
         },
         {
             "company": "anthropic",
-            "title": "Principal Engineer Capacity/ComputeNew",
+            "title": "Principal Engineer Capacity/Compute",
             "location": "New York City, NY",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490976008"
         },
         {
             "company": "anthropic",
-            "title": "Principal Engineer Capacity/ComputeNew",
+            "title": "Principal Engineer Capacity/Compute",
             "location": "Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490978008"
         },
@@ -4268,7 +4256,7 @@
         },
         {
             "company": "anthropic",
-            "title": "Staff+ Software Engineer, Capacity EngineeringNew",
+            "title": "Staff+ Software Engineer, Capacity Engineering",
             "location": "San Francisco, CA | New York City, NY | Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5490979008"
         },
@@ -4628,12 +4616,6 @@
         },
         {
             "company": "hpiq",
-            "title": "Software Engineering Intern, Security Intern (Summer 2027)",
-            "location": "San Francisco, CA",
-            "link": "https://job-boards.greenhouse.io/hpiq/jobs/6116398004"
-        },
-        {
-            "company": "hpiq",
             "title": "Partnerships Lead, Emerging Products",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/hpiq/jobs/6258686004"
@@ -4736,7 +4718,7 @@
         },
         {
             "company": "invisibletech",
-            "title": "Senior IT ManagerNew",
+            "title": "Senior IT Manager",
             "location": "New York - Hybrid",
             "link": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/5041712101"
         },
@@ -4757,12 +4739,6 @@
             "title": "Enterprise Solutions Manager - Data Labs",
             "location": "London - Hybrid; New York - Hybrid; San Francisco Bay Area - Hybrid",
             "link": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4649449101"
-        },
-        {
-            "company": "invisibletech",
-            "title": "Head of Frontier AI",
-            "location": "New York - Hybrid; San Francisco Bay Area - Hybrid",
-            "link": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/5009192101"
         },
         {
             "company": "invisibletech",
@@ -4946,6 +4922,12 @@
         },
         {
             "company": "scaleai",
+            "title": "Senior Director, Solutions Architecture & Advisory, Enterprise GTMNew",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4758383005"
+        },
+        {
+            "company": "scaleai",
             "title": "Senior Frontier Agents Engineer (Applied AI)",
             "location": "San Francisco, CA",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4720478005"
@@ -5060,7 +5042,7 @@
         },
         {
             "company": "scaleai",
-            "title": "Director, Business FinanceNew",
+            "title": "Director, Business Finance",
             "location": "San Francisco, CA; New York, NY",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4757344005"
         },
@@ -5228,12 +5210,6 @@
         },
         {
             "company": "scaleai",
-            "title": "SME, Support Systems Specialist",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4684808005"
-        },
-        {
-            "company": "scaleai",
             "title": "Strategic Projects Lead, CyberNew",
             "location": "San Francisco, CA; New York, NY",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4757966005"
@@ -5243,6 +5219,12 @@
             "title": "Strategic Projects Lead, Generative AI",
             "location": "San Francisco, CA; New York, NY",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4282118005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Support Systems Specialist (Zendesk, Routing & Analytics)",
+            "location": "India",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4684808005"
         },
         {
             "company": "scaleai",
@@ -5486,7 +5468,7 @@
         },
         {
             "company": "scaleai",
-            "title": "Director & AGC, U.S. Public SectorNew",
+            "title": "Director & AGC, U.S. Public Sector",
             "location": "Washington, DC",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4757137005"
         },
@@ -5528,7 +5510,7 @@
         },
         {
             "company": "scaleai",
-            "title": "Head of EMEA PolicyNew",
+            "title": "Head of EMEA Policy",
             "location": "London, UK",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4755784005"
         },
@@ -5576,7 +5558,7 @@
         },
         {
             "company": "scaleai",
-            "title": "Account Executive, Defense Intelligence Agency (DIA)New",
+            "title": "Account Executive, Defense Intelligence Agency (DIA)",
             "location": "Washington, DC",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4756303005"
         },
@@ -6344,7 +6326,7 @@
         },
         {
             "company": "xai",
-            "title": "Lead Operations Engineer, Construction & Site Efficiency - MemphisNew",
+            "title": "Lead Operations Engineer, Construction & Site Efficiency - Memphis",
             "location": "Southaven, MS; Memphis, TN",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5303782007"
         },
@@ -6773,6 +6755,18 @@
             "title": "Analytics Engineer (X)",
             "location": "Palo Alto, CA",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5286889007"
+        },
+        {
+            "company": "xai",
+            "title": "Lead Software Engineer, X ChatNew",
+            "location": "Palo Alto, CA",
+            "link": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
+        },
+        {
+            "company": "xai",
+            "title": "Principal Software Engineer, X ChatNew",
+            "location": "Palo Alto, CA",
+            "link": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
         },
         {
             "company": "xai",
@@ -7310,7 +7304,7 @@
         },
         {
             "company": "xai",
-            "title": "Content Compliance AnalystNew",
+            "title": "Content Compliance Analyst",
             "location": "Austin, TX",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5299078007"
         },
@@ -7448,7 +7442,7 @@
         },
         {
             "company": "xai",
-            "title": "Technical Program Manager, Safety ComplianceNew",
+            "title": "Technical Program Manager, Safety Compliance",
             "location": "Palo Alto, CA",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5300875007"
         },
@@ -7523,6 +7517,12 @@
             "title": "Client Partner, Global Brands APAC",
             "location": "Singapore",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5239616007"
+        },
+        {
+            "company": "xai",
+            "title": "Executive Assistant (EMEA/MENA Sales)New",
+            "location": "London, England, UK",
+            "link": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
         },
         {
             "company": "xai",
@@ -7658,13 +7658,13 @@
         },
         {
             "company": "xai",
-            "title": "AI Tutor, Biology - TemporaryNew",
+            "title": "AI Tutor, Biology - Temporary",
             "location": "Remote, International",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5298891007"
         },
         {
             "company": "xai",
-            "title": "AI Tutor, Chemistry - TemporaryNew",
+            "title": "AI Tutor, Chemistry - Temporary",
             "location": "Remote, International",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5298892007"
         },
@@ -7682,7 +7682,7 @@
         },
         {
             "company": "xai",
-            "title": "AI Tutor, Medicine - TemporaryNew",
+            "title": "AI Tutor, Medicine - Temporary",
             "location": "Remote, International",
             "link": "https://job-boards.greenhouse.io/xai/jobs/5298893007"
         },
@@ -7856,7 +7856,7 @@
         },
         {
             "company": "machinify",
-            "title": "Client Success ManagerNew",
+            "title": "Client Success Manager",
             "location": "Remote - US",
             "link": "https://job-boards.greenhouse.io/machinifyinc/jobs/4515692009"
         },
@@ -8210,7 +8210,7 @@
         },
         {
             "company": "isomorphiclabs",
-            "title": "Clinical Trial Associate New",
+            "title": "Clinical Trial Associate",
             "location": "Cambridge, MA",
             "link": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6264261004"
         },
@@ -8360,9 +8360,9 @@
         },
         {
             "company": "isomorphiclabs",
-            "title": "Security Engineer (Corporate Security), London",
+            "title": "Senior Product Manager (Core Platforms), LondonNew",
             "location": "London",
-            "link": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6136171004"
+            "link": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6272449004"
         },
         {
             "company": "isomorphiclabs",
@@ -8402,7 +8402,7 @@
         },
         {
             "company": "isomorphiclabs",
-            "title": "Technical Program Manager (Data), LondonNew",
+            "title": "Technical Program Manager (Data), London",
             "location": "London",
             "link": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6266465004"
         },
@@ -8414,13 +8414,7 @@
         },
         {
             "company": "polyai",
-            "title": "Deployment Strategist (Must be based in U.S.)New",
-            "location": "US",
-            "link": "https://job-boards.eu.greenhouse.io/polyai/jobs/5041610101"
-        },
-        {
-            "company": "polyai",
-            "title": "Deployment Strategist (Must be in U.K.)New",
+            "title": "Deployment Strategist (Must be in U.K.)",
             "location": "UK",
             "link": "https://job-boards.eu.greenhouse.io/polyai/jobs/5041617101"
         },
@@ -8444,7 +8438,7 @@
         },
         {
             "company": "polyai",
-            "title": "Senior Content ManagerNew",
+            "title": "Senior Content Manager",
             "location": "UK",
             "link": "https://job-boards.eu.greenhouse.io/polyai/jobs/5042595101"
         },
@@ -8456,7 +8450,7 @@
         },
         {
             "company": "polyai",
-            "title": "People & Workplace CoordinatorNew",
+            "title": "People & Workplace Coordinator",
             "location": "Paddington, London",
             "link": "https://job-boards.eu.greenhouse.io/polyai/jobs/5043249101"
         },
@@ -8666,7 +8660,7 @@
         },
         {
             "company": "glean",
-            "title": "Strategic Solutions Engineer, WestNew",
+            "title": "Strategic Solutions Engineer, West",
             "location": "Mountain View, CA; San Francisco Bay Area",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005"
         },
@@ -8912,13 +8906,13 @@
         },
         {
             "company": "glean",
-            "title": "Lead Technical GTM RecruiterNew",
+            "title": "Lead Technical GTM Recruiter",
             "location": "Mountain View, CA",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756901005"
         },
         {
             "company": "glean",
-            "title": "Lead Technical GTM RecruiterNew",
+            "title": "Lead Technical GTM Recruiter",
             "location": "Nashville, TN",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756906005"
         },
@@ -8927,12 +8921,6 @@
             "title": "Office Manager",
             "location": "Mountain View, CA",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4746354005"
-        },
-        {
-            "company": "glean",
-            "title": "Procurement Analyst",
-            "location": "Bangalore, India",
-            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4734619005"
         },
         {
             "company": "glean",
@@ -8960,25 +8948,25 @@
         },
         {
             "company": "glean",
-            "title": "Sr. Technical GTM RecruiterNew",
+            "title": "Sr. Technical GTM Recruiter",
             "location": "Mountain View, CA",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756476005"
         },
         {
             "company": "glean",
-            "title": "Sr. Technical GTM RecruiterNew",
+            "title": "Sr. Technical GTM Recruiter",
             "location": "Nashville, TN",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756521005"
         },
         {
             "company": "glean",
-            "title": "Technical GTM RecruiterNew",
+            "title": "Technical GTM Recruiter",
             "location": "Mountain View, CA",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756358005"
         },
         {
             "company": "glean",
-            "title": "Technical GTM RecruiterNew",
+            "title": "Technical GTM Recruiter",
             "location": "Nashville, TN",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4756360005"
         },
@@ -9009,14 +8997,14 @@
         {
             "company": "glean",
             "title": "Principal Product Marketing Manager, Enterprise Context",
-            "location": "San Francisco, CA",
-            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4736358005"
+            "location": "Mountain View, CA; San Francisco, CA",
+            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4736348005"
         },
         {
             "company": "glean",
             "title": "Principal Product Marketing Manager, Enterprise Context",
-            "location": "Mountain View, CA; San Francisco, CA",
-            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4736348005"
+            "location": "San Francisco, CA",
+            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4736358005"
         },
         {
             "company": "glean",
@@ -9242,19 +9230,19 @@
         },
         {
             "company": "glean",
-            "title": "Enterprise Solutions Engineer, EastNew",
+            "title": "Enterprise Solutions Engineer, East",
             "location": "Remote - US",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005"
         },
         {
             "company": "glean",
-            "title": "Enterprise Solutions Engineer, TexasNew",
+            "title": "Enterprise Solutions Engineer, Texas",
             "location": "Remote - US",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005"
         },
         {
             "company": "glean",
-            "title": "Enterprise Solutions Engineer, WestNew",
+            "title": "Enterprise Solutions Engineer, West",
             "location": "San Francisco Bay Area",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4755916005"
         },
@@ -9500,12 +9488,6 @@
         },
         {
             "company": "harness.io",
-            "title": "Communications Associate",
-            "location": "San Francisco, California, US",
-            "link": "https://www.harness.io/company/jobs/apply?gh_jid=5198053007&gh_jid=5198053007"
-        },
-        {
-            "company": "harness.io",
             "title": "Content Engineer, Developer Relations",
             "location": "U.S. (Remote)",
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5198641007&gh_jid=5198641007"
@@ -9548,7 +9530,7 @@
         },
         {
             "company": "harness.io",
-            "title": "Executive Assistant - GTMNew",
+            "title": "Executive Assistant - GTM",
             "location": "New York, New York, US",
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5303481007&gh_jid=5303481007"
         },
@@ -9590,7 +9572,7 @@
         },
         {
             "company": "harness.io",
-            "title": "Senior Enterprise Account Executive, FinOps - Central New",
+            "title": "Senior Enterprise Account Executive, FinOps - Central",
             "location": "Austin, Texas, US; Chicago, Illinois, US",
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5296787007&gh_jid=5296787007"
         },
@@ -9659,6 +9641,12 @@
             "title": "Sr Enterprise Account Executive - Columbus",
             "location": "Ohio, US",
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5238127007&gh_jid=5238127007"
+        },
+        {
+            "company": "harness.io",
+            "title": "Cloud GTM Lead New",
+            "location": "San Francisco, California, US",
+            "link": "https://www.harness.io/company/jobs/apply?gh_jid=5308898007&gh_jid=5308898007"
         },
         {
             "company": "harness.io",
@@ -9763,48 +9751,6 @@
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5283105007&gh_jid=5283105007"
         },
         {
-            "company": "aperaai",
-            "title": "Field Application Engineer",
-            "location": "Germany",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5200091007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Mechatronics Engineer \u2013 Robotics & Grasping",
-            "location": "Vancouver",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5278763007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Software Development Engineer \u2013 Platform",
-            "location": "Vancouver",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5154977007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Business Development Manager",
-            "location": "Michigan",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5280943007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Inside Sales Representative - Canada (Remote)",
-            "location": "Remote - Canada",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5256392007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Inside Sales Representative - Mexico (Remote)",
-            "location": "Mexico",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5257558007"
-        },
-        {
-            "company": "aperaai",
-            "title": "Sales Application Engineer",
-            "location": "Detroit",
-            "link": "https://job-boards.greenhouse.io/aperaaiinc/jobs/5251048007"
-        },
-        {
             "company": "vectara.com",
             "title": "Mid-level / Senior Front-end Engineer (Pakistan)",
             "location": "Pakistan",
@@ -9839,12 +9785,6 @@
             "title": "Staff Applied AI Engineer",
             "location": "Remote",
             "link": "https://job-boards.greenhouse.io/stackblitz/jobs/4111216009"
-        },
-        {
-            "company": "stackblitz",
-            "title": "Head of Finance",
-            "location": "Remote",
-            "link": "https://job-boards.greenhouse.io/stackblitz/jobs/4016046009"
         },
         {
             "company": "stackblitz",
@@ -10112,12 +10052,6 @@
         },
         {
             "company": "snorkelai",
-            "title": "Communications Manager",
-            "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
-            "link": "https://job-boards.greenhouse.io/snorkelai/jobs/6192360004"
-        },
-        {
-            "company": "snorkelai",
             "title": "Head of Growth - AI Network",
             "location": "San Francisco, CA (Hybrid)",
             "link": "https://job-boards.greenhouse.io/snorkelai/jobs/6211057004"
@@ -10235,6 +10169,18 @@
             "title": "AI Technology PhD Research Internship",
             "location": "Bristol, UK; Cambridge, UK; London, UK",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8894738002"
+        },
+        {
+            "company": "graphcore.io",
+            "title": "Staff Research EngineerNew",
+            "location": "Bristol, UK; Cambridge, UK; London, UK",
+            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002"
+        },
+        {
+            "company": "graphcore.io",
+            "title": "Staff Research ScientistNew",
+            "location": "Bristol, UK; Cambridge, UK; London, UK",
+            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002"
         },
         {
             "company": "graphcore.io",
@@ -10688,12 +10634,6 @@
         },
         {
             "company": "graphcore.io",
-            "title": "Senior Software Engineer - AI Compute Libraries",
-            "location": "Bristol, UK",
-            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8923311002"
-        },
-        {
-            "company": "graphcore.io",
             "title": "Staff Software Engineer - AI Compute Libraries & Performance",
             "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8551935002"
@@ -10715,12 +10655,6 @@
             "title": "Graduate Software Engineer, Frameworks 2027",
             "location": "Bristol, UK",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8894466002"
-        },
-        {
-            "company": "graphcore.io",
-            "title": "Software Engineer - Triton",
-            "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
-            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8466438002"
         },
         {
             "company": "graphcore.io",
@@ -10916,21 +10850,21 @@
         },
         {
             "company": "graphcore.io",
-            "title": "Senior System Software Engineer - multiple vacancies",
-            "location": "Bengaluru, India",
-            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8632472002"
-        },
-        {
-            "company": "graphcore.io",
-            "title": "Software Engineer",
-            "location": "Bristol, UK; Cambridge, UK",
+            "title": "Senior Software Engineer",
+            "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8646993002"
         },
         {
             "company": "graphcore.io",
-            "title": "Software Engineer",
+            "title": "Senior Software Engineer",
             "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8911260002"
+        },
+        {
+            "company": "graphcore.io",
+            "title": "Senior System Software Engineer - multiple vacancies",
+            "location": "Bengaluru, India",
+            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8632472002"
         },
         {
             "company": "graphcore.io",
@@ -11096,7 +11030,7 @@
         },
         {
             "company": "graphcore.io",
-            "title": "AI Platform ArchitectNew",
+            "title": "AI Platform Architect",
             "location": "Austin, Texas, US",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8949698002"
         },
@@ -11213,18 +11147,6 @@
             "title": "Staff AI Performance Engineer",
             "location": "Milpitas, California, US",
             "link": "https://job-boards.greenhouse.io/graphcore/jobs/8870461002"
-        },
-        {
-            "company": "graphcore.io",
-            "title": "Senior Systems Engineer - Commissioning and Characterisation",
-            "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
-            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8533897002"
-        },
-        {
-            "company": "graphcore.io",
-            "title": "Senior Systems Engineer - Commissioning and Characterisation",
-            "location": "Bristol, UK; London, UK",
-            "link": "https://job-boards.greenhouse.io/graphcore/jobs/8533904002"
         },
         {
             "company": "graphcore.io",
@@ -11414,21 +11336,9 @@
         },
         {
             "company": "Box",
-            "title": "Software Fullstack Engineer III, Metadata Experiences",
-            "location": "Warsaw, Poland",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8334934"
-        },
-        {
-            "company": "Box",
             "title": "Senior Engineering Business Operations Manager, EBOS",
             "location": "Warsaw, Poland",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/7649781"
-        },
-        {
-            "company": "Box",
-            "title": "Senior Software Engineer, Admin Experiences",
-            "location": "Warsaw, Poland",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8258842"
         },
         {
             "company": "Box",
@@ -11456,15 +11366,9 @@
         },
         {
             "company": "Box",
-            "title": "Machine Learning Engineer III, Shield",
-            "location": "Redwood City, CA",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8288896"
-        },
-        {
-            "company": "Box",
-            "title": "Senior Machine Learning Engineer, ShieldNew",
-            "location": "Redwood City, CA, US",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8403469"
+            "title": "Senior Software Engineer, Admin Experiences",
+            "location": "Warsaw, Poland",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8258842"
         },
         {
             "company": "Box",
@@ -11480,12 +11384,6 @@
         },
         {
             "company": "Box",
-            "title": "Machine Learning Engineer III, Metadata Extraction",
-            "location": "Wroc\u0142aw, Poland",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8133215"
-        },
-        {
-            "company": "Box",
             "title": "Senior Software Engineer, Content Creation",
             "location": "Warsaw, Poland",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8284709"
@@ -11495,12 +11393,6 @@
             "title": "Senior Software Engineer, Desktop",
             "location": "Warsaw, Poland",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8147792"
-        },
-        {
-            "company": "Box",
-            "title": "Senior Software Engineer, Partner Integrations",
-            "location": "Warsaw, Poland",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8147790"
         },
         {
             "company": "Box",
@@ -11762,9 +11654,9 @@
         },
         {
             "company": "Box",
-            "title": "Associate Technical Support Engineer",
-            "location": "Tokyo, Japan",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8050545"
+            "title": "Product Support, Placement Student",
+            "location": "London",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8226113"
         },
         {
             "company": "Box",
@@ -11780,6 +11672,12 @@
         },
         {
             "company": "Box",
+            "title": "Technical Support Engineer",
+            "location": "Tokyo, Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8050545"
+        },
+        {
+            "company": "Box",
             "title": "Field Marketing ManagerNew",
             "location": "Japan",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8357811"
@@ -11789,18 +11687,6 @@
             "title": "IC Director, Automotive Industry",
             "location": "Tokyo, Japan",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8351631"
-        },
-        {
-            "company": "Box",
-            "title": "GTM Operations Manager, Lead Operations",
-            "location": "Redwood City, CA, US, San Francisco, CA, US",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8268267"
-        },
-        {
-            "company": "Box",
-            "title": "GTM Operations Manager, Lead Operations",
-            "location": "New York, NY, US",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8278436"
         },
         {
             "company": "Box",
@@ -11816,9 +11702,9 @@
         },
         {
             "company": "Box",
-            "title": "Outbound Business Representative (Inside Sales)",
-            "location": "Tokyo, Japan",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8157987"
+            "title": "Sales Development Representative, Placement Student",
+            "location": "London",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8226111"
         },
         {
             "company": "Box",
@@ -11834,7 +11720,7 @@
         },
         {
             "company": "Box",
-            "title": "Director, Enterprise Sales, Life SciencesNew",
+            "title": "Director, Enterprise Sales, Life Sciences",
             "location": "New York, NY, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397814"
         },
@@ -11846,7 +11732,13 @@
         },
         {
             "company": "Box",
-            "title": "Enterprise Account Executive, Federal CivilianNew",
+            "title": "Enterprise Account ExecutiveNew",
+            "location": "Remote",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8420576"
+        },
+        {
+            "company": "Box",
+            "title": "Enterprise Account Executive, Federal Civilian",
             "location": "Washington D.C.",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397816"
         },
@@ -11858,9 +11750,15 @@
         },
         {
             "company": "Box",
-            "title": "Enterprise Account Executive (Osaka)",
+            "title": "Enterprise Account Executive (Osaka)New",
             "location": "Japan",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8241782"
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8157985"
+        },
+        {
+            "company": "Box",
+            "title": "Enterprise Account Executive (Public Sector) New",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8248502"
         },
         {
             "company": "Box",
@@ -11870,15 +11768,15 @@
         },
         {
             "company": "Box",
-            "title": "Large Enterprise Account Executive, Financial Services (New York, NY)",
+            "title": "Large Enterprise Account ExecutiveNew",
             "location": "New York, NY, US",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/7960383"
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8394016"
         },
         {
             "company": "Box",
-            "title": "Mid Market Account Executive",
-            "location": "Japan",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8163413"
+            "title": "Large Enterprise Account Executive, Financial Services (New York, NY)",
+            "location": "New York, NY, US",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/7960383"
         },
         {
             "company": "Box",
@@ -11906,19 +11804,19 @@
         },
         {
             "company": "Box",
-            "title": "Mid-Market Account ExecutiveNew",
+            "title": "Mid-Market Account Executive",
             "location": "Chicago, Illinois, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397848"
         },
         {
             "company": "Box",
-            "title": "Mid-Market Account ExecutiveNew",
+            "title": "Mid-Market Account Executive",
             "location": "San Francisco, CA, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397812"
         },
         {
             "company": "Box",
-            "title": "Mid-Market Account ExecutiveNew",
+            "title": "Mid-Market Account Executive",
             "location": "New York, NY, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397842"
         },
@@ -11936,7 +11834,7 @@
         },
         {
             "company": "Box",
-            "title": "Commercial Account ExecutiveNew",
+            "title": "Commercial Account Executive",
             "location": "Chicago, Illinois, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397830"
         },
@@ -11948,7 +11846,7 @@
         },
         {
             "company": "Box",
-            "title": "Enterprise Account ExecutiveNew",
+            "title": "Enterprise Account Executive",
             "location": "Chicago, Illinois, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8403047"
         },
@@ -11966,7 +11864,7 @@
         },
         {
             "company": "Box",
-            "title": "Enterprise Account ExecutiveNew",
+            "title": "Enterprise Account Executive",
             "location": "New York, NY, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8387844"
         },
@@ -11993,18 +11891,6 @@
             "title": "Large Enterprise Account Executive (Los Angeles, CA)",
             "location": "Los Angeles, California, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8372354"
-        },
-        {
-            "company": "Box",
-            "title": "Large Enterprise Account Executive (San Francisco, CA)",
-            "location": "San Francisco, CA, US",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8387848"
-        },
-        {
-            "company": "Box",
-            "title": "Large Enterprise Account Executive (Seattle, WA)",
-            "location": "Seattle, WA",
-            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8155399"
         },
         {
             "company": "Box",
@@ -12080,6 +11966,12 @@
         },
         {
             "company": "Box",
+            "title": "Partner Sales, Placement Student",
+            "location": "London",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8226115"
+        },
+        {
+            "company": "Box",
             "title": "Senior Partner Account Manager",
             "location": "Japan",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8195344"
@@ -12116,7 +12008,7 @@
         },
         {
             "company": "Box",
-            "title": "Senior Team Manager, Mid-Market SalesNew",
+            "title": "Senior Team Manager, Mid-Market Sales",
             "location": "Chicago, Illinois, US or Austin, Texas, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397142"
         },
@@ -12128,7 +12020,7 @@
         },
         {
             "company": "Box",
-            "title": "Team Manager, Commercial SalesNew",
+            "title": "Team Manager, Commercial Sales",
             "location": "Austin, Texas, US, Chicago, Illinois, US or San Francisco, CA, US",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397838"
         },
@@ -12500,12 +12392,6 @@
         },
         {
             "company": "Firmus.co",
-            "title": "Project Manager - FIFO to Tasmania",
-            "location": "Sydney, New South Wales, Australia",
-            "link": "https://job-boards.greenhouse.io/firmus/jobs/5460680008"
-        },
-        {
-            "company": "Firmus.co",
             "title": "Senior Mechanical Engineer",
             "location": "Singapore",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5069555008"
@@ -12545,6 +12431,12 @@
             "title": "Technical Lead, AI Cluster Commissioning",
             "location": "Batam, Riau Islands, Indonesia",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5435935008"
+        },
+        {
+            "company": "Firmus.co",
+            "title": "Development Manager, Site OriginationNew",
+            "location": "Sydney, New South Wales, Australia",
+            "link": "https://job-boards.greenhouse.io/firmus/jobs/5480938008"
         },
         {
             "company": "Firmus.co",
@@ -12590,12 +12482,6 @@
         },
         {
             "company": "Firmus.co",
-            "title": "Site Supervisor, Network & Fibre Installation",
-            "location": "Wesley Vale, Tasmania, Australia",
-            "link": "https://job-boards.greenhouse.io/firmus/jobs/5385655008"
-        },
-        {
-            "company": "Firmus.co",
             "title": "Project Systems Lead & Control, Construction & Development",
             "location": "Sydney, New South Wales, Australia",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5472075008"
@@ -12635,6 +12521,18 @@
             "title": "Principal Platform Identity Engineer",
             "location": "Melbourne, Victoria, Australia",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5429671008"
+        },
+        {
+            "company": "Firmus.co",
+            "title": "Senior Kubernetes Platform Engineer",
+            "location": "Sydney, New South Wales, Australia",
+            "link": "https://job-boards.greenhouse.io/firmus/jobs/5429673008"
+        },
+        {
+            "company": "Firmus.co",
+            "title": "Senior Kubernetes Platform Engineer",
+            "location": "Singapore",
+            "link": "https://job-boards.greenhouse.io/firmus/jobs/5453599008"
         },
         {
             "company": "Firmus.co",
@@ -12695,6 +12593,12 @@
             "title": "Site Reliability Engineer - AI Infrastructure",
             "location": "Singapore",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5469389008"
+        },
+        {
+            "company": "Firmus.co",
+            "title": "Site Supervisor, Network & Fibre Installation",
+            "location": "Wesley Vale, Tasmania, Australia",
+            "link": "https://job-boards.greenhouse.io/firmus/jobs/5385655008"
         },
         {
             "company": "Firmus.co",
@@ -12779,6 +12683,12 @@
             "title": "Senior Electrical Engineer",
             "location": "Singapore",
             "link": "https://job-boards.greenhouse.io/firmus/jobs/5464405008"
+        },
+        {
+            "company": "Firmus.co",
+            "title": "Senior Thermal EngineerNew",
+            "location": "Singapore",
+            "link": "https://job-boards.greenhouse.io/firmus/jobs/5495050008"
         },
         {
             "company": "Firmus.co",
