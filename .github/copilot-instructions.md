@@ -10,7 +10,7 @@ This repository is a Python-based web crawler designed to scrape job listings fr
   - **Output**: Returns a list of dictionaries, each containing `company`, `title`, `location`, and `link`.
 - **Data Models**:
   - `CompanyItem` (`src/company_item.py`): A dataclass defining a target company, its jobs URL, and the scraper class to use.
-- **Company Lists**: Defined in `src/company_*_list.py` (e.g., `src/company_ai_list.py`). These functions return a list of `CompanyItem` objects.
+- **Company Configuration**: `companies.json` defines companies. `src/companies.py` loads them as `CompanyItem` objects and resolves scraper names through `src/scrapers.py`.
 - **Data Storage**: Results are written to JSON files (e.g., `ai_jobs.json`, `ai_current_jobs.json`) using static methods in `ScrapeIt`.
 
 ## Development Workflow
@@ -72,12 +72,12 @@ Tests are located in the `test/` directory and use `pytest`.
     ```
 
 ### Adding a Company
-1.  Import the scraper class in the appropriate list file (e.g., `src/company_ai_list.py`).
-2.  Add a `CompanyItem` to the list:
-    ```python
-    CompanyItem('CompanyName', 'https://jobs.url', Scrapers.MY_ATS, 'https://company.url')
-    ```
-    *Note: Use `Scrapers.NAME` directly (not `.value`).*
+1.  Check `companies.json` for an existing company name or jobs URL.
+2.  Add an entry with `name`, `jobs_url`, `company_url`, `category` (`ai`, `crypto`,
+    `fintech`, or `tech`), and the registered scraper's enum name as `scraper`.
+    Set `enabled` and `headless` to `true` for new companies.
+3.  Reuse a scraper from `src/scrapers.py` when possible. For an unsupported
+    provider, create a scraper and register it in `src/scrapers.py`.
 
 ### Error Handling
 - Scrapers should be robust. If a specific company fails, the main loop in `crawler_*.py` catches the exception and continues to the next company.

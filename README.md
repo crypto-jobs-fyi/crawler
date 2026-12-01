@@ -28,12 +28,12 @@ more pages remain or pagination fails to advance.
 ## How to use?
 
 ### Local Setup
-1.  **Environment**: Python 3.12+ is recommended.
+1.  **Environment**: Python 3.12 is the CI baseline.
     ```bash
-    python3 -m venv venv
+    python3.12 -m venv venv
     source venv/bin/activate
-    pip install -r requirements.txt
-    playwright install chromium
+    python -m pip install -r requirements.txt
+    python -m playwright install chromium
     ```
 2.  **Run Crawler**:
     ```bash
@@ -98,14 +98,21 @@ Deterministic contract tests run by default. Company-specific tests that call
 external job sites are opt-in:
 
 ```bash
-pytest
-pytest --run-live
+python -m pytest
+python -m pytest --run-live
 ```
 
 Install Chromium once before running tests:
 
 ```bash
 python -m playwright install chromium
+```
+
+If the virtual environment is not activated, run tests with its interpreter
+explicitly:
+
+```bash
+venv/bin/python -m pytest
 ```
 
 

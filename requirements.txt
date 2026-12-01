@@ -1,8 +1,8 @@
 jsonschema==4.26.0
-playwright==1.63.0
+playwright==1.65.2
 pytest-playwright==0.10.0
-urllib3==2.7.0
+urllib3==2.8.0
 userpath==1.9.2
-pytest==9.1.1
-pytest-asyncio==1.4.0
-pytest-rerunfailures==15.0
+pytest==9.2.0
+pytest-asyncio==1.5.0
+pytest-rerunfailures==16.7
