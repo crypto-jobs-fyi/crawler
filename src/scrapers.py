@@ -40,6 +40,7 @@ from src.scrape_fundamental_labs import ScrapeFundamentalLabs
 from src.scrape_hightouch import ScrapeHightouch
 from src.scrape_rentec import ScrapeRentec
 from src.scrape_zcash_names import ScrapeZcashNames
+from src.scrape_ayar_labs import ScrapeAyarLabs
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -82,3 +83,4 @@ class Scrapers:
     HIGHTOUCH = ScrapeHightouch
     RENTEC = ScrapeRentec
     ZCASH_NAMES = ScrapeZcashNames
+    AYAR_LABS = ScrapeAyarLabs

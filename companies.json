@@ -3205,6 +3205,15 @@
             "headless": true
         },
         {
+            "name": "Ayar Labs",
+            "jobs_url": "https://ayarlabs.com/careers",
+            "scraper": "AYAR_LABS",
+            "company_url": "https://ayarlabs.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "pony.ai",
             "jobs_url": "https://apply.workable.com/pony-dot-ai/",
             "scraper": "WORKABLE",

@@ -27,6 +27,7 @@ jobs:
             runner: ubuntu-latest
             tests: >-
               test/test_ashbyhq_scraper.py
+              test/test_ayar_labs_scraper.py
               test/test_avara_scraper.py
               test/test_base_scraper.py
               test/test_binance_scraper.py
