@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "ai71",
+            "jobs_url": "https://job-boards.eu.greenhouse.io/ai71ai",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://ai71.ai",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Auterion",
             "jobs_url": "https://auterion.com/company/careers",
             "scraper": "GREENHOUSE",
