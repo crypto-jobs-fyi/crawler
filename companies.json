@@ -3196,6 +3196,15 @@
             "headless": true
         },
         {
+            "name": "ClickHouse",
+            "jobs_url": "https://jobs.ashbyhq.com/clickhouse",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://clickhouse.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "pony.ai",
             "jobs_url": "https://apply.workable.com/pony-dot-ai/",
             "scraper": "WORKABLE",
