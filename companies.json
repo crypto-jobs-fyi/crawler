@@ -163,6 +163,15 @@
             "headless": false
         },
         {
+            "name": "Fundingo",
+            "jobs_url": "https://jobs.ashbyhq.com/Fundingo",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.fundingo.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "trading212",
             "jobs_url": "https://jobs.ashbyhq.com/trading212",
             "scraper": "ASHBYHQ",
