@@ -37,6 +37,15 @@
             "headless": true
         },
         {
+            "name": "Startale",
+            "jobs_url": "https://job-boards.greenhouse.io/embed/job_board?for=startale",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://startale.com",
+            "category": "crypto",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "base",
             "jobs_url": "https://www.base.org/jobs",
             "scraper": "BASE",
