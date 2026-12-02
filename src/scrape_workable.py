@@ -46,6 +46,8 @@ class ScrapeWorkable(ScrapeIt):
             acceptAll[0].click()
             time.sleep(3)
         clear_filters_locator: str = 'a[data-ui="clear-filters"]'
+        job_root_locator: str = 'li[data-ui^="job"]'
+        no_jobs_locator = '//*[text()[contains(., "Sorry, no job openings at the moment.")]]'
         clear_filters: list[PlaywrightElement] = page.find_elements(By.CSS_SELECTOR, clear_filters_locator)
         if len(clear_filters) > 0:
             self.log_info(
@@ -54,11 +56,19 @@ class ScrapeWorkable(ScrapeIt):
                 web_page=web_page,
             )
             page.execute_script("arguments[0].click();", clear_filters[0])
+            PlaywrightWait(page, 20).until(
+                lambda current_page: (
+                    current_page.find_elements(By.CSS_SELECTOR, job_root_locator)
+                    or any(
+                        element.is_displayed()
+                        for element in current_page.find_elements(By.XPATH, no_jobs_locator)
+                    )
+                )
+            )
         page.implicitly_wait(15)
         wait: PlaywrightWait = PlaywrightWait(page, 10)
         result: list = []
         show_more_locator: str = 'button[data-ui="load-more-button"]'
-        job_root_locator: str = 'li[data-ui^="job"]'
         show_more_buttons: list[PlaywrightElement] = page.find_elements(By.CSS_SELECTOR, show_more_locator)
         if len(show_more_buttons) > 0:
             self.log_info(
@@ -82,11 +92,15 @@ class ScrapeWorkable(ScrapeIt):
             link_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, 'a')
             remote_elem: list[PlaywrightElement] = elem.find_elements(By.CSS_SELECTOR, '[data-ui="job-remote"]')
             job_name_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, '[data-ui="job-title"],[data-id="job-item"]')
-            location_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, 'span[data-ui="job-location"],span[data-ui="job-workplace"]')
+            location_elements: list[PlaywrightElement] = elem.find_elements(By.CSS_SELECTOR, '[data-ui="job-location"]')
+            workplace_elements: list[PlaywrightElement] = elem.find_elements(By.CSS_SELECTOR, '[data-ui="job-workplace"]')
+            location_elem: PlaywrightElement = location_elements[0] if location_elements else elem.find_element(By.CSS_SELECTOR, '[data-ui="job-workplace"]')
             job_url: str = link_elem.get_attribute('href')
             job_name: str = job_name_elem.text
-            location: str = location_elem.text
-            if len(remote_elem) > 0:
+            location: str = location_elem.text.replace('\n', ', ')
+            if len(remote_elem) > 0 or (
+                location_elements and workplace_elements and 'remote' in workplace_elements[0].text.lower()
+            ):
                 location = location + ' REMOTE'
             job: dict = {
                 "company": company,
