@@ -1,6 +1,12 @@
+import logging
+from urllib.parse import quote
+
 import pytest
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+
 from src.scrape_ashbyhq import ScrapeAshbyhq
 from src.company_item import CompanyItem
+from src.playwright_adapter import PlaywrightPageAdapter
 from src.scrapers import Scrapers
 
 
@@ -44,3 +50,58 @@ def test_ashbyhq_scraper_nethermind(page_adapter, scraper, company):
         
         # Verify link contains ashbyhq
         assert "ashbyhq.com" in job["link"], "Job link should be from AshbyHQ"
+
+
+class DisappearingAshbyPage(PlaywrightPageAdapter):
+    def __init__(self, page, missing_index):
+        super().__init__(page)
+        self.missing_index = missing_index
+
+    def implicitly_wait(self, seconds):
+        super().implicitly_wait(0.1)
+
+    def find_elements(self, by, value):
+        elements = super().find_elements(by, value)
+        if value == ScrapeAshbyhq._job_locator and elements:
+            self._page.locator(value).nth(self.missing_index).evaluate(
+                "(element) => element.remove()"
+            )
+        return elements
+
+
+def ashby_page_url(job_count):
+    cards = "".join(
+        f'<a href="https://jobs.ashbyhq.com/example/{index}">'
+        f'<h3 class="ashby-job-posting-brief-title">Job {index}</h3>'
+        '<div class="details_test"><p>Engineering • London • Full time</p></div>'
+        '</a>'
+        for index in range(job_count)
+    )
+    return "data:text/html;charset=utf-8," + quote(cards)
+
+
+def test_ashby_returns_extracted_jobs_after_listing_timeout(page, caplog):
+    adapter = DisappearingAshbyPage(page, missing_index=1)
+    with caplog.at_level(logging.WARNING):
+        jobs = ScrapeAshbyhq().getJobs(adapter, ashby_page_url(2), "example")
+
+    assert jobs == [{
+        "company": "example",
+        "title": "Job 0",
+        "location": "London",
+        "link": "https://jobs.ashbyhq.com/example/0",
+    }]
+    assert any(record.levelno == logging.WARNING and record.jobs_scraped == 1 for record in caplog.records)
+
+
+def test_ashby_propagates_timeout_when_no_job_was_extracted(page):
+    adapter = DisappearingAshbyPage(page, missing_index=0)
+    with pytest.raises(PlaywrightTimeoutError):
+        ScrapeAshbyhq().getJobs(adapter, ashby_page_url(1), "example")
+
+
+def test_ashby_uipath_live(page_adapter):
+    jobs = ScrapeAshbyhq().getJobs(page_adapter, "https://jobs.ashbyhq.com/uipath", "uipath")
+    assert jobs
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == "uipath" and all(job.values()) for job in jobs)

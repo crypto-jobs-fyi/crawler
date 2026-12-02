@@ -1,3 +1,5 @@
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+
 from src.playwright_adapter import By, PlaywrightConditions as EC
 from src.playwright_adapter import PlaywrightPageAdapter, PlaywrightWait
 from src.playwright_adapter import PlaywrightElement
@@ -51,12 +53,25 @@ class ScrapeAshbyhq(ScrapeIt):
         job_location_locator: str = 'div[class*="details_"] p'
         result: list = []
         for elem in group_elements:
-            link_elem: PlaywrightElement = elem
-            job_name_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, 'h3')
-            location_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, job_location_locator)
-            job_url: str = link_elem.get_attribute('href') or ''
-            job_name: str = job_name_elem.text
-            location: str = location_elem.text
+            try:
+                link_elem: PlaywrightElement = elem
+                job_name_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, 'h3')
+                location_elem: PlaywrightElement = elem.find_element(By.CSS_SELECTOR, job_location_locator)
+                job_url: str = link_elem.get_attribute('href') or ''
+                job_name: str = job_name_elem.text
+                location: str = location_elem.text
+            except PlaywrightTimeoutError as exc:
+                if not result:
+                    raise
+                self.log_warning(
+                    "Ashby job extraction timed out; returning jobs collected so far",
+                    company=company,
+                    web_page=web_page,
+                    jobs_found=len(group_elements),
+                    jobs_scraped=len(result),
+                    error=str(exc),
+                )
+                break
             cleaned_location: str = location.replace('\n', ', ')
             job: dict = {
                 "company": company,
