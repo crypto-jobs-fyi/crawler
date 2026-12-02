@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "DeepL",
+            "jobs_url": "https://jobs.ashbyhq.com/DeepL",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.deepl.com",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "ai71",
             "jobs_url": "https://job-boards.eu.greenhouse.io/ai71ai",
             "scraper": "GREENHOUSE",
