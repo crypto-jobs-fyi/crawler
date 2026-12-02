@@ -61,6 +61,7 @@ jobs:
             tests: >-
               test/test_robinhood_scraper.py
               test/test_smartrecruiters_scraper.py
+              test/test_spacex_scraper.py
               test/test_workable_scraper.py
               test/test_world.py
               test/test_cursor_scraper.py

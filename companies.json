@@ -2035,10 +2035,10 @@
             "headless": true
         },
         {
-            "name": "xai",
-            "jobs_url": "https://job-boards.greenhouse.io/xai",
-            "scraper": "GREENHOUSE",
-            "company_url": "https://x.ai",
+            "name": "SpaceXSI",
+            "jobs_url": "https://www.spacex.com/careers/jobs?programs=SpaceXSI",
+            "scraper": "SPACEX",
+            "company_url": "https://www.spacex.com",
             "category": "ai",
             "enabled": true,
             "headless": true
@@ -2084,15 +2084,6 @@
             "jobs_url": "https://helsing.ai/jobs",
             "scraper": "HELSING",
             "company_url": "https://helsing.ai",
-            "category": "ai",
-            "enabled": true,
-            "headless": true
-        },
-        {
-            "name": "cursor",
-            "jobs_url": "https://cursor.com/careers",
-            "scraper": "CURSOR",
-            "company_url": "https://cursor.com",
             "category": "ai",
             "enabled": true,
             "headless": true
