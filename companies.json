@@ -3061,6 +3061,15 @@
             "headless": true
         },
         {
+            "name": "Social Discovery Group",
+            "jobs_url": "https://sdg.teamtailor.com/jobs",
+            "scraper": "TEAMTAILOR",
+            "company_url": "https://socialdiscoverygroup.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "life360",
             "jobs_url": "https://job-boards.greenhouse.io/life360",
             "scraper": "GREENHOUSE",
