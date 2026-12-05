@@ -2,18 +2,6 @@
     "data": [
         {
             "company": "fireblocks",
-            "title": "Strategic Customer Success Manager",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4732733006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Technical Support Team Lead",
-            "location": "Singapore",
-            "link": "https://www.fireblocks.com/careers/positions/4730800006"
-        },
-        {
-            "company": "fireblocks",
             "title": "Senior Technical Support Engineer, Japan",
             "location": "Tokyo Prefecture, Japan",
             "link": "https://www.fireblocks.com/careers/positions/4701843006"
@@ -23,6 +11,18 @@
             "title": "Solutions Architect, AMER",
             "location": "New York; United States",
             "link": "https://www.fireblocks.com/careers/positions/4699994006"
+        },
+        {
+            "company": "fireblocks",
+            "title": "Strategic Customer Success Manager",
+            "location": "New York",
+            "link": "https://www.fireblocks.com/careers/positions/4732733006"
+        },
+        {
+            "company": "fireblocks",
+            "title": "Technical Support Team Lead",
+            "location": "Singapore",
+            "link": "https://www.fireblocks.com/careers/positions/4730800006"
         },
         {
             "company": "fireblocks",
@@ -69,14 +69,14 @@
         {
             "company": "fireblocks",
             "title": "Sales Director",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4701706006"
+            "location": "London",
+            "link": "https://www.fireblocks.com/careers/positions/4698021006"
         },
         {
             "company": "fireblocks",
             "title": "Sales Director",
-            "location": "Seoul, Seoul, South Korea",
-            "link": "https://www.fireblocks.com/careers/positions/4725948006"
+            "location": "New York",
+            "link": "https://www.fireblocks.com/careers/positions/4701706006"
         },
         {
             "company": "fireblocks",
@@ -92,6 +92,12 @@
         },
         {
             "company": "fireblocks",
+            "title": "Sales Director",
+            "location": "Seoul, Seoul, South Korea",
+            "link": "https://www.fireblocks.com/careers/positions/4725948006"
+        },
+        {
+            "company": "fireblocks",
             "title": "Sales Director, Banking",
             "location": "New York",
             "link": "https://www.fireblocks.com/careers/positions/4699618006"
@@ -104,9 +110,9 @@
         },
         {
             "company": "fireblocks",
-            "title": "Sales Director, Payments",
+            "title": "Sales Director, Enterprise",
             "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4725490006"
+            "link": "https://www.fireblocks.com/careers/positions/4691708006"
         },
         {
             "company": "fireblocks",
@@ -117,32 +123,14 @@
         {
             "company": "fireblocks",
             "title": "Sales Director, Payments",
+            "location": "New York",
+            "link": "https://www.fireblocks.com/careers/positions/4725490006"
+        },
+        {
+            "company": "fireblocks",
+            "title": "Sales Director, Payments",
             "location": "London",
             "link": "https://www.fireblocks.com/careers/positions/4722605006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Engineer",
-            "location": "Tokyo Prefecture, Japan",
-            "link": "https://www.fireblocks.com/careers/positions/4725947006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Engineer, Banking",
-            "location": "Singapore",
-            "link": "https://www.fireblocks.com/careers/positions/4727541006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Director",
-            "location": "London",
-            "link": "https://www.fireblocks.com/careers/positions/4698021006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Director, Enterprise",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4691708006"
         },
         {
             "company": "fireblocks",
@@ -164,6 +152,18 @@
         },
         {
             "company": "fireblocks",
+            "title": "Sales Engineer",
+            "location": "Tokyo Prefecture, Japan",
+            "link": "https://www.fireblocks.com/careers/positions/4725947006"
+        },
+        {
+            "company": "fireblocks",
+            "title": "Sales Engineer, Banking",
+            "location": "Singapore",
+            "link": "https://www.fireblocks.com/careers/positions/4727541006"
+        },
+        {
+            "company": "fireblocks",
             "title": "Sales Engineer, London",
             "location": "London",
             "link": "https://www.fireblocks.com/careers/positions/4726672006"
@@ -182,21 +182,9 @@
         },
         {
             "company": "fireblocks",
-            "title": "AI Security Engineer",
-            "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-            "link": "https://www.fireblocks.com/careers/positions/4713012006"
-        },
-        {
-            "company": "fireblocks",
             "title": "Director, Security Engineering",
             "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
             "link": "https://www.fireblocks.com/careers/positions/4713010006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Information Security Engineer",
-            "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-            "link": "https://www.fireblocks.com/careers/positions/4701826006"
         },
         {
             "company": "fireblocks",
@@ -206,15 +194,21 @@
         },
         {
             "company": "fireblocks",
-            "title": "SecOps Expert",
-            "location": "Singapore",
-            "link": "https://www.fireblocks.com/careers/positions/4681268006"
+            "title": "Information Security Engineer",
+            "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+            "link": "https://www.fireblocks.com/careers/positions/4701826006"
         },
         {
             "company": "fireblocks",
             "title": "SecOps Expert",
             "location": "New York",
             "link": "https://www.fireblocks.com/careers/positions/4352196006"
+        },
+        {
+            "company": "fireblocks",
+            "title": "SecOps Expert",
+            "location": "Singapore",
+            "link": "https://www.fireblocks.com/careers/positions/4681268006"
         },
         {
             "company": "fireblocks",
@@ -344,12 +338,6 @@
         },
         {
             "company": "circle",
-            "title": "Creative Lead",
-            "location": "US",
-            "link": "https://careers.circle.com/us/en/job/JR101181/Creative-Lead"
-        },
-        {
-            "company": "circle",
             "title": "Chief Operating And Trust Officer, Circle National Trust",
             "location": "US",
             "link": "https://careers.circle.com/us/en/job/JR101178/Chief-Operating-and-Trust-Officer-Circle-National-Trust"
@@ -365,12 +353,6 @@
             "title": "Developer Relations Manager",
             "location": "US",
             "link": "https://careers.circle.com/us/en/job/JR101180/Developer-Relations-Manager"
-        },
-        {
-            "company": "circle",
-            "title": "Senior Manager, Engineering - Onboarding",
-            "location": "US",
-            "link": "https://careers.circle.com/us/en/job/JR101190/Senior-Manager-Engineering-Onboarding"
         },
         {
             "company": "circle",
@@ -530,12 +512,6 @@
         },
         {
             "company": "circle",
-            "title": "Senior Site Reliability Engineer - Infra Ops",
-            "location": "US",
-            "link": "https://careers.circle.com/us/en/job/JR101142/Senior-Site-Reliability-Engineer-Infra-Ops"
-        },
-        {
-            "company": "circle",
             "title": "Senior Analyst, KYC Operations",
             "location": "undefined:\nIndia",
             "link": "https://careers.circle.com/us/en/job/JR101016/Senior-Analyst-KYC-Operations"
@@ -572,9 +548,15 @@
         },
         {
             "company": "circle",
-            "title": "VP, Global Head Of Product Security And Risk",
+            "title": "Senior Counsel, Commercial Enablement",
             "location": "US",
-            "link": "https://careers.circle.com/us/en/job/JR100878/VP-Global-Head-of-Product-Security-and-Risk"
+            "link": "https://careers.circle.com/us/en/job/JR101229/Senior-Counsel-Commercial-Enablement"
+        },
+        {
+            "company": "circle",
+            "title": "Director, Web And Digital Experiences",
+            "location": "US",
+            "link": "https://careers.circle.com/us/en/job/JR101236/Director-Web-and-Digital-Experiences"
         },
         {
             "company": "binance",
@@ -627,14 +609,14 @@
         {
             "company": "binance",
             "title": "Pioneer Talent Program - Applied Data Scientist",
-            "location": "Hong Kong; Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5002575101"
+            "location": "Hong Kong; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5002729101"
         },
         {
             "company": "binance",
             "title": "Pioneer Talent Program - Applied Data Scientist",
-            "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002729101"
+            "location": "Hong Kong; Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5002575101"
         },
         {
             "company": "binance",
@@ -656,12 +638,6 @@
         },
         {
             "company": "binance",
-            "title": "Senior Android Developer - Cryptographic",
-            "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002707101"
-        },
-        {
-            "company": "binance",
             "title": "AI Engineer \uff08internal tool)",
             "location": "Hong Kong; Singapore",
             "link": "https://www.binance.com/en/careers/job?id=5041060101"
@@ -674,20 +650,20 @@
         },
         {
             "company": "binance",
+            "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
+            "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5041039101"
+        },
+        {
+            "company": "binance",
             "title": "Senior Infrastructure Security Engineer(DevSecOps) - APAC Remote",
             "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5041041101"
         },
         {
             "company": "binance",
-            "title": "Senior Software Engineer, Developer Platform",
-            "location": "Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5041039101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior Software Engineer \u2013 Platform & Supply Chain Security",
-            "location": "Singapore",
+            "title": "Senior Software Engineer (Security) \u2013 Platform & Supply Chain Security (Fully Remote)",
+            "location": "Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5048967101"
         },
         {
@@ -758,12 +734,6 @@
         },
         {
             "company": "binance",
-            "title": "Senior iOS Engineer, Futures",
-            "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002723101"
-        },
-        {
-            "company": "binance",
             "title": "Backend Engineer (Java) - KYB Tech",
             "location": "Hong Kong; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5008234101"
@@ -800,18 +770,6 @@
         },
         {
             "company": "binance",
-            "title": "Full Stack Engineer - Recommendation Engine (APAC Remote)",
-            "location": "Hong Kong; Japan; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5025783101"
-        },
-        {
-            "company": "binance",
-            "title": "Security Architect",
-            "location": "Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5040021101"
-        },
-        {
-            "company": "binance",
             "title": "Incident Manager",
             "location": "Finland; Hong Kong; Singapore; Taiwan; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5036434101"
@@ -839,6 +797,30 @@
             "title": "TechOps Engineer",
             "location": "Hong Kong; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5041062101"
+        },
+        {
+            "company": "binance",
+            "title": "Security Architect",
+            "location": "Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5040021101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Security Architect - SPIFFE / SPIRE",
+            "location": "Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5049681101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Android Developer - Cryptographic",
+            "location": "Hong Kong; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5002707101"
+        },
+        {
+            "company": "binance",
+            "title": "AI Evaluation Product Manager",
+            "location": "Hong Kong",
+            "link": "https://www.binance.com/en/careers/job?id=5056195101"
         },
         {
             "company": "binance",
@@ -938,12 +920,6 @@
         },
         {
             "company": "binance",
-            "title": "Senior Cloud AI Engineer (Legal Product)",
-            "location": "Argentina",
-            "link": "https://www.binance.com/en/careers/job?id=5002232101"
-        },
-        {
-            "company": "binance",
             "title": "Software Engineer - Blockchain Security (Full-stack)",
             "location": "Hong Kong; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5002691101"
@@ -965,12 +941,6 @@
             "title": "MLRO - ADGM",
             "location": "United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5002479101"
-        },
-        {
-            "company": "binance",
-            "title": "Team Lead \u2014 Compliance Monitoring, Assurance & Testing (CMAT)",
-            "location": "United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5002226101"
         },
         {
             "company": "binance",
@@ -1298,21 +1268,9 @@
         },
         {
             "company": "binance",
-            "title": "Binance Accelerator Program - CRM Operations (APAC Based)",
-            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5028190101"
-        },
-        {
-            "company": "binance",
             "title": "Binance Accelerator Program - Brand KOL",
             "location": "United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5010677101"
-        },
-        {
-            "company": "binance",
-            "title": "Binance Accelerator Program - User Communications Specialist (Chinese Content)",
-            "location": "Hong Kong; Malaysia; Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5044142101"
         },
         {
             "company": "binance",
@@ -1352,7 +1310,7 @@
         },
         {
             "company": "binance",
-            "title": "Growth & Partnerships Manager - Staking Products",
+            "title": "Growth & Partnerships Manager - Earn",
             "location": "Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5002377101"
         },
@@ -1370,24 +1328,6 @@
         },
         {
             "company": "binance",
-            "title": "Binance Accelerator Program - Growth Operations (BigPay)",
-            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5033076101"
-        },
-        {
-            "company": "binance",
-            "title": "Manager, Card Business Development & Operations",
-            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002513101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior Manager, Global Card Business Development & Operations",
-            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002517101"
-        },
-        {
-            "company": "binance",
             "title": "Binance Accelerator Program- Monitorship",
             "location": "Hong Kong; Mexico; Singapore",
             "link": "https://www.binance.com/en/careers/job?id=5002421101"
@@ -1401,7 +1341,7 @@
         {
             "company": "binance",
             "title": "Case Analyst (Arabic speaker)",
-            "location": "Jordan; LATAM",
+            "location": "Jordan; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5004908101"
         },
         {
@@ -1436,12 +1376,6 @@
         },
         {
             "company": "binance",
-            "title": "Sanctions Operations Analyst (1 year contract)",
-            "location": "Argentina; Hong Kong; Singapore; United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5027208101"
-        },
-        {
-            "company": "binance",
             "title": "Senior Fraud & AML Investigation Analyst (Geofencing) \u2014 12-Month Contract",
             "location": "Australia; Hong Kong; New Zealand; Singapore; Taiwan; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5017478101"
@@ -1472,12 +1406,6 @@
         },
         {
             "company": "binance",
-            "title": "Sanctions Investigator (1 year contractor) - APAC",
-            "location": "Australia; Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5012271101"
-        },
-        {
-            "company": "binance",
             "title": "Sanctions Investigator (1 year contractor) - MENA",
             "location": "Bahrain; Kuwait; Qatar; Saudi Arabia; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5012267101"
@@ -1493,12 +1421,6 @@
             "title": "Enterprise Wide Risk Assessment (EWRA) Specialist",
             "location": "Singapore; United Arab Emirates; United Kingdom",
             "link": "https://www.binance.com/en/careers/job?id=5002277101"
-        },
-        {
-            "company": "binance",
-            "title": "Policy & Change Management Analyst - (12-Month Contract)",
-            "location": "Bahrain; India; United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5025665101"
         },
         {
             "company": "binance",
@@ -1556,12 +1478,6 @@
         },
         {
             "company": "binance",
-            "title": "Binance Accelerator Program - VIP Institutional Growth & Operations",
-            "location": "Hong Kong; Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5018739101"
-        },
-        {
-            "company": "binance",
             "title": "Binance Accelerator Program- VIP & Institutional Sales",
             "location": "United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5020282101"
@@ -1601,6 +1517,12 @@
             "title": "Senior OTC Sales Trader",
             "location": "United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5015604101"
+        },
+        {
+            "company": "binance",
+            "title": "VIP & Institutional Sales",
+            "location": "Australia",
+            "link": "https://www.binance.com/en/careers/job?id=5025499101"
         },
         {
             "company": "binance",
@@ -1652,12 +1574,6 @@
         },
         {
             "company": "binance",
-            "title": "Risk Control Analyst, ATO & Risk Strategy",
-            "location": "Australia; Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5028839101"
-        },
-        {
-            "company": "binance",
             "title": "Senior Risk Strategist, Market Manipulation (Trading Risk)",
             "location": "Australia; Hong Kong; Singapore; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5011782101"
@@ -1694,74 +1610,8 @@
         },
         {
             "company": "binance",
-            "title": "Corporate Governance Lead",
-            "location": "United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5047189101"
-        },
-        {
-            "company": "binance",
-            "title": "Legal Operations & Admin Executive - 12 months contract",
-            "location": "Hong Kong; Singapore; Taiwan; United Kingdom; Vietnam",
-            "link": "https://www.binance.com/en/careers/job?id=5002295101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior Corporate Legal Counsel",
-            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
-            "link": "https://www.binance.com/en/careers/job?id=5002547101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior Legal Operations Executive (fully remote!)",
-            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
-            "link": "https://www.binance.com/en/careers/job?id=5036566101"
-        },
-        {
-            "company": "binance",
-            "title": "Global Financial Crime/Sanctions Legal Counsel",
-            "location": "United States",
-            "link": "https://www.binance.com/en/careers/job?id=5002551101"
-        },
-        {
-            "company": "binance",
-            "title": "Investigative Attorney (1 year contract)",
-            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom; United States",
-            "link": "https://www.binance.com/en/careers/job?id=5013113101"
-        },
-        {
-            "company": "binance",
-            "title": "Product Counsel \u2013 Equities & Tokenized Securities",
-            "location": "Hong Kong; Singapore; United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5002389101"
-        },
-        {
-            "company": "binance",
-            "title": "Legal Project Manager",
-            "location": "Hong Kong; Singapore; United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5034589101"
-        },
-        {
-            "company": "binance",
-            "title": "Litigation Paralegal",
-            "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
-            "link": "https://www.binance.com/en/careers/job?id=5047354101"
-        },
-        {
-            "company": "binance",
-            "title": "Product Lead Counsel",
-            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
-            "link": "https://www.binance.com/en/careers/job?id=5002391101"
-        },
-        {
-            "company": "binance",
-            "title": "Regulatory Legal Counsel - US Monitorships",
-            "location": "Singapore; United Arab Emirates; United Kingdom; United States",
-            "link": "https://www.binance.com/en/careers/job?id=5002555101"
-        },
-        {
-            "company": "binance",
             "title": "Customer Service Representative (French & English)",
-            "location": "Portugal",
+            "location": "Portugal; Turkey",
             "link": "https://www.binance.com/en/careers/job?id=5013118101"
         },
         {
@@ -1802,12 +1652,6 @@
         },
         {
             "company": "binance",
-            "title": "KYC/KYB Analyst - Japanese Speaker",
-            "location": "Indonesia; Japan; Malaysia; Philippines; Vietnam",
-            "link": "https://www.binance.com/en/careers/job?id=5002335101"
-        },
-        {
-            "company": "binance",
             "title": "Finance Analyst (12 months contract)",
             "location": "Hong Kong; Singapore",
             "link": "https://www.binance.com/en/careers/job?id=5021832101"
@@ -1823,6 +1667,66 @@
             "title": "Internal Controls Specialist/ Manager (12 months Contract/ FTE)",
             "location": "Hong Kong; Singapore; United Arab Emirates",
             "link": "https://www.binance.com/en/careers/job?id=5017147101"
+        },
+        {
+            "company": "binance",
+            "title": "Global Financial Crime/Sanctions Legal Counsel",
+            "location": "United States",
+            "link": "https://www.binance.com/en/careers/job?id=5002551101"
+        },
+        {
+            "company": "binance",
+            "title": "Investigative Attorney (1 year contract)",
+            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom; United States",
+            "link": "https://www.binance.com/en/careers/job?id=5013113101"
+        },
+        {
+            "company": "binance",
+            "title": "Product Counsel \u2013 Equities & Tokenized Securities",
+            "location": "Hong Kong; Singapore; United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5002389101"
+        },
+        {
+            "company": "binance",
+            "title": "Legal Operations & Admin Executive - 12 months contract",
+            "location": "Hong Kong; Singapore; Taiwan; United Kingdom; Vietnam",
+            "link": "https://www.binance.com/en/careers/job?id=5002295101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Corporate Legal Counsel",
+            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5002547101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Legal Operations Executive (fully remote!)",
+            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5036566101"
+        },
+        {
+            "company": "binance",
+            "title": "Legal Project Manager",
+            "location": "Hong Kong; Singapore; United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5034589101"
+        },
+        {
+            "company": "binance",
+            "title": "Litigation Paralegal",
+            "location": "Hong Kong; Kazakhstan; Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5047354101"
+        },
+        {
+            "company": "binance",
+            "title": "Product Lead Counsel",
+            "location": "Hong Kong; Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5002391101"
+        },
+        {
+            "company": "binance",
+            "title": "Regulatory Legal Counsel - US Monitorships",
+            "location": "Singapore; United Arab Emirates; United Kingdom; United States",
+            "link": "https://www.binance.com/en/careers/job?id=5002555101"
         },
         {
             "company": "binance",
@@ -1856,12 +1760,6 @@
         },
         {
             "company": "binance",
-            "title": "Talent Acquisition - Tech Sourcer (6 months contract, Remote)",
-            "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002631101"
-        },
-        {
-            "company": "binance",
             "title": "Internal Audit - Investigations Specialist",
             "location": "Hong Kong; Malaysia; Singapore",
             "link": "https://www.binance.com/en/careers/job?id=5002741101"
@@ -1869,7 +1767,7 @@
         {
             "company": "binance",
             "title": "Internal Audit- Latam",
-            "location": "Argentina; Brazil; Mexico",
+            "location": "Brazil",
             "link": "https://www.binance.com/en/careers/job?id=5025779101"
         },
         {
@@ -1886,9 +1784,33 @@
         },
         {
             "company": "binance",
+            "title": "Senior Internal Auditor \u2013 QA, Methodology and Reporting Lead",
+            "location": "Hong Kong; Malaysia; Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5057004101"
+        },
+        {
+            "company": "binance",
             "title": "Join Binance's Global Talent Network",
             "location": "APAC; CIS & CEE; LATAM",
             "link": "https://www.binance.com/en/careers/job?id=5028198101"
+        },
+        {
+            "company": "binance",
+            "title": "Manager, Card Business Development & Operations",
+            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5002513101"
+        },
+        {
+            "company": "binance",
+            "title": "Payments Business Director, Africa",
+            "location": "Ghana; Kenya; South Africa",
+            "link": "https://www.binance.com/en/careers/job?id=5002655101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Manager, Global Card Business Development & Operations",
+            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5002517101"
         },
         {
             "company": "binance",
@@ -1928,15 +1850,15 @@
         },
         {
             "company": "binance",
-            "title": "Senior Product Manager, Trading & Data",
+            "title": "Senior Operations Manager, Equities - APAC Remote",
             "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5047657101"
+            "link": "https://www.binance.com/en/careers/job?id=5056744101"
         },
         {
             "company": "binance",
-            "title": "Spot Operations Specialist",
+            "title": "Senior Product Manager, Trading & Data",
             "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5005251101"
+            "link": "https://www.binance.com/en/careers/job?id=5047657101"
         },
         {
             "company": "binance",
@@ -1961,6 +1883,12 @@
             "title": "Senior Algorithmic Trader / Liquidity Researcher",
             "location": "Hong Kong; Singapore; Taiwan",
             "link": "https://www.binance.com/en/careers/job?id=5002369101"
+        },
+        {
+            "company": "binance",
+            "title": "Treasury & Clearing Specialist, Kazakhstan",
+            "location": "Kazakhstan",
+            "link": "https://www.binance.com/en/careers/job?id=5058149101"
         },
         {
             "company": "plume",
@@ -2060,12 +1988,6 @@
         },
         {
             "company": "Swissquote",
-            "title": "Operations Officer \u2013 Payments and Transfers",
-            "location": "Luxembourg",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000163399099-operations-officer-payments-and-transfers"
-        },
-        {
-            "company": "Swissquote",
             "title": "Fraud Solutions Engineer",
             "location": "Switzerland Gland",
             "link": "https://jobs.smartrecruiters.com/Swissquote/744000162540779-fraud-solutions-engineer"
@@ -2090,14 +2012,14 @@
         },
         {
             "company": "Swissquote",
-            "title": "Head of Internal Audit - Director",
+            "title": "Client Service Representative (6 mois)",
             "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000148695060-head-of-internal-audit-director"
+            "link": "https://jobs.smartrecruiters.com/Swissquote/744000164839749-client-service-representative-6-mois-"
         },
         {
             "company": "Swissquote",
             "title": "Client Service Representative Intern",
-            "location": "D\u00fcbendorf Switzerland",
+            "location": "Switzerland D\u00fcbendorf",
             "link": "https://jobs.smartrecruiters.com/Swissquote/744000161230837-client-service-representative-intern-"
         },
         {
@@ -2109,26 +2031,26 @@
         {
             "company": "Swissquote",
             "title": "Customer Care Representative",
-            "location": "D\u00fcbendorf Switzerland",
+            "location": "Switzerland D\u00fcbendorf",
             "link": "https://jobs.smartrecruiters.com/Swissquote/744000153489345-customer-care-representative"
         },
         {
             "company": "Swissquote",
             "title": "Kundenberater/in Customer Care 80 % - 100 %",
-            "location": "D\u00fcbendorf Switzerland",
+            "location": "Switzerland D\u00fcbendorf",
             "link": "https://jobs.smartrecruiters.com/Swissquote/744000153489616-kundenberater-in-customer-care-80-100-"
-        },
-        {
-            "company": "Swissquote",
-            "title": "Regulatory Reporting Specialist",
-            "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000160894874-regulatory-reporting-specialist"
         },
         {
             "company": "Swissquote",
             "title": "Financial Accountant",
             "location": "Switzerland Gland",
             "link": "https://jobs.smartrecruiters.com/Swissquote/744000144750569-financial-accountant"
+        },
+        {
+            "company": "Swissquote",
+            "title": "Market Surveillance Associate",
+            "location": "Switzerland Gland",
+            "link": "https://jobs.smartrecruiters.com/Swissquote/744000165256314-market-surveillance-associate-"
         },
         {
             "company": "Swissquote",
@@ -2175,14 +2097,14 @@
         {
             "company": "ripple",
             "title": "Client Support Analyst",
-            "location": "Chicago, Illinois, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8142069/"
+            "location": "Toronto, Canada",
+            "link": "https://ripple.com/careers/all-jobs/job/8142058/"
         },
         {
             "company": "ripple",
             "title": "Client Support Analyst",
-            "location": "Toronto, Canada",
-            "link": "https://ripple.com/careers/all-jobs/job/8142058/"
+            "location": "Chicago, Illinois, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8142069/"
         },
         {
             "company": "ripple",
@@ -2205,14 +2127,14 @@
         {
             "company": "ripple",
             "title": "Principal Technical Program Manager",
-            "location": "San Francisco, CA, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7904761/"
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7904773/"
         },
         {
             "company": "ripple",
             "title": "Principal Technical Program Manager",
-            "location": "New York, NY, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7904773/"
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7904761/"
         },
         {
             "company": "ripple",
@@ -2223,26 +2145,26 @@
         {
             "company": "ripple",
             "title": "Senior Cloud Architect",
-            "location": "Sydney, New South Wales, Australia",
-            "link": "https://ripple.com/careers/all-jobs/job/8346318/"
-        },
-        {
-            "company": "ripple",
-            "title": "Senior Cloud Architect",
             "location": "Singapore",
             "link": "https://ripple.com/careers/all-jobs/job/8346319/"
         },
         {
             "company": "ripple",
             "title": "Senior Cloud Architect",
-            "location": "Singapore",
-            "link": "https://ripple.com/careers/all-jobs/job/7685310/"
+            "location": "Sydney, New South Wales, Australia",
+            "link": "https://ripple.com/careers/all-jobs/job/8346318/"
         },
         {
             "company": "ripple",
             "title": "Senior Cloud Architect",
             "location": "Sydney, New South Wales, Australia",
             "link": "https://ripple.com/careers/all-jobs/job/7685312/"
+        },
+        {
+            "company": "ripple",
+            "title": "Senior Cloud Architect",
+            "location": "Singapore",
+            "link": "https://ripple.com/careers/all-jobs/job/7685310/"
         },
         {
             "company": "ripple",
@@ -2258,6 +2180,12 @@
         },
         {
             "company": "ripple",
+            "title": "Senior Manager, Software Engineering \u2013 Payments Orchestration",
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7786549/"
+        },
+        {
+            "company": "ripple",
             "title": "Senior Security Engineer, Incident Response",
             "location": "New York, NY, US",
             "link": "https://ripple.com/careers/all-jobs/job/8240458/"
@@ -2267,6 +2195,12 @@
             "title": "Senior Security Engineer, Incident Response",
             "location": "San Francisco, CA, US",
             "link": "https://ripple.com/careers/all-jobs/job/8240446/"
+        },
+        {
+            "company": "ripple",
+            "title": "Senior Software Engineer",
+            "location": "Chicago, Illinois, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8106886/"
         },
         {
             "company": "ripple",
@@ -2288,12 +2222,6 @@
         },
         {
             "company": "ripple",
-            "title": "Senior Software Engineer",
-            "location": "Chicago, Illinois, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8106886/"
-        },
-        {
-            "company": "ripple",
             "title": "Senior Software Engineer (Full-Stack)",
             "location": "London, UK",
             "link": "https://ripple.com/careers/all-jobs/job/8180206/"
@@ -2307,14 +2235,14 @@
         {
             "company": "ripple",
             "title": "Senior Software Engineer (.NET/C#)",
-            "location": "Dublin, Ireland",
-            "link": "https://ripple.com/careers/all-jobs/job/8325879/"
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/8325881/"
         },
         {
             "company": "ripple",
             "title": "Senior Software Engineer (.NET/C#)",
-            "location": "London, UK",
-            "link": "https://ripple.com/careers/all-jobs/job/8325881/"
+            "location": "Dublin, Ireland",
+            "link": "https://ripple.com/careers/all-jobs/job/8325879/"
         },
         {
             "company": "ripple",
@@ -2330,6 +2258,12 @@
         },
         {
             "company": "ripple",
+            "title": "Senior Staff Data Scientist",
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8430397/"
+        },
+        {
+            "company": "ripple",
             "title": "Senior Staff Security Engineer, AI Security",
             "location": "San Francisco, CA, US",
             "link": "https://ripple.com/careers/all-jobs/job/7961902/"
@@ -2337,14 +2271,14 @@
         {
             "company": "ripple",
             "title": "Senior Staff Security Engineer, AI Security",
-            "location": "London, UK",
-            "link": "https://ripple.com/careers/all-jobs/job/7961910/"
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7961914/"
         },
         {
             "company": "ripple",
             "title": "Senior Staff Security Engineer, AI Security",
-            "location": "New York, NY, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7961914/"
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/7961910/"
         },
         {
             "company": "ripple",
@@ -2355,14 +2289,14 @@
         {
             "company": "ripple",
             "title": "Senior Staff Security Engineer, Product Security",
-            "location": "Chicago, Illinois, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7997267/"
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7997234/"
         },
         {
             "company": "ripple",
             "title": "Senior Staff Security Engineer, Product Security",
-            "location": "San Francisco, CA, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7997234/"
+            "location": "Chicago, Illinois, US",
+            "link": "https://ripple.com/careers/all-jobs/job/7997267/"
         },
         {
             "company": "ripple",
@@ -2375,18 +2309,6 @@
             "title": "Senior Staff Technical Program Manager, Information Security",
             "location": "San Francisco, CA, US",
             "link": "https://ripple.com/careers/all-jobs/job/8126861/"
-        },
-        {
-            "company": "ripple",
-            "title": "Staff Data Scientist",
-            "location": "San Francisco, CA, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8430385/"
-        },
-        {
-            "company": "ripple",
-            "title": "Staff Data Scientist",
-            "location": "New York, NY, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8430397/"
         },
         {
             "company": "ripple",
@@ -2438,6 +2360,18 @@
         },
         {
             "company": "ripple",
+            "title": "Director of Treasury Investments & Stablecoin",
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8443661/"
+        },
+        {
+            "company": "ripple",
+            "title": "Senior BI Analyst (12-Month Contract)",
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/8439357/"
+        },
+        {
+            "company": "ripple",
             "title": "Senior Treasury Manager - Liquidity Management",
             "location": "S\u00e3o Paulo, Brazil",
             "link": "https://ripple.com/careers/all-jobs/job/8372917/"
@@ -2457,6 +2391,12 @@
         {
             "company": "ripple",
             "title": "Treasury Manager, Global Treasury Operations",
+            "location": "Chicago, Illinois, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8267621/"
+        },
+        {
+            "company": "ripple",
+            "title": "Treasury Manager, Global Treasury Operations",
             "location": "New York, NY, US",
             "link": "https://ripple.com/careers/all-jobs/job/8267600/"
         },
@@ -2465,24 +2405,6 @@
             "title": "Treasury Manager, Global Treasury Operations",
             "location": "San Francisco, CA, US",
             "link": "https://ripple.com/careers/all-jobs/job/8267588/"
-        },
-        {
-            "company": "ripple",
-            "title": "Treasury Manager, Global Treasury Operations",
-            "location": "Chicago, Illinois, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8267621/"
-        },
-        {
-            "company": "ripple",
-            "title": "Product Operations Analyst (Customer Activations)",
-            "location": "London, UK",
-            "link": "https://ripple.com/careers/all-jobs/job/8328050/"
-        },
-        {
-            "company": "ripple",
-            "title": "Product Operations Analyst (Customer Activations)",
-            "location": "Singapore",
-            "link": "https://ripple.com/careers/all-jobs/job/8328060/"
         },
         {
             "company": "ripple",
@@ -2498,6 +2420,24 @@
         },
         {
             "company": "ripple",
+            "title": "IT Support Specialist",
+            "location": "S\u00e3o Paulo, Brazil",
+            "link": "https://ripple.com/careers/all-jobs/job/8396890/"
+        },
+        {
+            "company": "ripple",
+            "title": "Manager, IT Support",
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/8445520/"
+        },
+        {
+            "company": "ripple",
+            "title": "Corporate Counsel",
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/8020278/"
+        },
+        {
+            "company": "ripple",
             "title": "Global KYC & Due Diligence Specialist",
             "location": "London, UK",
             "link": "https://ripple.com/careers/all-jobs/job/8311620/"
@@ -2505,14 +2445,14 @@
         {
             "company": "ripple",
             "title": "Internal Audit IT Manager",
-            "location": "New York, NY, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8311707/"
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8311695/"
         },
         {
             "company": "ripple",
             "title": "Internal Audit IT Manager",
-            "location": "San Francisco, CA, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8311695/"
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8311707/"
         },
         {
             "company": "ripple",
@@ -2529,14 +2469,14 @@
         {
             "company": "ripple",
             "title": "Senior Derivative Accountant",
-            "location": "New York, NY, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8311659/"
+            "location": "Chicago, Illinois, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8311680/"
         },
         {
             "company": "ripple",
             "title": "Senior Derivative Accountant",
-            "location": "Chicago, Illinois, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8311680/"
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8311659/"
         },
         {
             "company": "ripple",
@@ -2561,6 +2501,12 @@
             "title": "Senior Field Marketing Specialist",
             "location": "S\u00e3o Paulo, Brazil",
             "link": "https://ripple.com/careers/all-jobs/job/8226863/"
+        },
+        {
+            "company": "ripple",
+            "title": "Human Resources Business Partner Manager",
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8439763/"
         },
         {
             "company": "ripple",
@@ -2630,12 +2576,6 @@
         },
         {
             "company": "ripple",
-            "title": "Senior Ecosystem Growth Manager",
-            "location": "Miami, FL, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7646347/"
-        },
-        {
-            "company": "ripple",
             "title": "Senior Staff, Developer Relations",
             "location": "New York, NY, US",
             "link": "https://ripple.com/careers/all-jobs/job/8244768/"
@@ -2675,12 +2615,6 @@
             "title": "RFP Specialist (Americas)",
             "location": "Chicago, Illinois, US",
             "link": "https://ripple.com/careers/all-jobs/job/8349630/"
-        },
-        {
-            "company": "ripple",
-            "title": "Sales Director, Large Enterprise/FIs - LatAm",
-            "location": "S\u00e3o Paulo, Brazil",
-            "link": "https://ripple.com/careers/all-jobs/job/8196325/"
         },
         {
             "company": "ripple",
@@ -2727,20 +2661,32 @@
         {
             "company": "ripple",
             "title": "Professional Services Consultant",
-            "location": "Miami, FL, US",
-            "link": "https://ripple.com/careers/all-jobs/job/8328926/"
-        },
-        {
-            "company": "ripple",
-            "title": "Professional Services Consultant",
             "location": "Chicago, Illinois, US",
             "link": "https://ripple.com/careers/all-jobs/job/8328949/"
         },
         {
             "company": "ripple",
             "title": "Professional Services Consultant",
+            "location": "Miami, FL, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8328926/"
+        },
+        {
+            "company": "ripple",
+            "title": "Professional Services Consultant",
             "location": "San Francisco, CA, US",
             "link": "https://ripple.com/careers/all-jobs/job/8328916/"
+        },
+        {
+            "company": "ripple",
+            "title": "Professional Services Consultant, Payments",
+            "location": "London, UK",
+            "link": "https://ripple.com/careers/all-jobs/job/8430463/"
+        },
+        {
+            "company": "ripple",
+            "title": "Professional Services Consultant, Payments",
+            "location": "Dublin, Ireland",
+            "link": "https://ripple.com/careers/all-jobs/job/8430461/"
         },
         {
             "company": "ripple",
@@ -2756,12 +2702,6 @@
         },
         {
             "company": "ripple",
-            "title": "Professional Services Consultant (TMS Implementation)",
-            "location": "Sydney, New South Wales, Australia",
-            "link": "https://ripple.com/careers/all-jobs/job/8286438/"
-        },
-        {
-            "company": "ripple",
             "title": "Project Manager",
             "location": "Miami, FL, US",
             "link": "https://ripple.com/careers/all-jobs/job/8329000/"
@@ -2771,6 +2711,12 @@
             "title": "Senior Manager, Professional Services",
             "location": "S\u00e3o Paulo, Brazil",
             "link": "https://ripple.com/careers/all-jobs/job/8247091/"
+        },
+        {
+            "company": "ripple",
+            "title": "Senior Manager, Professional Services",
+            "location": "Miami, FL, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8247085/"
         },
         {
             "company": "lmax",
@@ -2966,6 +2912,18 @@
         },
         {
             "company": "BitcoinSuisse",
+            "title": "(Senior) Regulatory Compliance Officer\nBratislava | Full-time employee\nDetails",
+            "location": "Bratislava | Full-time employee",
+            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/6zqpxpz310kdy42lipp1mu9udwz1qx9"
+        },
+        {
+            "company": "BitcoinSuisse",
+            "title": "Senior IT Workplace Support Engineer\nBratislava | Full-time employee\nDetails",
+            "location": "Bratislava | Full-time employee",
+            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/uxoei9uovk38wgzjcjg81vmxkvlfisy"
+        },
+        {
+            "company": "BitcoinSuisse",
             "title": "Wealth Management Delivery & Operations Manager\nBratislava | Full-time employee\nDetails",
             "location": "Bratislava | Full-time employee",
             "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/ih54iprxl5qau5x0vdpdieag43106vr"
@@ -3013,42 +2971,6 @@
             "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/rhe2gt9ypdhdk5myovr835um3sv1fnq"
         },
         {
-            "company": "BitcoinSuisse",
-            "title": "Global Event Manager (Travel Involved)\nBratislava | Full-time employee\nDetails",
-            "location": "Bratislava | Full-time employee",
-            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/91i0gvffqweqs2nz7pigncxsq28kdp2"
-        },
-        {
-            "company": "BitcoinSuisse",
-            "title": "(Senior) Legal Counsel\nBratislava | Full-time employee\nDetails",
-            "location": "Bratislava | Full-time employee",
-            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/264z6j32ne36zeb0g9ef53w9qsy9bs2"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Data Engineer",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8076827"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Product Designer (Prediction Markets)",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7811967"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Platform Engineer",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8099895"
-        },
-        {
-            "company": "gemini",
-            "title": "Staff Platform Engineer",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8186546"
-        },
-        {
             "company": "gemini",
             "title": "Product Design Intern (Winter 2027)",
             "location": "New York",
@@ -3062,21 +2984,9 @@
         },
         {
             "company": "gemini",
-            "title": "Head of Consumer and Lending Compliance",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8202118"
-        },
-        {
-            "company": "gemini",
             "title": "Lead, Technical Compliance",
             "location": "New York; Miami, Florida; Remote (USA)",
             "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8159869"
-        },
-        {
-            "company": "gemini",
-            "title": "Predictions Partnerships Marketing Lead",
-            "location": "New York",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8091954"
         },
         {
             "company": "gemini",
@@ -3098,12 +3008,6 @@
         },
         {
             "company": "gemini",
-            "title": "Product Manager, Invest / Trade",
-            "location": "New York",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8128687"
-        },
-        {
-            "company": "gemini",
             "title": "Senior Associate, Corporate Security",
             "location": "Scottsdale, Arizona",
             "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8264382"
@@ -3121,40 +3025,16 @@
             "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7905050"
         },
         {
-            "company": "gemini",
-            "title": "Principal Software Engineer, Tooling (Product)",
-            "location": "New York",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8076862"
+            "company": "worldcoin",
+            "title": "Governance, Risk & Compliance Lead",
+            "location": "Munich",
+            "link": "https://world.org/job/dc9f0b66-0443-440d-8e21-0989025088b5"
         },
         {
-            "company": "gemini",
-            "title": "Senior Software Engineer, Invest / Trade (Full Stack, React)",
-            "location": "Singapore",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8164166"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Software Engineer, Money",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8069411"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Software Engineer, Predictions (Mobile)",
-            "location": "New York; Miami, Florida; Remote (USA)",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7846814"
-        },
-        {
-            "company": "gemini",
-            "title": "Senior Software Engineer, Tooling (Product)",
-            "location": "New York",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8076853"
-        },
-        {
-            "company": "gemini",
-            "title": "Staff Software Engineer, Tooling (Product)",
-            "location": "New York",
-            "link": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8076855"
+            "company": "worldcoin",
+            "title": "Governance, Risk & Compliance Lead",
+            "location": "San Francisco",
+            "link": "https://world.org/job/b1a5b103-968c-48fb-8fd6-673909e4b086"
         },
         {
             "company": "worldcoin",
@@ -3213,31 +3093,31 @@
         {
             "company": "trojan-trading",
             "title": "UX/UI Designer",
-            "location": "Remote - European time zones, Remote - US \u2022 Remote",
+            "location": "Remote - US, Remote - European time zones \u2022 Remote",
             "link": "https://jobs.gem.com/trojan-trading/am9icG9zdDrlVxRNcQf-WW79oAiq-cUR"
         },
         {
             "company": "trojan-trading",
             "title": "Backend Engineer, EVM",
-            "location": "Remote - European time zones, Remote - US \u2022 Remote",
+            "location": "Remote - US, Remote - European time zones \u2022 Remote",
             "link": "https://jobs.gem.com/trojan-trading/am9icG9zdDqF2OEmfyinliVc9LwkR8Kg"
         },
         {
             "company": "trojan-trading",
             "title": "Principal Engineer, Frontend",
-            "location": "Remote - European time zones, Remote - US \u2022 Remote",
+            "location": "Remote - US, Remote - European time zones \u2022 Remote",
             "link": "https://jobs.gem.com/trojan-trading/am9icG9zdDrc8Flx7smfR5vXM2LbROnf"
         },
         {
             "company": "trojan-trading",
             "title": "Senior Platform Engineer",
-            "location": "Remote - European time zones, Remote - US \u2022 Remote",
+            "location": "Remote - US, Remote - European time zones \u2022 Remote",
             "link": "https://jobs.gem.com/trojan-trading/am9icG9zdDrnCZ5JL0SClfzDgeW9J_Bp"
         },
         {
             "company": "trojan-trading",
             "title": "Technical Project Manager",
-            "location": "Remote - European time zones, Remote - US \u2022 Remote",
+            "location": "Remote - US, Remote - European time zones \u2022 Remote",
             "link": "https://jobs.gem.com/trojan-trading/am9icG9zdDrT7W4vSkgg-QQ4p2UNQRBe"
         },
         {
@@ -3261,13 +3141,13 @@
         {
             "company": "crypto-finance",
             "title": "Strategy & Projects - Intern",
-            "location": "Hybrid",
+            "location": "Switzerland Z\u00fcrich Zurich",
             "link": "https://apply.workable.com/crypto-finance/j/731A52B873/"
         },
         {
             "company": "crypto-finance",
             "title": "Head of Trading",
-            "location": "On-site",
+            "location": "Switzerland Z\u00fcrich Zurich",
             "link": "https://apply.workable.com/crypto-finance/j/6D416814D7/"
         },
         {
