@@ -104,12 +104,6 @@
         },
         {
             "company": "mimicrobotics",
-            "title": "Head of Systems",
-            "location": "Z\u00fcrich \u2022 In office",
-            "link": "https://jobs.gem.com/mimicrobotics-com/am9icG9zdDoaMjNiXrKBKYPg7sgaq1Ku"
-        },
-        {
-            "company": "mimicrobotics",
             "title": "Safety & Certification Lead",
             "location": "Z\u00fcrich \u2022 In office",
             "link": "https://jobs.gem.com/mimicrobotics-com/am9icG9zdDqLBsNGMWtZHt1IkTCKlRd_"
@@ -128,6 +122,24 @@
         },
         {
             "company": "modular",
+            "title": "AI Cloud Product Manager",
+            "location": "US / Canada \u2022 Remote",
+            "link": "https://jobs.gem.com/modular/am9icG9zdDoiiTE_lRk13E16vpHmO1j0"
+        },
+        {
+            "company": "modular",
+            "title": "Director of Business Development & Operations, Modular Alliance Program",
+            "location": "Japan, Taiwan \u2022 Remote",
+            "link": "https://jobs.gem.com/modular/am9icG9zdDrQAcJU78rcg8iaUOjoaF-Q"
+        },
+        {
+            "company": "modular",
+            "title": "Director of Business Development, Modular Alliance Program",
+            "location": "Edinburgh, Europe, UK \u2022 Remote",
+            "link": "https://jobs.gem.com/modular/am9icG9zdDqTMazfWSKYCv1ZRz_kVei7"
+        },
+        {
+            "company": "modular",
             "title": "Developer Relations Engineer, MAX Inference & Serving",
             "location": "US / Canada \u2022 Remote",
             "link": "https://jobs.gem.com/modular/am9icG9zdDr8mLYVA244cbADr5tGwP5M"
@@ -137,6 +149,12 @@
             "title": "Developer Relations Engineer, Mojo",
             "location": "US / Canada \u2022 Remote",
             "link": "https://jobs.gem.com/modular/am9icG9zdDrh0mT5pan7oMp9ggvqxabV"
+        },
+        {
+            "company": "modular",
+            "title": "Inference Optimization Engineer",
+            "location": "US / Canada \u2022 Remote",
+            "link": "https://jobs.gem.com/modular/am9icG9zdDrb7o68jwVglvW4vP1xIe82"
         },
         {
             "company": "modular",
@@ -242,24 +260,6 @@
         },
         {
             "company": "modular",
-            "title": "AI Cloud Product Manager",
-            "location": "US / Canada \u2022 Remote",
-            "link": "https://jobs.gem.com/modular/am9icG9zdDoiiTE_lRk13E16vpHmO1j0"
-        },
-        {
-            "company": "modular",
-            "title": "Director of Business Development & Operations, Modular Alliance Program",
-            "location": "Japan, Taiwan \u2022 Remote",
-            "link": "https://jobs.gem.com/modular/am9icG9zdDrQAcJU78rcg8iaUOjoaF-Q"
-        },
-        {
-            "company": "modular",
-            "title": "Director of Business Development, Modular Alliance Program",
-            "location": "Edinburgh, Europe, UK \u2022 Remote",
-            "link": "https://jobs.gem.com/modular/am9icG9zdDqTMazfWSKYCv1ZRz_kVei7"
-        },
-        {
-            "company": "modular",
             "title": "Technical Program Manager, Cloud Inference",
             "location": "US / Canada \u2022 Remote",
             "link": "https://jobs.gem.com/modular/am9icG9zdDpyPDDI6sVxKImhaN8yr8HS"
@@ -356,15 +356,15 @@
         },
         {
             "company": "deepmind",
-            "title": "Research Scientist, Gemini Agent Safety Post Training, DeepMind",
-            "location": "Mountain View, CA, USA",
-            "link": "https://www.google.com/about/careers/applications/jobs/results/93464074288800454-research-scientist-gemini-agent-safety-post-training-deepmind?company=DeepMind&utm_source=deepmind&utm_medium=partner-site&src=Online/Google+Website/deepmind"
-        },
-        {
-            "company": "deepmind",
             "title": "Staff Research Engineer, Expressive Motion and Believability, DeepMind",
             "location": "San Francisco, CA, USA",
             "link": "https://www.google.com/about/careers/applications/jobs/results/114343902105739974-staff-research-engineer-expressive-motion-and-believability-deepmind?company=DeepMind&utm_source=deepmind&utm_medium=partner-site&src=Online/Google+Website/deepmind"
+        },
+        {
+            "company": "deepmind",
+            "title": "Research Scientist, Gemini Agent Safety Post Training, DeepMind",
+            "location": "Mountain View, CA, USA",
+            "link": "https://www.google.com/about/careers/applications/jobs/results/93464074288800454-research-scientist-gemini-agent-safety-post-training-deepmind?company=DeepMind&utm_source=deepmind&utm_medium=partner-site&src=Online/Google+Website/deepmind"
         },
         {
             "company": "deepmind",
@@ -401,6 +401,12 @@
             "title": "AI Deployment Manager",
             "location": "San Francisco, CA",
             "link": "https://boards.greenhouse.io/spacex/jobs/8946031002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager - Australia",
+            "location": "Australia",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946028002"
         },
         {
             "company": "SpaceXSI",
@@ -465,8 +471,38 @@
         {
             "company": "SpaceXSI",
             "title": "AI Deployment Manager, Scale",
-            "location": "Remote, United States",
+            "location": "San Francisco, CA",
             "link": "https://boards.greenhouse.io/spacex/jobs/8946036002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager, Scale",
+            "location": "Palo Alto, CA",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8974897002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager, Scale",
+            "location": "New York City, NY",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8974898002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager, Scale",
+            "location": "Seattle, WA",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8974899002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager, Scale",
+            "location": "Los Angeles, CA",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8974902002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Deployment Manager, Scale",
+            "location": "Austin, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8974905002"
         },
         {
             "company": "SpaceXSI",
@@ -814,6 +850,12 @@
             "company": "SpaceXSI",
             "title": "Forward Deployed Strategist, EMEA",
             "location": "London, England",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946154002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Forward Deployed Strategist, EMEA",
+            "location": "London, England",
             "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8957166002"
         },
         {
@@ -827,6 +869,12 @@
             "title": "Lead Security Architect",
             "location": "New York City, NY",
             "link": "https://boards.greenhouse.io/spacex/jobs/8969790002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Regional Director, AI Deployment, Federal",
+            "location": "Washington, DC",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8969650002"
         },
         {
             "company": "SpaceXSI",
@@ -896,444 +944,6 @@
         },
         {
             "company": "SpaceXSI",
-            "title": "AI Tutor, Amharic - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946175002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946463002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966487002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966491002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966495002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966497002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Applied Math - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968069002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8962902002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966672002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966674002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966678002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966680002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968071002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Biology - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968073002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8962822002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966657002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966659002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966667002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966669002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968075002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Chemistry - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968077002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946340002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966647002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966653002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966655002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968082002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Design - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968085002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Estonian - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946171002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946343002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966637002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966642002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968088002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Humanities - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968092002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Icelandic - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946173002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Irish - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946177002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Maltese - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946178002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946454002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966557002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966559002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966594002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966620002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968098002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Materials Science - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968100002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946457002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966550002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966553002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968102002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Math - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968104002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8962949002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966539002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966543002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966544002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966545002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968106002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Medicine - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968110002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Oromo - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946176002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946460002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966522002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966530002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966535002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "India",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966537002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968113002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Physics - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968115002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946337002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962992002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "Canada",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966503002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "Australia",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966504002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "Ireland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968118002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "AI Tutor, Writing - Temporary",
-            "location": "Scotland",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968120002"
-        },
-        {
-            "company": "SpaceXSI",
             "title": "Account Executive - Commercial",
             "location": "Singapore",
             "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946435002"
@@ -1385,6 +995,12 @@
             "title": "Account Executive, Geo Enterprise - Central Europe",
             "location": "Germany",
             "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8961924002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Account Executive, Geo Enterprise - Southern Europe",
+            "location": "France",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8974078002"
         },
         {
             "company": "SpaceXSI",
@@ -2093,6 +1709,12 @@
             "title": "Lead Technician, Power Generation",
             "location": "Memphis, TN",
             "link": "https://boards.greenhouse.io/spacex/jobs/8962631002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Manager, Data Center Operations",
+            "location": "Southaven, MS",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8971129002"
         },
         {
             "company": "SpaceXSI",
@@ -3182,6 +2804,60 @@
         },
         {
             "company": "SpaceXSI",
+            "title": "Global Planning Manager (SpaceXSI)",
+            "location": "Memphis, TN",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8966319002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Lead, Business Operations (SpaceXSI)",
+            "location": "Bastrop, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8975286002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Manager, Supply Chain - New Supercomputer Deployment",
+            "location": "Remote, United States",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8952112002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sourcing Manager, PCBA (Starmind)",
+            "location": "Bastrop, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8973036002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sourcing Specialist, Mechanical Hardware (Starmind)",
+            "location": "Bastrop, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8972896002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sr. Global Supply Manager",
+            "location": "Remote - TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8961432002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sr. Global Supply Manager (Compute & Network)",
+            "location": "Bastrop, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8965769002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sr. Global Supply Manager (Compute & Network)",
+            "location": "Austin, TX",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8967032002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Sr. Global Supply Manager (Compute & Network)",
+            "location": "Palo Alto, CA",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8967037002"
+        },
+        {
+            "company": "SpaceXSI",
             "title": "Barista",
             "location": "Palo Alto, CA",
             "link": "https://boards.greenhouse.io/spacex/jobs/8946317002"
@@ -3218,39 +2894,69 @@
         },
         {
             "company": "SpaceXSI",
-            "title": "Global Planning Manager (SpaceXSI)",
-            "location": "Memphis, TN",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8966319002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "Manager, Supply Chain - New Supercomputer Deployment",
+            "title": "AI Tutor, Humanities - Temporary",
             "location": "Remote, United States",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8952112002"
+            "link": "https://boards.greenhouse.io/spacex/jobs/8946343002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Sr. Global Supply Manager",
-            "location": "Remote - TX",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8961432002"
+            "title": "AI Tutor, Humanities - Temporary",
+            "location": "London, England",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966637002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Sr. Global Supply Manager (Compute & Network)",
-            "location": "Bastrop, TX",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8965769002"
+            "title": "AI Tutor, Humanities - Temporary",
+            "location": "Canada",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966642002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Sr. Global Supply Manager (Compute & Network)",
-            "location": "Austin, TX",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8967032002"
+            "title": "AI Tutor, Humanities - Temporary",
+            "location": "Australia",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Sr. Global Supply Manager (Compute & Network)",
+            "title": "AI Tutor, Humanities - Temporary",
+            "location": "Ireland",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968088002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "AI Tutor, Humanities - Temporary",
+            "location": "Scotland",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968092002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "HRBP, GTM",
+            "location": "New York City, NY",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8946333002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Recruiting Coordinator",
             "location": "Palo Alto, CA",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8967037002"
+            "link": "https://boards.greenhouse.io/spacex/jobs/8946329002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Recruiting Coordinator",
+            "location": "New York City, NY",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8975415002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Talent Sourcer",
+            "location": "Memphis, TN",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8962704002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Technical Recruiter - Memphis",
+            "location": "Memphis, TN",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8962706002"
         },
         {
             "company": "SpaceXSI",
@@ -3392,27 +3098,27 @@
         },
         {
             "company": "SpaceXSI",
-            "title": "HRBP, GTM",
-            "location": "New York City, NY",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946333002"
+            "title": "Manager, Channel & Partners",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946326002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Recruiting Coordinator",
-            "location": "Palo Alto, CA",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8946329002"
+            "title": "Partner Account Manager - Singapore",
+            "location": "Singapore",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946319002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Talent Sourcer",
-            "location": "Memphis, TN",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8962704002"
+            "title": "Regional Partner Account Manager, DACH",
+            "location": "Germany",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962898002"
         },
         {
             "company": "SpaceXSI",
-            "title": "Technical Recruiter - Memphis",
-            "location": "Memphis, TN",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8962706002"
+            "title": "Regional Partner Account Manager, UK",
+            "location": "London, England",
+            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962910002"
         },
         {
             "company": "SpaceXSI",
@@ -3494,21 +3200,9 @@
         },
         {
             "company": "SpaceXSI",
-            "title": "Regional Partner Account Manager, DACH",
-            "location": "Germany",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962898002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "Regional Partner Account Manager, UK",
-            "location": "London, England",
-            "link": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962910002"
-        },
-        {
-            "company": "SpaceXSI",
-            "title": "Lead Supplier Development Engineer (SpaceXSI)",
+            "title": "Sr. Supplier Development Engineer (SpaceXSI)",
             "location": "Bastrop, TX",
-            "link": "https://boards.greenhouse.io/spacex/jobs/8956570002"
+            "link": "https://boards.greenhouse.io/spacex/jobs/8975475002"
         },
         {
             "company": "SpaceXSI",
@@ -3933,14 +3627,14 @@
         {
             "company": "nebius",
             "title": "Associate Data Center Technician",
-            "location": "US",
-            "link": "https://careers.nebius.com/job?gh_jid=4989973101"
+            "location": "Oklahoma",
+            "link": "https://careers.nebius.com/job?gh_jid=4780568101"
         },
         {
             "company": "nebius",
             "title": "Associate Data Center Technician",
-            "location": "Oklahoma",
-            "link": "https://careers.nebius.com/job?gh_jid=4780568101"
+            "location": "US",
+            "link": "https://careers.nebius.com/job?gh_jid=4989973101"
         },
         {
             "company": "nebius",
@@ -3980,6 +3674,12 @@
         },
         {
             "company": "nebius",
+            "title": "Communications Associate",
+            "location": "US",
+            "link": "https://careers.nebius.com/job?gh_jid=5037264101"
+        },
+        {
+            "company": "nebius",
             "title": "Communications Designer, Developer Experience",
             "location": "US",
             "link": "https://careers.nebius.com/job?gh_jid=5002215101"
@@ -3998,21 +3698,15 @@
         },
         {
             "company": "nebius",
-            "title": "Compensation Lead",
-            "location": "US",
-            "link": "https://careers.nebius.com/job?gh_jid=4979587101"
-        },
-        {
-            "company": "nebius",
-            "title": "Compensation Lead",
-            "location": "Amsterdam \u00b7 Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4977840101"
-        },
-        {
-            "company": "nebius",
             "title": "Compliance Due Diligence Specialist",
             "location": "Amsterdam",
             "link": "https://careers.nebius.com/job?gh_jid=5025600101"
+        },
+        {
+            "company": "nebius",
+            "title": "Construction Project Manager",
+            "location": "Singapore",
+            "link": "https://careers.nebius.com/job?gh_jid=5042239101"
         },
         {
             "company": "nebius",
@@ -4023,14 +3717,32 @@
         {
             "company": "nebius",
             "title": "Construction Project Manager",
-            "location": "Singapore",
-            "link": "https://careers.nebius.com/job?gh_jid=5042239101"
+            "location": "B\u00e9thune, Pas-de-Calais",
+            "link": "https://careers.nebius.com/job?gh_jid=5060187101"
         },
         {
             "company": "nebius",
             "title": "Customer Marketing Content Creator Lead",
             "location": "California \u00b7 Seattle, Washington",
             "link": "https://careers.nebius.com/job?gh_jid=5027834101"
+        },
+        {
+            "company": "nebius",
+            "title": "Data Center Critical Facilities Engineer",
+            "location": "US",
+            "link": "https://careers.nebius.com/job?gh_jid=5056571101"
+        },
+        {
+            "company": "nebius",
+            "title": "Data Center Design Lead, APAC",
+            "location": "Remote - APAC",
+            "link": "https://careers.nebius.com/job?gh_jid=5060153101"
+        },
+        {
+            "company": "nebius",
+            "title": "Data Center Design Lead, EMEA",
+            "location": "Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4995080101"
         },
         {
             "company": "nebius",
@@ -4053,7 +3765,7 @@
         {
             "company": "nebius",
             "title": "Data Center - IT Infrastructure Technical Project Manager",
-            "location": "Hyderabad",
+            "location": "Chennai, Tamil Nadu",
             "link": "https://careers.nebius.com/job?gh_jid=4995342101"
         },
         {
@@ -4061,6 +3773,12 @@
             "title": "Data Center IT Leader",
             "location": "US",
             "link": "https://careers.nebius.com/job?gh_jid=5041998101"
+        },
+        {
+            "company": "nebius",
+            "title": "Data Center IT Technician",
+            "location": "Harlow",
+            "link": "https://careers.nebius.com/job?gh_jid=4869232101"
         },
         {
             "company": "nebius",
@@ -4073,12 +3791,6 @@
             "title": "Data Center IT Technician",
             "location": "London",
             "link": "https://careers.nebius.com/job?gh_jid=4767717101"
-        },
-        {
-            "company": "nebius",
-            "title": "Data Center IT Technician",
-            "location": "Harlow",
-            "link": "https://careers.nebius.com/job?gh_jid=4869232101"
         },
         {
             "company": "nebius",
@@ -4131,14 +3843,14 @@
         {
             "company": "nebius",
             "title": "Data Center Technician",
-            "location": "Kansas City, Missouri",
-            "link": "https://careers.nebius.com/job?gh_jid=4975997101"
+            "location": "Minnesota",
+            "link": "https://careers.nebius.com/job?gh_jid=4765032101"
         },
         {
             "company": "nebius",
             "title": "Data Center Technician",
-            "location": "Minnesota",
-            "link": "https://careers.nebius.com/job?gh_jid=4765032101"
+            "location": "Kansas City, Missouri",
+            "link": "https://careers.nebius.com/job?gh_jid=4975997101"
         },
         {
             "company": "nebius",
@@ -4173,6 +3885,12 @@
         {
             "company": "nebius",
             "title": "Data Center Technician Manager",
+            "location": "Alabama",
+            "link": "https://careers.nebius.com/job?gh_jid=5026807101"
+        },
+        {
+            "company": "nebius",
+            "title": "Data Center Technician Manager",
             "location": "Philadelphia, Pennsylvania",
             "link": "https://careers.nebius.com/job?gh_jid=4762909101"
         },
@@ -4181,12 +3899,6 @@
             "title": "Data Center Technician Manager",
             "location": "US",
             "link": "https://careers.nebius.com/job?gh_jid=5026803101"
-        },
-        {
-            "company": "nebius",
-            "title": "Data Center Technician Manager",
-            "location": "Alabama",
-            "link": "https://careers.nebius.com/job?gh_jid=5026807101"
         },
         {
             "company": "nebius",
@@ -4293,14 +4005,14 @@
         {
             "company": "nebius",
             "title": "Electrical Design Engineer (MV/HV)",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=4988457101"
+            "location": "Singapore",
+            "link": "https://careers.nebius.com/job?gh_jid=4999585101"
         },
         {
             "company": "nebius",
             "title": "Electrical Design Engineer (MV/HV)",
-            "location": "Singapore",
-            "link": "https://careers.nebius.com/job?gh_jid=4999585101"
+            "location": "Amsterdam",
+            "link": "https://careers.nebius.com/job?gh_jid=4988457101"
         },
         {
             "company": "nebius",
@@ -4430,6 +4142,12 @@
         },
         {
             "company": "nebius",
+            "title": "Fixed Assets Lead",
+            "location": "London",
+            "link": "https://careers.nebius.com/job?gh_jid=5059835101"
+        },
+        {
+            "company": "nebius",
             "title": "Forward Deployed Engineer, Ecosystem - Tavily",
             "location": "New York",
             "link": "https://careers.nebius.com/job?gh_jid=4825218101"
@@ -4443,14 +4161,14 @@
         {
             "company": "nebius",
             "title": "Forward Deployed Engineer, Physical AI Infrastructure",
-            "location": "Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4976988101"
+            "location": "Remote - US",
+            "link": "https://careers.nebius.com/job?gh_jid=4875906101"
         },
         {
             "company": "nebius",
             "title": "Forward Deployed Engineer, Physical AI Infrastructure",
-            "location": "Remote - US",
-            "link": "https://careers.nebius.com/job?gh_jid=4875906101"
+            "location": "Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4976988101"
         },
         {
             "company": "nebius",
@@ -4491,14 +4209,14 @@
         {
             "company": "nebius",
             "title": "Head of ML Solutions Architecture - Token Factory",
-            "location": "Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4952091101"
+            "location": "Remote - US",
+            "link": "https://careers.nebius.com/job?gh_jid=4952080101"
         },
         {
             "company": "nebius",
             "title": "Head of ML Solutions Architecture - Token Factory",
-            "location": "Remote - US",
-            "link": "https://careers.nebius.com/job?gh_jid=4952080101"
+            "location": "Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4952091101"
         },
         {
             "company": "nebius",
@@ -4581,12 +4299,6 @@
         {
             "company": "nebius",
             "title": "IT Risks & Control Manager",
-            "location": "London",
-            "link": "https://careers.nebius.com/job?gh_jid=4941902101"
-        },
-        {
-            "company": "nebius",
-            "title": "IT Risks & Control Manager",
             "location": "Berlin",
             "link": "https://careers.nebius.com/job?gh_jid=4941898101"
         },
@@ -4595,6 +4307,12 @@
             "title": "IT Risks & Control Manager",
             "location": "Spain",
             "link": "https://careers.nebius.com/job?gh_jid=4941900101"
+        },
+        {
+            "company": "nebius",
+            "title": "IT Risks & Control Manager",
+            "location": "London",
+            "link": "https://careers.nebius.com/job?gh_jid=4941902101"
         },
         {
             "company": "nebius",
@@ -4617,8 +4335,8 @@
         {
             "company": "nebius",
             "title": "L3 Support Engineer",
-            "location": "M\u00e4nts\u00e4l\u00e4",
-            "link": "https://careers.nebius.com/job?gh_jid=4794430101"
+            "location": "Chennai, Tamil Nadu",
+            "link": "https://careers.nebius.com/job?gh_jid=4977014101"
         },
         {
             "company": "nebius",
@@ -4629,20 +4347,20 @@
         {
             "company": "nebius",
             "title": "L3 Support Engineer",
-            "location": "Chennai, Tamil Nadu",
-            "link": "https://careers.nebius.com/job?gh_jid=4977014101"
-        },
-        {
-            "company": "nebius",
-            "title": "L3 Support Engineer, Data Center Infrastructure",
-            "location": "Birmingham, Alabama",
-            "link": "https://careers.nebius.com/job?gh_jid=4990046101"
+            "location": "M\u00e4nts\u00e4l\u00e4",
+            "link": "https://careers.nebius.com/job?gh_jid=4794430101"
         },
         {
             "company": "nebius",
             "title": "L3 Support Engineer, Data Center Infrastructure",
             "location": "Independence, Missouri",
             "link": "https://careers.nebius.com/job?gh_jid=4990045101"
+        },
+        {
+            "company": "nebius",
+            "title": "L3 Support Engineer, Data Center Infrastructure",
+            "location": "Birmingham, Alabama",
+            "link": "https://careers.nebius.com/job?gh_jid=4990046101"
         },
         {
             "company": "nebius",
@@ -4664,6 +4382,12 @@
         },
         {
             "company": "nebius",
+            "title": "Legal Counsel \u2014 Cyber Security, Technology Safety & Physical Security",
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=5029513101"
+        },
+        {
+            "company": "nebius",
             "title": "Legal Counsel Procurement (EU)",
             "location": "Amsterdam",
             "link": "https://careers.nebius.com/job?gh_jid=5026101101"
@@ -4673,6 +4397,12 @@
             "title": "Legal Counsel (US Infrastructure)",
             "location": "US",
             "link": "https://careers.nebius.com/job?gh_jid=4994652101"
+        },
+        {
+            "company": "nebius",
+            "title": "Legal Operations Administrator",
+            "location": "Amsterdam",
+            "link": "https://careers.nebius.com/job?gh_jid=5058361101"
         },
         {
             "company": "nebius",
@@ -4713,12 +4443,6 @@
         {
             "company": "nebius",
             "title": "Mechanical Design Engineer",
-            "location": "Singapore",
-            "link": "https://careers.nebius.com/job?gh_jid=4999620101"
-        },
-        {
-            "company": "nebius",
-            "title": "Mechanical Design Engineer",
             "location": "Amsterdam",
             "link": "https://careers.nebius.com/job?gh_jid=4988595101"
         },
@@ -4727,6 +4451,12 @@
             "title": "Mechanical Design Engineer",
             "location": "Singapore",
             "link": "https://careers.nebius.com/job?gh_jid=4934596101"
+        },
+        {
+            "company": "nebius",
+            "title": "Mechanical Design Engineer",
+            "location": "Singapore",
+            "link": "https://careers.nebius.com/job?gh_jid=4999620101"
         },
         {
             "company": "nebius",
@@ -4766,12 +4496,6 @@
         },
         {
             "company": "nebius",
-            "title": "Network Supply Manager",
-            "location": "Remote - US",
-            "link": "https://careers.nebius.com/job?gh_jid=5024143101"
-        },
-        {
-            "company": "nebius",
             "title": "Offensive Security Engineer",
             "location": "Remote - Europe",
             "link": "https://careers.nebius.com/job?gh_jid=4982966101"
@@ -4787,6 +4511,12 @@
             "title": "Operations Specialist - P2P",
             "location": "Tel Aviv",
             "link": "https://careers.nebius.com/job?gh_jid=5044225101"
+        },
+        {
+            "company": "nebius",
+            "title": "P2P Systems Administrator",
+            "location": "Remote",
+            "link": "https://careers.nebius.com/job?gh_jid=5055929101"
         },
         {
             "company": "nebius",
@@ -4874,12 +4604,6 @@
         },
         {
             "company": "nebius",
-            "title": "Security Analyst- Tier 2",
-            "location": "Tel Aviv",
-            "link": "https://careers.nebius.com/job?gh_jid=4590161101"
-        },
-        {
-            "company": "nebius",
             "title": "Security Analyst - Tier 3",
             "location": "Tel Aviv",
             "link": "https://careers.nebius.com/job?gh_jid=4942986101"
@@ -4941,8 +4665,8 @@
         {
             "company": "nebius",
             "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
-            "location": "Amsterdam \u00b7 Berlin \u00b7 London \u00b7 Poland \u00b7 Prague \u00b7 Tel Aviv \u00b7 Zurich",
-            "link": "https://careers.nebius.com/job?gh_jid=4990886101"
+            "location": "Berlin",
+            "link": "https://careers.nebius.com/job?gh_jid=5003412101"
         },
         {
             "company": "nebius",
@@ -4953,14 +4677,8 @@
         {
             "company": "nebius",
             "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
-            "location": "Berlin",
-            "link": "https://careers.nebius.com/job?gh_jid=5003412101"
-        },
-        {
-            "company": "nebius",
-            "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
-            "location": "Zurich",
-            "link": "https://careers.nebius.com/job?gh_jid=5003409101"
+            "location": "Amsterdam \u00b7 Berlin \u00b7 London \u00b7 Poland \u00b7 Prague \u00b7 Tel Aviv \u00b7 Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=4990886101"
         },
         {
             "company": "nebius",
@@ -4970,21 +4688,21 @@
         },
         {
             "company": "nebius",
-            "title": "Senior Backend Engineer",
-            "location": "Tel Aviv",
-            "link": "https://careers.nebius.com/job?gh_jid=4930028101"
-        },
-        {
-            "company": "nebius",
-            "title": "Senior Backend Engineer",
-            "location": "Germany",
-            "link": "https://careers.nebius.com/job?gh_jid=4558219101"
+            "title": "Senior Applied Scientist, Efficient LLM Inference & Model Optimization",
+            "location": "Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=5003409101"
         },
         {
             "company": "nebius",
             "title": "Senior Backend Engineer",
             "location": "Prague",
             "link": "https://careers.nebius.com/job?gh_jid=4930031101"
+        },
+        {
+            "company": "nebius",
+            "title": "Senior Backend Engineer",
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=4930028101"
         },
         {
             "company": "nebius",
@@ -4997,6 +4715,12 @@
             "title": "Senior Backend Engineer",
             "location": "UK",
             "link": "https://careers.nebius.com/job?gh_jid=4930024101"
+        },
+        {
+            "company": "nebius",
+            "title": "Senior Backend Engineer",
+            "location": "Germany",
+            "link": "https://careers.nebius.com/job?gh_jid=4558219101"
         },
         {
             "company": "nebius",
@@ -5025,14 +4749,14 @@
         {
             "company": "nebius",
             "title": "Senior Customer AI Engineer - Token Factory",
-            "location": "Tel Aviv",
-            "link": "https://careers.nebius.com/job?gh_jid=5009601101"
+            "location": "Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=5000504101"
         },
         {
             "company": "nebius",
             "title": "Senior Customer AI Engineer - Token Factory",
-            "location": "Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=5000504101"
+            "location": "Remote - US",
+            "link": "https://careers.nebius.com/job?gh_jid=5000064101"
         },
         {
             "company": "nebius",
@@ -5043,8 +4767,8 @@
         {
             "company": "nebius",
             "title": "Senior Customer AI Engineer - Token Factory",
-            "location": "Remote - US",
-            "link": "https://careers.nebius.com/job?gh_jid=5000064101"
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=5009601101"
         },
         {
             "company": "nebius",
@@ -5109,14 +4833,14 @@
         {
             "company": "nebius",
             "title": "Senior Hypervisor Engineer",
-            "location": "London \u00b7 Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4558238101"
+            "location": "Amsterdam \u00b7 Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4383058101"
         },
         {
             "company": "nebius",
             "title": "Senior Hypervisor Engineer",
-            "location": "Amsterdam \u00b7 Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4383058101"
+            "location": "London \u00b7 Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4558238101"
         },
         {
             "company": "nebius",
@@ -5133,14 +4857,14 @@
         {
             "company": "nebius",
             "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-            "location": "Amsterdam \u00b7 Berlin \u00b7 Israel \u00b7 Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4986448101"
+            "location": "Palo Alto, California",
+            "link": "https://careers.nebius.com/job?gh_jid=4921522101"
         },
         {
             "company": "nebius",
             "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-            "location": "Zurich",
-            "link": "https://careers.nebius.com/job?gh_jid=4986451101"
+            "location": "Amsterdam \u00b7 Berlin \u00b7 Israel \u00b7 Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4986448101"
         },
         {
             "company": "nebius",
@@ -5151,8 +4875,8 @@
         {
             "company": "nebius",
             "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
-            "location": "Palo Alto, California",
-            "link": "https://careers.nebius.com/job?gh_jid=4921522101"
+            "location": "Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=4986451101"
         },
         {
             "company": "nebius",
@@ -5171,12 +4895,6 @@
             "title": "Senior ML Engineer, Search Optimization (Agentic Search)",
             "location": "Tel Aviv",
             "link": "https://careers.nebius.com/job?gh_jid=4906640101"
-        },
-        {
-            "company": "nebius",
-            "title": "Senior Network Engineer",
-            "location": "US",
-            "link": "https://careers.nebius.com/job?gh_jid=4817202101"
         },
         {
             "company": "nebius",
@@ -5229,6 +4947,12 @@
         {
             "company": "nebius",
             "title": "Senior Product Manager, Search Infrastructure",
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=4970644101"
+        },
+        {
+            "company": "nebius",
+            "title": "Senior Product Manager, Search Infrastructure",
             "location": "Amsterdam",
             "link": "https://careers.nebius.com/job?gh_jid=4971190101"
         },
@@ -5240,15 +4964,9 @@
         },
         {
             "company": "nebius",
-            "title": "Senior Product Manager, Search Infrastructure",
-            "location": "Tel Aviv",
-            "link": "https://careers.nebius.com/job?gh_jid=4970644101"
-        },
-        {
-            "company": "nebius",
             "title": "Senior Product Manager, Vertical Search",
-            "location": "Tel Aviv",
-            "link": "https://careers.nebius.com/job?gh_jid=4970604101"
+            "location": "Amsterdam",
+            "link": "https://careers.nebius.com/job?gh_jid=4970709101"
         },
         {
             "company": "nebius",
@@ -5259,8 +4977,8 @@
         {
             "company": "nebius",
             "title": "Senior Product Manager, Vertical Search",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=4970709101"
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=4970604101"
         },
         {
             "company": "nebius",
@@ -5313,14 +5031,14 @@
         {
             "company": "nebius",
             "title": "Senior Software Engineer (Agentic Search) - Web Access Engineer",
-            "location": "Amsterdam \u00b7 Israel \u00b7 London",
-            "link": "https://careers.nebius.com/job?gh_jid=5008563101"
+            "location": "Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=5008738101"
         },
         {
             "company": "nebius",
             "title": "Senior Software Engineer (Agentic Search) - Web Access Engineer",
-            "location": "Zurich",
-            "link": "https://careers.nebius.com/job?gh_jid=5008738101"
+            "location": "Amsterdam \u00b7 Israel \u00b7 London",
+            "link": "https://careers.nebius.com/job?gh_jid=5008563101"
         },
         {
             "company": "nebius",
@@ -5565,14 +5283,14 @@
         {
             "company": "nebius",
             "title": "Site Selection & Colocation Manager \u2013 Data Centers",
-            "location": "Australia",
-            "link": "https://careers.nebius.com/job?gh_jid=5018716101"
+            "location": "Amsterdam \u00b7 Remote - Europe",
+            "link": "https://careers.nebius.com/job?gh_jid=4718632101"
         },
         {
             "company": "nebius",
             "title": "Site Selection & Colocation Manager \u2013 Data Centers",
-            "location": "Amsterdam \u00b7 Remote - Europe",
-            "link": "https://careers.nebius.com/job?gh_jid=4718632101"
+            "location": "Australia",
+            "link": "https://careers.nebius.com/job?gh_jid=5018716101"
         },
         {
             "company": "nebius",
@@ -5607,20 +5325,26 @@
         {
             "company": "nebius",
             "title": "Solutions Architect",
-            "location": "Canada",
-            "link": "https://careers.nebius.com/job?gh_jid=5006458101"
+            "location": "Remote - US",
+            "link": "https://careers.nebius.com/job?gh_jid=5005044101"
         },
         {
             "company": "nebius",
             "title": "Solutions Architect",
-            "location": "Remote - US",
-            "link": "https://careers.nebius.com/job?gh_jid=5005044101"
+            "location": "Canada",
+            "link": "https://careers.nebius.com/job?gh_jid=5006458101"
         },
         {
             "company": "nebius",
             "title": "Sr. Enterprise Network Engineer",
             "location": "Singapore",
             "link": "https://careers.nebius.com/job?gh_jid=4955502101"
+        },
+        {
+            "company": "nebius",
+            "title": "SRE Template (Nebius)",
+            "location": "Amsterdam \u00b7 London \u00b7 Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=5058122101"
         },
         {
             "company": "nebius",
@@ -5667,14 +5391,14 @@
         {
             "company": "nebius",
             "title": "Staff Software Engineer (Agentic Search) - Crawler",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=5008374101"
+            "location": "Zurich",
+            "link": "https://careers.nebius.com/job?gh_jid=5008404101"
         },
         {
             "company": "nebius",
             "title": "Staff Software Engineer (Agentic Search) - Crawler",
-            "location": "Zurich",
-            "link": "https://careers.nebius.com/job?gh_jid=5008404101"
+            "location": "Amsterdam",
+            "link": "https://careers.nebius.com/job?gh_jid=5008374101"
         },
         {
             "company": "nebius",
@@ -5703,32 +5427,20 @@
         {
             "company": "nebius",
             "title": "Staff Software Engineer (Agentic Search) - Runtime",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=5008351101"
+            "location": "London",
+            "link": "https://careers.nebius.com/job?gh_jid=5008348101"
         },
         {
             "company": "nebius",
             "title": "Staff Software Engineer (Agentic Search) - Runtime",
-            "location": "London",
-            "link": "https://careers.nebius.com/job?gh_jid=5008348101"
+            "location": "Amsterdam",
+            "link": "https://careers.nebius.com/job?gh_jid=5008351101"
         },
         {
             "company": "nebius",
             "title": "Staff Software engineer - Network infrastructure - APAC",
             "location": "Singapore",
             "link": "https://careers.nebius.com/job?gh_jid=4988384101"
-        },
-        {
-            "company": "nebius",
-            "title": "Startup Community Manager",
-            "location": "San Francisco Bay Area, California \u00b7 San Francisco, California",
-            "link": "https://careers.nebius.com/job?gh_jid=5009405101"
-        },
-        {
-            "company": "nebius",
-            "title": "Startup Program Lead",
-            "location": "US",
-            "link": "https://careers.nebius.com/job?gh_jid=4999011101"
         },
         {
             "company": "nebius",
@@ -5762,27 +5474,9 @@
         },
         {
             "company": "nebius",
-            "title": "Team Assistant - Enterprise Technologies",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=4869744101"
-        },
-        {
-            "company": "nebius",
             "title": "Team Assistant - Infrastructure",
             "location": "Amsterdam",
             "link": "https://careers.nebius.com/job?gh_jid=4969011101"
-        },
-        {
-            "company": "nebius",
-            "title": "Technical Accounting and Financial Reporting Manager",
-            "location": "London",
-            "link": "https://careers.nebius.com/job?gh_jid=5026485101"
-        },
-        {
-            "company": "nebius",
-            "title": "Technical Accounting and Financial Reporting Manager",
-            "location": "Amsterdam",
-            "link": "https://careers.nebius.com/job?gh_jid=5043090101"
         },
         {
             "company": "nebius",
@@ -5858,6 +5552,12 @@
         },
         {
             "company": "nebius",
+            "title": "Technical Project Manager (Major Maintenances)",
+            "location": "Amsterdam \u00b7 London \u00b7 Remote - Europe \u00b7 Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=5059908101"
+        },
+        {
+            "company": "nebius",
             "title": "Technical Project Manager (Managed Kubernetes)",
             "location": "Remote - Europe",
             "link": "https://careers.nebius.com/job?gh_jid=5054843101"
@@ -5901,8 +5601,8 @@
         {
             "company": "nebius",
             "title": "Warehouse Logistics Specialist",
-            "location": "Oklahoma",
-            "link": "https://careers.nebius.com/job?gh_jid=4965870101"
+            "location": "Bet Shemesh \u00b7 Israel",
+            "link": "https://careers.nebius.com/job?gh_jid=4794078101"
         },
         {
             "company": "nebius",
@@ -5913,20 +5613,20 @@
         {
             "company": "nebius",
             "title": "Warehouse Logistics Specialist",
-            "location": "Bet Shemesh \u00b7 Israel",
-            "link": "https://careers.nebius.com/job?gh_jid=4794078101"
-        },
-        {
-            "company": "nebius",
-            "title": "Warehouse Logistics Team Lead",
-            "location": "Pennsylvania",
-            "link": "https://careers.nebius.com/job?gh_jid=5019636101"
+            "location": "Oklahoma",
+            "link": "https://careers.nebius.com/job?gh_jid=4965870101"
         },
         {
             "company": "nebius",
             "title": "Warehouse Logistics Team Lead",
             "location": "Independence, Missouri",
             "link": "https://careers.nebius.com/job?gh_jid=5025290101"
+        },
+        {
+            "company": "nebius",
+            "title": "Warehouse Logistics Team Lead",
+            "location": "Pennsylvania",
+            "link": "https://careers.nebius.com/job?gh_jid=5019636101"
         },
         {
             "company": "oxylabs",
@@ -5939,12 +5639,6 @@
             "title": "Sales Specialist",
             "location": "Vilnius, Oxylabs",
             "link": "https://career.oxylabs.io/job/f7e9077a/sales-specialist"
-        },
-        {
-            "company": "oxylabs",
-            "title": "Second Line Customer Success Specialist",
-            "location": "Vilnius, Oxylabs",
-            "link": "https://career.oxylabs.io/job/485c9977/second-line-customer-success-specialist"
         },
         {
             "company": "oxylabs",
@@ -6003,7 +5697,7 @@
         {
             "company": "oxylabs",
             "title": "Senior PHP Developer",
-            "location": "Vilnius/Kaunas, Oxylabs",
+            "location": "Vilnius, Oxylabs",
             "link": "https://career.oxylabs.io/job/3125327c/senior-php-developer"
         },
         {
@@ -6662,9 +6356,9 @@
         },
         {
             "company": "hightouch",
-            "title": "Account Manager",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/3f686548-a559-4452-8cf1-0e25894e270f"
+            "title": "Strategic Executive Assistant, EMEA",
+            "location": "London",
+            "link": "https://hightouch.com/careers/bd80a5a7-e0e8-44a6-a472-8ffbe89cfa9b"
         },
         {
             "company": "hightouch",
@@ -6686,33 +6380,27 @@
         },
         {
             "company": "hightouch",
-            "title": "Manager, Solutions Architects (Customer Data Platform)",
+            "title": "Forward Deployed Architect",
             "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/158350af-a359-432d-b5be-b22e61befc1f"
+            "link": "https://hightouch.com/careers/3e7758ec-307a-40ee-a083-5341c19f3c11"
         },
         {
             "company": "hightouch",
-            "title": "Technical Account Manager, APAC (Sydney)",
-            "location": "Remote (Asia-Pacific)",
-            "link": "https://hightouch.com/careers/1a5c4adc-7866-4dce-9f4a-9e92d05fe4dc"
-        },
-        {
-            "company": "hightouch",
-            "title": "Technical Account Manager, EMEA",
-            "location": "Remote (Europe)",
-            "link": "https://hightouch.com/careers/cdf151e2-3093-4871-963b-65277cb40a75"
-        },
-        {
-            "company": "hightouch",
-            "title": "Technical Account Manager, Enterprise - West",
+            "title": "Account Manager",
             "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/6d3527b9-4f72-4a53-b837-daec9016b8e5"
+            "link": "https://hightouch.com/careers/3f686548-a559-4452-8cf1-0e25894e270f"
         },
         {
             "company": "hightouch",
             "title": "Forward Deployed Creative Designer, Ads",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/d6ee0bc8-0281-493a-b658-1f7e26f6705a"
+        },
+        {
+            "company": "hightouch",
+            "title": "Staff Product Designer, AI Creative Tools",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/f1d7957a-8c74-480e-84da-28a9a7466272"
         },
         {
             "company": "hightouch",
@@ -6734,9 +6422,9 @@
         },
         {
             "company": "hightouch",
-            "title": "Forward Deployed Architect",
+            "title": "Forward Deployed Engineer",
             "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/3e7758ec-307a-40ee-a083-5341c19f3c11"
+            "link": "https://hightouch.com/careers/dace612e-16c3-49a2-b1fe-622d80516f2d"
         },
         {
             "company": "hightouch",
@@ -6831,20 +6519,14 @@
         {
             "company": "hightouch",
             "title": "AI Strategy Consultant",
-            "location": "Remote (Europe)",
-            "link": "https://hightouch.com/careers/e6ba1b95-f1d6-4494-a4ad-e30ad5278732"
-        },
-        {
-            "company": "hightouch",
-            "title": "AI Strategy Consultant",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/65e8540d-b6c7-48ba-a402-8f9303f3142b"
         },
         {
             "company": "hightouch",
-            "title": "Forward Deployed Engineer",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/dace612e-16c3-49a2-b1fe-622d80516f2d"
+            "title": "AI Strategy Consultant",
+            "location": "Remote (Europe)",
+            "link": "https://hightouch.com/careers/e6ba1b95-f1d6-4494-a4ad-e30ad5278732"
         },
         {
             "company": "hightouch",
@@ -6878,12 +6560,6 @@
         },
         {
             "company": "hightouch",
-            "title": "Strategic Agency Partner",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/74840640-05e2-44bf-bf74-acbe7a2cce27"
-        },
-        {
-            "company": "hightouch",
             "title": "Strategic Alliances Manager - AdTech",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/f796e791-d14c-4681-a6bc-7c9c3176d7d7"
@@ -6893,12 +6569,6 @@
             "title": "Strategic Alliances Manager \u2013 Advertising Platforms",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/f196cad8-5b29-4e81-b1ca-20854c0d3767"
-        },
-        {
-            "company": "hightouch",
-            "title": "Sr. People Operations Specialist",
-            "location": "New York",
-            "link": "https://hightouch.com/careers/f131ffcc-0abf-4aa0-aad0-17cfe7dacb4f"
         },
         {
             "company": "hightouch",
@@ -6926,9 +6596,9 @@
         },
         {
             "company": "hightouch",
-            "title": "Staff Product Designer, AI Creative Tools",
+            "title": "Sales Development Enablement Program Manager",
             "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/f1d7957a-8c74-480e-84da-28a9a7466272"
+            "link": "https://hightouch.com/careers/76c6864e-8ce4-4242-b1ff-099252afee6c"
         },
         {
             "company": "hightouch",
@@ -7034,12 +6704,6 @@
         },
         {
             "company": "hightouch",
-            "title": "Sales Development Enablement Program Manager",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/76c6864e-8ce4-4242-b1ff-099252afee6c"
-        },
-        {
-            "company": "hightouch",
             "title": "Sales Development Representative - Denver",
             "location": "Denver",
             "link": "https://hightouch.com/careers/1addfe1c-96e8-4f13-87fb-318c3a702b21"
@@ -7076,30 +6740,6 @@
         },
         {
             "company": "hightouch",
-            "title": "Strategic Executive Assistant, EMEA",
-            "location": "London",
-            "link": "https://hightouch.com/careers/bd80a5a7-e0e8-44a6-a472-8ffbe89cfa9b"
-        },
-        {
-            "company": "hightouch",
-            "title": "Senior Technical Recruiter",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/30a45e15-d938-4b9d-82ca-2f86e2ccd476"
-        },
-        {
-            "company": "hightouch",
-            "title": "Senior Technical Sourcer",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/57b4b31c-0f1f-4d53-a2be-408ef79d2322"
-        },
-        {
-            "company": "hightouch",
-            "title": "Technical Account Manager, Enterprise - East",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/a22b16e1-6cb8-466c-bca4-dc6ff1e2f1d6"
-        },
-        {
-            "company": "hightouch",
             "title": "Enterprise Solutions Engineer, Singapore (Pre-Sales)",
             "location": "Remote (Asia-Pacific)",
             "link": "https://hightouch.com/careers/764b0e34-014d-4c74-adcf-c51ccb45daa1"
@@ -7109,12 +6749,6 @@
             "title": "Solutions Engineer, Agency",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/1bc32a7e-16ac-41a3-8a5c-1fa0a96a521a"
-        },
-        {
-            "company": "hightouch",
-            "title": "Solutions Engineer, Delivery",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/c6b43a48-ba7b-4bd1-8865-73b255f3aaea"
         },
         {
             "company": "hightouch",
@@ -7142,12 +6776,6 @@
         },
         {
             "company": "hightouch",
-            "title": "Solutions Engineering Manager, Enterprise East (Pre-Sales)",
-            "location": "Remote (North America)",
-            "link": "https://hightouch.com/careers/9eca924a-4805-47ff-8649-01be37ad53cd"
-        },
-        {
-            "company": "hightouch",
             "title": "Solutions Engineer, Mid-Market East (Pre-Sales)",
             "location": "Remote (North America)",
             "link": "https://hightouch.com/careers/1a1d75dc-10d4-4497-85fc-4772de095080"
@@ -7171,16 +6799,64 @@
             "link": "https://hightouch.com/careers/bab7802b-2f38-458d-b5c5-58146ee2922a"
         },
         {
+            "company": "hightouch",
+            "title": "Senior Technical Recruiter",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/30a45e15-d938-4b9d-82ca-2f86e2ccd476"
+        },
+        {
+            "company": "hightouch",
+            "title": "Senior Technical Sourcer",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/57b4b31c-0f1f-4d53-a2be-408ef79d2322"
+        },
+        {
+            "company": "hightouch",
+            "title": "Manager, Solutions Architects (Customer Data Platform)",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/158350af-a359-432d-b5be-b22e61befc1f"
+        },
+        {
+            "company": "hightouch",
+            "title": "Technical Account Manager, APAC (Sydney)",
+            "location": "Remote (Asia-Pacific)",
+            "link": "https://hightouch.com/careers/1a5c4adc-7866-4dce-9f4a-9e92d05fe4dc"
+        },
+        {
+            "company": "hightouch",
+            "title": "Technical Account Manager, EMEA",
+            "location": "Remote (Europe)",
+            "link": "https://hightouch.com/careers/cdf151e2-3093-4871-963b-65277cb40a75"
+        },
+        {
+            "company": "hightouch",
+            "title": "Technical Account Manager, Enterprise - East",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/a22b16e1-6cb8-466c-bca4-dc6ff1e2f1d6"
+        },
+        {
+            "company": "hightouch",
+            "title": "Technical Account Manager, Enterprise - West",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/6d3527b9-4f72-4a53-b837-daec9016b8e5"
+        },
+        {
+            "company": "hightouch",
+            "title": "Solutions Engineer, Delivery",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/c6b43a48-ba7b-4bd1-8865-73b255f3aaea"
+        },
+        {
+            "company": "hightouch",
+            "title": "Solutions Engineering Manager, Enterprise East (Pre-Sales)",
+            "location": "Remote (North America)",
+            "link": "https://hightouch.com/careers/9eca924a-4805-47ff-8649-01be37ad53cd"
+        },
+        {
             "company": "RadicalAI",
             "title": "Machine Learning Engineer",
             "location": "Brooklyn, NY",
             "link": "https://app.nodi.global/jobs/public/c9a7ff5f-5f6a-45e0-846d-4c3a387011eb?utm_source=career_page&utm_medium=board"
-        },
-        {
-            "company": "RadicalAI",
-            "title": "ML Research Engineer",
-            "location": "Brooklyn, NY",
-            "link": "https://app.nodi.global/jobs/public/454e1ac7-116f-4c4a-b872-146c04fc682a?utm_source=career_page&utm_medium=board"
         },
         {
             "company": "RadicalAI",
@@ -7202,12 +6878,6 @@
         },
         {
             "company": "RadicalAI",
-            "title": "Head of Software Engineering",
-            "location": "Brooklyn, NY",
-            "link": "https://app.nodi.global/jobs/public/9bbdef83-7745-4853-9401-2e5577df3ae3?utm_source=career_page&utm_medium=board"
-        },
-        {
-            "company": "RadicalAI",
             "title": "Materials Scientist \u2013 Thin Film Deposition",
             "location": "Brooklyn, New York, United States",
             "link": "https://app.nodi.global/jobs/public/9df6e5c4-0118-4b77-bb94-424d9defbc66?utm_source=career_page&utm_medium=board"
@@ -7217,6 +6887,18 @@
             "title": "Technical Product Manager, Production Systems",
             "location": "Brooklyn, NY",
             "link": "https://app.nodi.global/jobs/public/a936439e-f944-4767-b79a-1c864a348bad?utm_source=career_page&utm_medium=board"
+        },
+        {
+            "company": "RadicalAI",
+            "title": "Technical Product Manager \u2014 Software and Agents (Core Platform)",
+            "location": "Brooklyn, NY",
+            "link": "https://app.nodi.global/jobs/public/57a5088d-fb88-4545-922f-052bfa8e7091?utm_source=career_page&utm_medium=board"
+        },
+        {
+            "company": "RadicalAI",
+            "title": "Robotics Engineer",
+            "location": "Brooklyn, NY",
+            "link": "https://app.nodi.global/jobs/public/3bb38a62-c9fa-4ee0-b6fe-444710a1dbb3?utm_source=career_page&utm_medium=board"
         },
         {
             "company": "pony.ai",
