@@ -520,7 +520,7 @@
             "company_url": "https://gate.io",
             "category": "crypto",
             "enabled": true,
-            "headless": true
+            "headless": false
         },
         {
             "name": "auroralabs",

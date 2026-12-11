@@ -60,8 +60,9 @@ need a visible browser session:
 python crypto_crawler_headed.py
 ```
 
-It launches visible Chromium and runs the same migrated scraper classes as the
-normal crawlers.
+It launches visible Google Chrome (install it with
+`python -m playwright install chrome`) and runs the same scraper classes as the
+normal crawlers. Gate runs in this workflow rather than the headless crawler.
 
 To run the FinTech headed crawler manually:
 

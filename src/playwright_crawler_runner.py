@@ -18,6 +18,7 @@ class PlaywrightCrawlerRunner:
         headless: bool = True,
         max_workers: int = 1,
         max_attempts: int = 3,
+        browser_channel: str | None = None,
     ):
         if max_attempts < 1:
             raise ValueError("max_attempts must be at least 1")
@@ -26,6 +27,7 @@ class PlaywrightCrawlerRunner:
         self.headless = headless
         self.max_workers = max_workers
         self.max_attempts = max_attempts
+        self.browser_channel = browser_channel
         self.file_lock = threading.Lock()
         self.logger = get_logger(self.__class__.__name__)
         self._initialize_files()
@@ -39,6 +41,7 @@ class PlaywrightCrawlerRunner:
     def _launch_browser(self, playwright) -> Browser:
         return playwright.chromium.launch(
             headless=self.headless,
+            channel=self.browser_channel,
             args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-extensions"],
         )
 

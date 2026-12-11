@@ -1,3 +1,5 @@
+import time
+
 from src.playwright_adapter import By
 from src.playwright_adapter import PlaywrightConditions as EC
 from src.playwright_adapter import PlaywrightPageAdapter, PlaywrightWait
@@ -114,6 +116,7 @@ class ScrapeGate(ScrapeIt):
         self.log_info("Scrape page", company=company, web_page=web_page)
         page.implicitly_wait(10)
         page.get(web_page)
+        time.sleep(5)
         self._dismiss_consent(page)
 
         try:
