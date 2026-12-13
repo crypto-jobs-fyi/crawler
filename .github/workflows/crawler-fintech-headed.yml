@@ -36,8 +36,8 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Install Google Chrome
-        run: python -m playwright install --with-deps chrome
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
 
       - name: Get before total_jobs
         id: before
