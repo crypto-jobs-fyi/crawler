@@ -29,3 +29,9 @@ jobs:
       pull-requests: write
     with:
       script_name: crawler_fin_greenhouse.py
+
+  crawler-fintech-headed:
+    uses: ./.github/workflows/crawler-fintech-headed.yml
+    permissions:
+      contents: write
+      pull-requests: write
