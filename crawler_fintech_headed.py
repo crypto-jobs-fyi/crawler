@@ -20,6 +20,7 @@ runner = PlaywrightCrawlerRunner(
     current_jobs_file,
     headless=False,
     max_attempts=2,
+    stealth=True,
     browser_channel="chrome",
 )
 runner.run(filtered_companies)
