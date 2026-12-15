@@ -37,6 +37,15 @@
             "headless": true
         },
         {
+            "name": "Aras",
+            "jobs_url": "https://aras.com/en/company/careers",
+            "scraper": "BAMBOOHR",
+            "company_url": "https://aras.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "bitso",
             "jobs_url": "https://bitso.com/jobs",
             "scraper": "BAMBOOHR",

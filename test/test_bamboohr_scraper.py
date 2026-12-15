@@ -54,3 +54,25 @@ def test_bitso_bamboohr_live(page, page_adapter):
     }
     assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
     assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)
+
+
+def test_aras_bamboohr_live(page, page_adapter):
+    company = Companies.get_company("Aras")
+    assert company in Companies.filter_companies(category="tech")
+    assert company.scraper_type is ScrapeBambooHR and company.headless
+    jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
+
+    links = page.locator('a.job-listing__link').evaluate_all("(links) => links.map(link => link.href)")
+    response = page.request.get("https://aras.bamboohr.com/jobs/embed2.php?version=1.0.0&format=json")
+    assert response.ok
+    payload = response.json()
+    positions = [position for department in payload["departments"] for position in department["positions"]]
+    assert jobs
+    assert len(jobs) == len(positions)
+    assert {job["link"]: (job["title"], job["location"]) for job in jobs} == {
+        position["url"].strip(): (position["name"].strip(), position["location"].strip())
+        for position in positions
+    }
+    assert links and all(link.startswith("https://aras.bamboohr.com/careers/") for link in links)
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)

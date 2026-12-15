@@ -26,21 +26,32 @@ class ScrapeBambooHR(ScrapeIt):
         self.log_info("Scrape page", company=company, web_page=web_page)
         page.get(web_page)
         PlaywrightWait(page, 30).until(
-            PlaywrightConditions.presence_of_element_located((By.ID, "BambooHR"))
+            PlaywrightConditions.presence_of_element_located(
+                (By.CSS_SELECTOR, '#BambooHR, a[href*=".bamboohr.com/careers/"]')
+            )
         )
         payload = page.execute_script(
             """
             return (async () => {
                 const embed = document.getElementById('BambooHR');
-                const domain = embed.getAttribute('data-domain') || '';
+                const domains = embed
+                    ? [embed.getAttribute('data-domain') || '']
+                    : [...new Set(Array.from(
+                        document.querySelectorAll('a[href*=".bamboohr.com/careers/"]'),
+                        link => new URL(link.href).hostname
+                    ))];
+                if (domains.length !== 1) {
+                    throw new Error('Expected exactly one BambooHR domain');
+                }
+                const domain = domains[0];
                 if (!/^[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.bamboohr\\.com$/i.test(domain)) {
                     throw new Error('Invalid BambooHR domain: ' + domain);
                 }
                 const params = new URLSearchParams({
-                    version: embed.getAttribute('data-version') || '1.0.0',
+                    version: embed?.getAttribute('data-version') || '1.0.0',
                     format: 'json'
                 });
-                const department = embed.getAttribute('data-departmentId');
+                const department = embed?.getAttribute('data-departmentId');
                 if (department) params.set('departmentId', department);
                 const response = await fetch(`https://${domain}/jobs/embed2.php?${params}`);
                 if (!response.ok) throw new Error('BambooHR request failed: ' + response.status);
