@@ -43,6 +43,7 @@ from src.scrape_zcash_names import ScrapeZcashNames
 from src.scrape_ayar_labs import ScrapeAyarLabs
 from src.scrape_spacex import ScrapeSpaceX
 from src.scrape_teamtailor import ScrapeTeamtailor
+from src.scrape_bamboohr import ScrapeBambooHR
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -88,3 +89,4 @@ class Scrapers:
     AYAR_LABS = ScrapeAyarLabs
     SPACEX = ScrapeSpaceX
     TEAMTAILOR = ScrapeTeamtailor
+    BAMBOOHR = ScrapeBambooHR

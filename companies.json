@@ -37,6 +37,15 @@
             "headless": true
         },
         {
+            "name": "bitso",
+            "jobs_url": "https://bitso.com/jobs",
+            "scraper": "BAMBOOHR",
+            "company_url": "https://bitso.com",
+            "category": "crypto",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Startale",
             "jobs_url": "https://job-boards.greenhouse.io/embed/job_board?for=startale",
             "scraper": "GREENHOUSE",
