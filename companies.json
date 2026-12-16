@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Jane Street",
+            "jobs_url": "https://www.janestreet.com/join-jane-street/open-roles/?type=experienced-candidates&location=all-locations",
+            "scraper": "JANE_STREET",
+            "company_url": "https://www.janestreet.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Evooq",
             "jobs_url": "https://careers.smartrecruiters.com/Evooq",
             "scraper": "SMARTRECRUITERS",
