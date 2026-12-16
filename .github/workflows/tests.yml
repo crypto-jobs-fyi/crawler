@@ -55,6 +55,7 @@ jobs:
               test/test_kula.py
               test/test_lever_scraper.py
               test/test_lmax_scraper.py
+              test/test_lm_studio_scraper.py
               test/test_nebius_scraper.py
               test/test_paxos_scraper.py
               test/test_recruitee_scraper.py

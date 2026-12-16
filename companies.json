@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "LM Studio",
+            "jobs_url": "https://lmstudio.ai/careers",
+            "scraper": "LM_STUDIO",
+            "company_url": "https://lmstudio.ai",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Eqvilent",
             "jobs_url": "https://boards.eu.greenhouse.io/embed/job_board?for=eqvilentjobs",
             "scraper": "GREENHOUSE",
