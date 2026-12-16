@@ -2,6 +2,7 @@ import pytest
 from src.scrape_greenhouse import ScrapeGreenhouse
 from src.company_item import CompanyItem
 from src.scrapers import Scrapers
+from src.companies import Companies
 
 
 
@@ -41,3 +42,21 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
         
         # Verify location cleaning worked (should not contain newlines)
         assert "\n" not in job["location"], "Location should not contain newlines"
+
+
+def test_chime_greenhouse_live(page, page_adapter):
+    company = Companies.get_company("chime")
+    assert company in Companies.filter_companies(category="fintech")
+    assert company.scraper_type is ScrapeGreenhouse and company.headless
+    jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
+
+    response = page.request.get("https://boards-api.greenhouse.io/v1/boards/chime/jobs")
+    assert response.ok
+    positions = response.json()["jobs"]
+    assert jobs
+    assert len(jobs) == len(positions)
+    assert {job["link"].split("/jobs/")[-1].split("?")[0] for job in jobs} == {
+        str(position["id"]) for position in positions
+    }
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)
