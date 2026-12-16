@@ -124,12 +124,16 @@ def test_ashby_odyssey_live(page, page_adapter):
 
 
 @pytest.mark.parametrize(
-    ("company_name", "board"),
-    [("Synthesia", "synthesia"), ("TigerData", "TigerData")],
+    ("company_name", "board", "category"),
+    [
+        ("Synthesia", "synthesia", "tech"),
+        ("TigerData", "TigerData", "tech"),
+        ("Payscale", "Payscale", "fintech"),
+    ],
 )
-def test_ashby_tech_live(page, page_adapter, company_name, board):
+def test_ashby_configured_live(page, page_adapter, company_name, board, category):
     company = Companies.get_company(company_name)
-    assert company in Companies.filter_companies(category="tech")
+    assert company in Companies.filter_companies(category=category)
     assert company.scraper_type is ScrapeAshbyhq and company.headless
     jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
     response = page.request.get(f"https://api.ashbyhq.com/posting-api/job-board/{board}")

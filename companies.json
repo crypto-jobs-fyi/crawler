@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Payscale",
+            "jobs_url": "https://jobs.ashbyhq.com/Payscale",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.payscale.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "11x",
             "jobs_url": "https://jobs.gem.com/11x-ai",
             "scraper": "GEM",
