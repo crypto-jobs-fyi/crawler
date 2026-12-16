@@ -3007,6 +3007,15 @@
             "headless": true
         },
         {
+            "name": "modelml.com",
+            "jobs_url": "https://app.nodi.global/company/Model%20ML",
+            "scraper": "NODI",
+            "company_url": "https://www.modelml.com",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "zushealth",
             "jobs_url": "https://jobs.ashbyhq.com/zus-health",
             "scraper": "ASHBYHQ",

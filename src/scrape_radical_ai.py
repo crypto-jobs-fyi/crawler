@@ -7,6 +7,21 @@ from src.scrape_it import ScrapeIt
 class ScrapeRadicalAI(ScrapeIt):
     name = "RADICAL_AI"
     _job_link_selector = 'a[href*="/jobs/public/"]'
+    _load_more_selector = 'button:text-is("Load More")'
+
+    def _load_all_jobs(self, page: PlaywrightPageAdapter) -> None:
+        while True:
+            buttons = page.find_elements(By.CSS_SELECTOR, self._load_more_selector)
+            visible_buttons = [button for button in buttons if button.is_displayed()]
+            if not visible_buttons:
+                return
+            previous_count = len(page.find_elements(By.CSS_SELECTOR, self._job_link_selector))
+            visible_buttons[0].click()
+            PlaywrightWait(page, 20).until(
+                lambda current_page: len(
+                    current_page.find_elements(By.CSS_SELECTOR, self._job_link_selector)
+                ) > previous_count
+            )
 
     def _extract_jobs(self, page: PlaywrightPageAdapter) -> list[dict]:
         return page.execute_script(
@@ -58,6 +73,7 @@ class ScrapeRadicalAI(ScrapeIt):
             )
             return []
 
+        self._load_all_jobs(page)
         jobs_by_url = {}
         for item in self._extract_jobs(page):
             job_url = (item.get("href") or "").strip()

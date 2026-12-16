@@ -87,6 +87,7 @@ class Scrapers:
     ETHENA_LABS = ScrapeEthenaLabs
     FIREBLOCKS = ScrapeFireblocks
     RADICAL_AI = ScrapeRadicalAI
+    NODI = ScrapeRadicalAI
     WORKATO = ScrapeWorkato
     OXYLABS = ScrapeOxylabs
     FUNDAMENTAL_LABS = ScrapeFundamentalLabs
