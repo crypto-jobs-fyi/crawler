@@ -52,6 +52,7 @@ from src.scrape_lm_studio import ScrapeLMStudio
 from src.scrape_tether import ScrapeTether
 from src.scrape_point72 import ScrapePoint72
 from src.scrape_lumenalta import ScrapeLumenalta
+from src.scrape_comeet import ScrapeComeet
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -107,3 +108,4 @@ class Scrapers:
     TETHER = ScrapeTether
     POINT72 = ScrapePoint72
     LUMENALTA = ScrapeLumenalta
+    COMEET = ScrapeComeet

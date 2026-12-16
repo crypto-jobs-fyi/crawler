@@ -36,6 +36,7 @@ jobs:
               test/test_c3_scraper.py
               test/test_dayforce_scraper.py
               test/test_fundamental_labs_scraper.py
+              test/test_comeet_scraper.py
           - shard: 2
             runner: ubuntu-latest
             tests: >-

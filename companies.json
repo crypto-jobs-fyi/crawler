@@ -3779,6 +3779,15 @@
             "category": "ai",
             "enabled": true,
             "headless": true
+        },
+        {
+            "name": "CommIT",
+            "jobs_url": "https://www.comm-it.com/commit-jobs#career-sec",
+            "scraper": "COMEET",
+            "company_url": "https://www.comm-it.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
         }
     ]
 }
