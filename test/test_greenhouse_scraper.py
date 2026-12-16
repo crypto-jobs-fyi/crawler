@@ -46,7 +46,7 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
 
 @pytest.mark.parametrize(
     ("company_name", "board"),
-    [("chime", "chime"), ("Ethos Life", "ethoslife")],
+    [("chime", "chime"), ("Ethos Life", "ethoslife"), ("ledgy", "ledgy")],
 )
 def test_fintech_greenhouse_live(page, page_adapter, company_name, board):
     company = Companies.get_company(company_name)

@@ -1,6 +1,24 @@
 {
     "companies": [
         {
+            "name": "Evooq",
+            "jobs_url": "https://careers.smartrecruiters.com/Evooq",
+            "scraper": "SMARTRECRUITERS",
+            "company_url": "https://www.evooq.ch",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
+            "name": "ledgy",
+            "jobs_url": "https://job-boards.greenhouse.io/ledgy",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://ledgy.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Ethos Life",
             "jobs_url": "https://job-boards.greenhouse.io/ethoslife",
             "scraper": "GREENHOUSE",
