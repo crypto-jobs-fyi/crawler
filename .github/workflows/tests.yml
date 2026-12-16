@@ -46,6 +46,7 @@ jobs:
               test/test_gem.py
               test/test_gemini_scraper.py
               test/test_greenhouse_scraper.py
+              test/test_hibob_scraper.py
               test/test_hightouch_scraper.py
               test/test_intrinsic_scraper.py
           - shard: 3

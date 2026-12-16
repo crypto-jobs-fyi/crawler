@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Digital Asset",
+            "jobs_url": "https://digitalasset.careers.hibob.com/jobs",
+            "scraper": "HIBOB",
+            "company_url": "https://www.digitalasset.com",
+            "category": "crypto",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "TigerData",
             "jobs_url": "https://jobs.ashbyhq.com/TigerData",
             "scraper": "ASHBYHQ",
