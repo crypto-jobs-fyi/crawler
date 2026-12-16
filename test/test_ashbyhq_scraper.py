@@ -5,6 +5,7 @@ import pytest
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 
 from src.scrape_ashbyhq import ScrapeAshbyhq
+from src.companies import Companies
 from src.company_item import CompanyItem
 from src.playwright_adapter import PlaywrightPageAdapter
 from src.scrapers import Scrapers
@@ -105,3 +106,18 @@ def test_ashby_uipath_live(page_adapter):
     assert jobs
     assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
     assert all(job["company"] == "uipath" and all(job.values()) for job in jobs)
+
+
+def test_ashby_odyssey_live(page, page_adapter):
+    company = Companies.get_company("Odyssey")
+    assert company in Companies.filter_companies(category="ai")
+    assert company.scraper_type is ScrapeAshbyhq and company.headless
+    jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
+    links = page.locator(ScrapeAshbyhq._job_locator).evaluate_all(
+        "(cards) => cards.map(card => card.href)"
+    )
+    assert jobs
+    assert len(jobs) == len(links)
+    assert {job["link"] for job in jobs} == set(links)
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)

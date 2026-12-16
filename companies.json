@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Odyssey",
+            "jobs_url": "https://jobs.ashbyhq.com/odysseyml",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://odyssey.ml",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "DeepL",
             "jobs_url": "https://jobs.ashbyhq.com/DeepL",
             "scraper": "ASHBYHQ",
