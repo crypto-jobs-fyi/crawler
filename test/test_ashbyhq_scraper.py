@@ -123,12 +123,16 @@ def test_ashby_odyssey_live(page, page_adapter):
     assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)
 
 
-def test_ashby_synthesia_live(page, page_adapter):
-    company = Companies.get_company("Synthesia")
+@pytest.mark.parametrize(
+    ("company_name", "board"),
+    [("Synthesia", "synthesia"), ("TigerData", "TigerData")],
+)
+def test_ashby_tech_live(page, page_adapter, company_name, board):
+    company = Companies.get_company(company_name)
     assert company in Companies.filter_companies(category="tech")
     assert company.scraper_type is ScrapeAshbyhq and company.headless
     jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
-    response = page.request.get("https://api.ashbyhq.com/posting-api/job-board/synthesia")
+    response = page.request.get(f"https://api.ashbyhq.com/posting-api/job-board/{board}")
     assert response.ok
     positions = [job for job in response.json()["jobs"] if job.get("isListed") is not False]
     assert jobs

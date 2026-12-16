@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "TigerData",
+            "jobs_url": "https://jobs.ashbyhq.com/TigerData",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.tigerdata.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Atlassian",
             "jobs_url": "https://www.atlassian.com/company/careers/all-jobs",
             "scraper": "ATLASSIAN",
