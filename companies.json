@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Tether",
+            "jobs_url": "https://careers.tether.io/jobs",
+            "scraper": "TETHER",
+            "company_url": "https://tether.io",
+            "category": "crypto",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "LM Studio",
             "jobs_url": "https://lmstudio.ai/careers",
             "scraper": "LM_STUDIO",

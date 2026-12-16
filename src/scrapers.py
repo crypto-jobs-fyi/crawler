@@ -49,6 +49,7 @@ from src.scrape_jane_street import ScrapeJaneStreet
 from src.scrape_atlassian import ScrapeAtlassian
 from src.scrape_hibob import ScrapeHiBob
 from src.scrape_lm_studio import ScrapeLMStudio
+from src.scrape_tether import ScrapeTether
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -100,3 +101,4 @@ class Scrapers:
     ATLASSIAN = ScrapeAtlassian
     HIBOB = ScrapeHiBob
     LM_STUDIO = ScrapeLMStudio
+    TETHER = ScrapeTether
