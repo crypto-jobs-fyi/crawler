@@ -74,6 +74,7 @@ jobs:
               test/test_fireblocks_scraper.py
               test/test_gate_scraper.py
               test/test_oxylabs_scraper.py
+              test/test_lumenalta_scraper.py
           - shard: 5
             runner: ubuntu-latest
             tests: >-
