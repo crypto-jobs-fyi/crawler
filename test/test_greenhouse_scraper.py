@@ -67,6 +67,7 @@ def test_greenhouse_job_title_excludes_badge(page):
         ("MariaDB", "mariadbplc", "tech"),
         ("Nexaminds", "nexaminds", "ai"),
         ("Warp", "warp", "tech"),
+        ("Alpaca", "alpaca", "fintech"),
     ],
 )
 def test_configured_greenhouse_live(page, page_adapter, company_name, board, category):

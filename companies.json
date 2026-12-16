@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Alpaca",
+            "jobs_url": "https://job-boards.greenhouse.io/alpaca",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://alpaca.markets",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Invert",
             "jobs_url": "https://jobs.ashbyhq.com/invert",
             "scraper": "ASHBYHQ",
