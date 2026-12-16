@@ -121,3 +121,18 @@ def test_ashby_odyssey_live(page, page_adapter):
     assert {job["link"] for job in jobs} == set(links)
     assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
     assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)
+
+
+def test_ashby_synthesia_live(page, page_adapter):
+    company = Companies.get_company("Synthesia")
+    assert company in Companies.filter_companies(category="tech")
+    assert company.scraper_type is ScrapeAshbyhq and company.headless
+    jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
+    response = page.request.get("https://api.ashbyhq.com/posting-api/job-board/synthesia")
+    assert response.ok
+    positions = [job for job in response.json()["jobs"] if job.get("isListed") is not False]
+    assert jobs
+    assert len(jobs) == len(positions)
+    assert {job["link"] for job in jobs} == {position["jobUrl"] for position in positions}
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)

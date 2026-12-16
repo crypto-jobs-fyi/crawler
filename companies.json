@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Synthesia",
+            "jobs_url": "https://jobs.ashbyhq.com/synthesia",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.synthesia.io",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Odyssey",
             "jobs_url": "https://jobs.ashbyhq.com/odysseyml",
             "scraper": "ASHBYHQ",
