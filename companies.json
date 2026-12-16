@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "11x",
+            "jobs_url": "https://jobs.gem.com/11x-ai",
+            "scraper": "GEM",
+            "company_url": "https://www.11x.ai",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Warp",
             "jobs_url": "https://job-boards.greenhouse.io/warp",
             "scraper": "GREENHOUSE",
