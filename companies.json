@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Intrinsic",
+            "jobs_url": "https://www.intrinsic.ai/careers#roles",
+            "scraper": "INTRINSIC",
+            "company_url": "https://www.intrinsic.ai",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Synthesia",
             "jobs_url": "https://jobs.ashbyhq.com/synthesia",
             "scraper": "ASHBYHQ",
