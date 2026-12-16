@@ -44,13 +44,17 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
         assert "\n" not in job["location"], "Location should not contain newlines"
 
 
-def test_chime_greenhouse_live(page, page_adapter):
-    company = Companies.get_company("chime")
+@pytest.mark.parametrize(
+    ("company_name", "board"),
+    [("chime", "chime"), ("Ethos Life", "ethoslife")],
+)
+def test_fintech_greenhouse_live(page, page_adapter, company_name, board):
+    company = Companies.get_company(company_name)
     assert company in Companies.filter_companies(category="fintech")
     assert company.scraper_type is ScrapeGreenhouse and company.headless
     jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
 
-    response = page.request.get("https://boards-api.greenhouse.io/v1/boards/chime/jobs")
+    response = page.request.get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs")
     assert response.ok
     positions = response.json()["jobs"]
     assert jobs

@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Ethos Life",
+            "jobs_url": "https://job-boards.greenhouse.io/ethoslife",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://www.ethos.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Intrinsic",
             "jobs_url": "https://www.intrinsic.ai/careers#roles",
             "scraper": "INTRINSIC",
