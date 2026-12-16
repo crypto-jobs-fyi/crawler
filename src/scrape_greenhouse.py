@@ -31,7 +31,15 @@ def get_jobs(page, company):
         location_elem = elem.find_element(By.CSS_SELECTOR, 'p[class*="body--metadata"]')
         job_url = link_elem.get_attribute('href')
         location = location_elem.text
-        job_name = link_elem.find_element(By.CSS_SELECTOR, 'p[class*="body--medium"]').text
+        title_elem = link_elem.find_element(By.CSS_SELECTOR, 'p[class*="body--medium"]')
+        job_name = page.execute_script(
+            """
+            const title = arguments[0].cloneNode(true);
+            title.querySelectorAll('.tag-container').forEach(tag => tag.remove());
+            return title.textContent.trim();
+            """,
+            title_elem,
+        )
         job = {
             "company": company,
             "title": job_name,

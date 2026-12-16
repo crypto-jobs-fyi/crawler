@@ -1,6 +1,7 @@
 import pytest
-from src.scrape_greenhouse import ScrapeGreenhouse
+from src.scrape_greenhouse import ScrapeGreenhouse, get_jobs
 from src.company_item import CompanyItem
+from src.playwright_adapter import PlaywrightPageAdapter
 from src.scrapers import Scrapers
 from src.companies import Companies
 
@@ -44,6 +45,19 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
         assert "\n" not in job["location"], "Location should not contain newlines"
 
 
+def test_greenhouse_job_title_excludes_badge(page):
+    page.set_content("""
+        <table><tbody><tr class="job-post"><td><a href="https://example.com/job/1">
+          <p class="body--medium">AI Engineer<span class="tag-container">New</span></p>
+          <p class="body--metadata">Canada</p>
+        </a></td></tr></tbody></table>
+    """)
+    assert get_jobs(PlaywrightPageAdapter(page), "Nexaminds") == [{
+        "company": "Nexaminds", "title": "AI Engineer", "location": "Canada",
+        "link": "https://example.com/job/1",
+    }]
+
+
 @pytest.mark.parametrize(
     ("company_name", "board", "category"),
     [
@@ -51,6 +65,7 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
         ("Ethos Life", "ethoslife", "fintech"),
         ("ledgy", "ledgy", "fintech"),
         ("MariaDB", "mariadbplc", "tech"),
+        ("Nexaminds", "nexaminds", "ai"),
     ],
 )
 def test_configured_greenhouse_live(page, page_adapter, company_name, board, category):
@@ -64,8 +79,9 @@ def test_configured_greenhouse_live(page, page_adapter, company_name, board, cat
     positions = response.json()["jobs"]
     assert jobs
     assert len(jobs) == len(positions)
-    assert {job["link"].split("/jobs/")[-1].split("?")[0] for job in jobs} == {
-        str(position["id"]) for position in positions
+    assert {job["link"] for job in jobs} == {position["absolute_url"] for position in positions}
+    assert {job["link"]: job["title"] for job in jobs} == {
+        position["absolute_url"]: position["title"].strip() for position in positions
     }
     assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
     assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)

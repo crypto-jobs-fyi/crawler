@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Nexaminds",
+            "jobs_url": "https://boards.greenhouse.io/embed/job_board?for=nexaminds",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://nexaminds.ai",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "MariaDB",
             "jobs_url": "https://job-boards.eu.greenhouse.io/mariadbplc",
             "scraper": "GREENHOUSE",
