@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Gallatin",
+            "jobs_url": "https://jobs.ashbyhq.com/gallatin",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.gallatin.ai",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Alpaca",
             "jobs_url": "https://job-boards.greenhouse.io/alpaca",
             "scraper": "GREENHOUSE",

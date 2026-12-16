@@ -130,6 +130,7 @@ def test_ashby_odyssey_live(page, page_adapter):
         ("TigerData", "TigerData", "tech"),
         ("Payscale", "Payscale", "fintech"),
         ("Invert", "invert", "tech"),
+        ("Gallatin", "gallatin", "ai"),
     ],
 )
 def test_ashby_configured_live(page, page_adapter, company_name, board, category):
