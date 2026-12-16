@@ -3752,6 +3752,15 @@
             "category": "ai",
             "enabled": true,
             "headless": true
+        },
+        {
+            "name": "Point72",
+            "jobs_url": "https://careers.point72.com/",
+            "scraper": "POINT72",
+            "company_url": "https://point72.com",
+            "category": "fintech",
+            "enabled": true,
+            "headless": true
         }
     ]
 }

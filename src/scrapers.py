@@ -50,6 +50,7 @@ from src.scrape_atlassian import ScrapeAtlassian
 from src.scrape_hibob import ScrapeHiBob
 from src.scrape_lm_studio import ScrapeLMStudio
 from src.scrape_tether import ScrapeTether
+from src.scrape_point72 import ScrapePoint72
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -102,3 +103,4 @@ class Scrapers:
     HIBOB = ScrapeHiBob
     LM_STUDIO = ScrapeLMStudio
     TETHER = ScrapeTether
+    POINT72 = ScrapePoint72

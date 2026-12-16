@@ -85,6 +85,7 @@ jobs:
               test/test_radical_ai_scraper.py
               test/test_workato_scraper.py
               test/test_zcash_names_scraper.py
+              test/test_point72_scraper.py
 
     steps:
       - name: Checkout repository
