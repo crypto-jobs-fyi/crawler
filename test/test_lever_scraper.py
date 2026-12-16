@@ -3,6 +3,7 @@ import pytest
 from src.scrape_lever import ScrapeLever
 from src.company_item import CompanyItem
 from src.scrapers import Scrapers
+from src.companies import Companies
 
 
 
@@ -39,3 +40,19 @@ def test_lever_scraper(page_adapter, scraper, company):
         assert isinstance(job["title"], str) and len(job["title"]) > 0, "Job title should be non-empty string"
         assert job["link"].startswith("http"), "Job link should be a valid URL"
         assert isinstance(job["location"], str) and len(job["location"]) > 0, "Location should be non-empty string"
+
+
+def test_openx_lever_live(page, page_adapter):
+    company = Companies.get_company("OpenX")
+    assert company in Companies.filter_companies(category="tech")
+    assert company.scraper_type is ScrapeLever and company.headless
+    jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
+
+    response = page.request.get("https://api.lever.co/v0/postings/openx?mode=json")
+    assert response.ok
+    postings = response.json()
+    assert jobs
+    assert len(jobs) == len(postings)
+    assert {job["link"] for job in jobs} == {posting["hostedUrl"] for posting in postings}
+    assert all(set(job) == {"company", "title", "location", "link"} for job in jobs)
+    assert all(job["company"] == company.company_name and all(job.values()) for job in jobs)

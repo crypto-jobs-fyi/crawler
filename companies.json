@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "OpenX",
+            "jobs_url": "https://jobs.lever.co/openx",
+            "scraper": "LEVER",
+            "company_url": "https://www.openx.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Jane Street",
             "jobs_url": "https://www.janestreet.com/join-jane-street/open-roles/?type=experienced-candidates&location=all-locations",
             "scraper": "JANE_STREET",
