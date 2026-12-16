@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Invert",
+            "jobs_url": "https://jobs.ashbyhq.com/invert",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://invertbio.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Payscale",
             "jobs_url": "https://jobs.ashbyhq.com/Payscale",
             "scraper": "ASHBYHQ",
