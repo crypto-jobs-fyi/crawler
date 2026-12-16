@@ -46,6 +46,7 @@ from src.scrape_teamtailor import ScrapeTeamtailor
 from src.scrape_bamboohr import ScrapeBambooHR
 from src.scrape_intrinsic import ScrapeIntrinsic
 from src.scrape_jane_street import ScrapeJaneStreet
+from src.scrape_atlassian import ScrapeAtlassian
 
 class Scrapers:
     ROBINHOOD = ScrapeRobinhood
@@ -94,3 +95,4 @@ class Scrapers:
     BAMBOOHR = ScrapeBambooHR
     INTRINSIC = ScrapeIntrinsic
     JANE_STREET = ScrapeJaneStreet
+    ATLASSIAN = ScrapeAtlassian

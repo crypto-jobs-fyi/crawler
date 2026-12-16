@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "Atlassian",
+            "jobs_url": "https://www.atlassian.com/company/careers/all-jobs",
+            "scraper": "ATLASSIAN",
+            "company_url": "https://www.atlassian.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "OpenX",
             "jobs_url": "https://jobs.lever.co/openx",
             "scraper": "LEVER",
