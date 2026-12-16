@@ -1,6 +1,15 @@
 {
     "companies": [
         {
+            "name": "MariaDB",
+            "jobs_url": "https://job-boards.eu.greenhouse.io/mariadbplc",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://mariadb.com",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
+        },
+        {
             "name": "Digital Asset",
             "jobs_url": "https://digitalasset.careers.hibob.com/jobs",
             "scraper": "HIBOB",

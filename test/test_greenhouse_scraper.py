@@ -45,12 +45,17 @@ def test_greenhouse_scraper(page_adapter, scraper, company):
 
 
 @pytest.mark.parametrize(
-    ("company_name", "board"),
-    [("chime", "chime"), ("Ethos Life", "ethoslife"), ("ledgy", "ledgy")],
+    ("company_name", "board", "category"),
+    [
+        ("chime", "chime", "fintech"),
+        ("Ethos Life", "ethoslife", "fintech"),
+        ("ledgy", "ledgy", "fintech"),
+        ("MariaDB", "mariadbplc", "tech"),
+    ],
 )
-def test_fintech_greenhouse_live(page, page_adapter, company_name, board):
+def test_configured_greenhouse_live(page, page_adapter, company_name, board, category):
     company = Companies.get_company(company_name)
-    assert company in Companies.filter_companies(category="fintech")
+    assert company in Companies.filter_companies(category=category)
     assert company.scraper_type is ScrapeGreenhouse and company.headless
     jobs = company.scraper_type().getJobs(page_adapter, company.jobs_url, company.company_name)
 
