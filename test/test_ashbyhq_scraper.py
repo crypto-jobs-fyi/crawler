@@ -131,6 +131,7 @@ def test_ashby_odyssey_live(page, page_adapter):
         ("Payscale", "Payscale", "fintech"),
         ("Invert", "invert", "tech"),
         ("Gallatin", "gallatin", "ai"),
+        ("Neural Concept", "neuralconcept", "ai"),
     ],
 )
 def test_ashby_configured_live(page, page_adapter, company_name, board, category):

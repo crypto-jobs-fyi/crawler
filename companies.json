@@ -3788,6 +3788,15 @@
             "category": "tech",
             "enabled": true,
             "headless": true
+        },
+        {
+            "name": "Neural Concept",
+            "jobs_url": "https://jobs.ashbyhq.com/neuralconcept",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://www.neuralconcept.com",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
         }
     ]
 }
