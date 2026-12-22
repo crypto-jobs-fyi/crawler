@@ -1,748 +1,2734 @@
 {
     "data": [
         {
-            "company": "bitso",
-            "title": "Growth Marketing Specialist (B2B)",
-            "location": "Mexico City, Cuauht\u00e9moc (Hybrid)",
-            "link": "https://bitso.bamboohr.com/careers/1002"
+            "company": "Tether",
+            "title": "AI Filmmaker (100% Remote Worldwide)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/ai-filmmaker-100-remote-worldwide-1"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Harness Engineer (100% Remote, Worldwide)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/ai-harness-engineer-100-remote-worldwide-3"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-agentic-post-training-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Kernel & Inference Research) - 100% Remote Worldwide",
+            "location": "Remote / Andorra la Vella, Andorra",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-kernel-inference-optimization-100-remoteworldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-16"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Abu Dhabi, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-14"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-11"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-10"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-8"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization) - 100% Remote Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Multi-Modal Agents)",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents-6"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Multi-Modal Agents)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents-4"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-8"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-6"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-3"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Researcher (100% remote - Worldwide)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-researcher-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-ire"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-port"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-sp"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-uk"
+        },
+        {
+            "company": "Tether",
+            "title": "Blockchain & DeFi Partnerships Manager - RWAs (100% REMOTE)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/blockchain-defi-partnerships-manager-rwas-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Corporate Development Portfolio Manager ( Fintech & Digital assets)",
+            "location": "Remote / Luxemburg, Luxembourg",
+            "link": "https://tether.recruitee.com/o/corporate-development-portfolio-manager-fintech-digital-assets-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Credit Lead (Underwriter)-fintech & payments expertise",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/credit-lead-underwriter-fintech-payments-expertise"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Bucharest, Romania",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Relations Manager - WDK",
+            "location": "Remote / Budapest, Hungary",
+            "link": "https://tether.recruitee.com/o/developer-relations-manager-wdk-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Relations Manager - WDK",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/developer-relations-manager-wdk-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Executive Assistant (100% remote)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/executive-assistant-100-remote-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Manager - Ivory Coast",
+            "location": "Remote / Yamoussoukro, C\u00f4te d'Ivoire",
+            "link": "https://tether.recruitee.com/o/expansion-manager-ivory-coast-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Manager Indonesia",
+            "location": "Remote / Jakarta, Indonesia",
+            "link": "https://tether.recruitee.com/o/expansion-manager-indonesia-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Performance and Insights Analyst",
+            "location": "Remote / Luxemburg, Luxembourg",
+            "link": "https://tether.recruitee.com/o/expansion-performance-and-insights-analyst-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Performance and Insights Analyst",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/expansion-performance-and-insights-analyst-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Strategy Manager (100% REMOTE)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Strategy Manager (100% REMOTE)",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Strategy Manager (100% REMOTE)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Financial Controller (VC or Hedge Fund- Investment Accountant)",
+            "location": "Hybrid / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/financial-controller-vc-or-hedge-fund-investment-accountant"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Stockholm, Sweden",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-sweden"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-georgia"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Yerevan, Armenia",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-armenia"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Islamabad, Pakistan",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-pakistan"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Medellin, Colombia",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-colombia"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer (100% remote - Worldwide)",
+            "location": "Remote / Tiran\u00eb, Albania",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-15"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-12"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-16"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Warsaw, Poland",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-11"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / San Francisco, United States",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / Milano, Italy",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Regulatory Affairs - Japan",
+            "location": "Remote / Osaka, Japan",
+            "link": "https://tether.recruitee.com/o/head-of-regulatory-affairs-japan-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Systems Integrators & Technical Alliances",
+            "location": "Remote / Bucharest, Romania",
+            "link": "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Systems Integrators & Technical Alliances",
+            "location": "Remote / San Francisco, United States",
+            "link": "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Systems Integrators & Technical Alliances",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Underwriting - Digital Asset Financing",
+            "location": "Remote / Munich, Germany",
+            "link": "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Underwriting - Digital Asset Financing",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing-1"
+        },
+        {
+            "company": "Tether",
+            "title": "HRIS & People Technology Operations Specialist",
+            "location": "Remote / Warsaw, Poland",
+            "link": "https://tether.recruitee.com/o/hris-people-technology-operations-specialist-3"
+        },
+        {
+            "company": "Tether",
+            "title": "HRIS & People Technology Operations Specialist",
+            "location": "Remote / Tallinn, Estonia",
+            "link": "https://tether.recruitee.com/o/hris-people-technology-operations-specialistestonia"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote-2"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "P2P Node.js Engineer - Holepunch (100% Remote, Worldwide)",
+            "location": "Remote / Brasilia, Brazil",
+            "link": "https://tether.recruitee.com/o/p2p-nodejs-engineer-holepunch-100-remote-worldwide-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-ire"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-geo"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-sp"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-uk"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Copenhagen, Denmark",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-11"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Yerevan, Armenia",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-9"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Athens, Greece",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Montreal, Canada",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Lahore, Pakistan",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-9"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Yerevan, Armenia",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-2"
+        },
+        {
+            "company": "Tether",
+            "title": "Regulatory Affairs and Licensing- Francophone Africa Lead",
+            "location": "Remote / Yamoussoukro, C\u00f4te d'Ivoire",
+            "link": "https://tether.recruitee.com/o/regulatory-affairs-and-licensing-francophone-africa-lead"
+        },
+        {
+            "company": "Tether",
+            "title": "Regulatory Affairs and Licensing Lead - Mexico and Colombia",
+            "location": "Remote / Mexico City, Mexico",
+            "link": "https://tether.recruitee.com/o/regulatory-affairs-and-licensing-lead-mexico-and-colombia-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / Stockholm, Sweden",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-9"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Bogot\u00e1, Colombia",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Berlin, Germany",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Devops Engineer (100% Remote, Worldwide)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/senior-devops-engineer-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Warsaw, Poland",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-poland"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Tallinn, Estonia",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-estonia"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Milano, Italy",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-analyst"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Warsaw, Poland",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-14"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-12"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-10"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Prague, Czechia",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-8"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-arg"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-sw"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-port"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-uae"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "VP of Tech Expansion (100% REMOTE)",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/vp-of-tech-expansion-100-remote-5"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Harness Engineer (100% Remote, Worldwide)",
+            "location": "Remote / Copenhagen, Denmark",
+            "link": "https://tether.recruitee.com/o/ai-harness-engineer-100-remote-worldwide-4"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Inference Engineer QVAC (100% remote Worldwide)",
+            "location": "Remote / Bogot\u00e1, Colombia",
+            "link": "https://tether.recruitee.com/o/ai-inference-engineer-qvac-100-remote-worldwide-1"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-zurich"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-15"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-13"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / Sao Paulo, Brazil",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-12"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-9"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Model Compression & Quantization)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Multi-Modal & Vision) - 100% Remote Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-vision-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Multi-Modal Agents)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents-5"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Multi-Modal Agents)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-7"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-4"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-1"
+        },
+        {
+            "company": "Tether",
+            "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal) - 100% Remote Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-swi"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-geo"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-uae"
+        },
+        {
+            "company": "Tether",
+            "title": "Applied Protocol Cryptographer (100% remote)",
+            "location": "Remote / Delhi, India",
+            "link": "https://tether.recruitee.com/o/applied-protocol-cryptographer-100-remote-ind"
+        },
+        {
+            "company": "Tether",
+            "title": "Bare Developer (100% Remote - Worldwide) - C / JavaScript",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/bare-developer-100-remote-worldwide-c-javascript-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Blockchain Expansion Manager (100% remote)",
+            "location": "Remote / Milano, Italy",
+            "link": "https://tether.recruitee.com/o/blockchain-expansion-manager-100-remote-8"
+        },
+        {
+            "company": "Tether",
+            "title": "Corporate Development Portfolio Manager ( Fintech & Digital assets)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/corporate-development-portfolio-manager-fintech-digital-assets-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-2"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Productivity Engineer (100% Remote)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Relations Manager - WDK",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/developer-relations-manager-wdk-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Relations Manager - WDK",
+            "location": "Remote / Bucharest, Romania",
+            "link": "https://tether.recruitee.com/o/developer-relations-manager-wdk-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Developer Relations Manager - WDK",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/developer-relations-manager-wdk"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Manager - Cote d\u2019Ivoire",
+            "location": "Remote / Yamoussoukro, C\u00f4te d'Ivoire",
+            "link": "https://tether.recruitee.com/o/expansion-manager-cote-divoire-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Manager-South East Asia ( Fintech & digital assets exposure)",
+            "location": "Remote / Islamabad, Pakistan",
+            "link": "https://tether.recruitee.com/o/expansion-manager-south-east-asia-fintech-digital-assets-exposure"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Performance and Insights Analyst",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/expansion-performance-and-insights-analyst-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Performance and Insights Analyst",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/expansion-performance-and-insights-analyst-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Performance and Insights Analyst",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/expansion-performance-and-insights-analyst"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Strategy Manager (100% REMOTE)",
+            "location": "Remote / Milano, Italy",
+            "link": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Expansion Strategy Manager (100% REMOTE)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/expansion-strategy-manager-100-remote-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Finance Analyst",
+            "location": "Hybrid / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/finance-analyst"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Lagos, Nigeria",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-nigeria"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Amsterdam, Netherlands",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-netherlands"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Bucharest, Romania",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-romania"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-italy"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-india"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer",
+            "location": "Remote / Sao Paulo, Brazil",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-brazil"
+        },
+        {
+            "company": "Tether",
+            "title": "Frontend Desktop Engineer (Internal)",
+            "location": "Remote / Tiran\u00eb, Albania",
+            "link": "https://tether.recruitee.com/o/frontend-desktop-engineer-internal"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-13"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-14"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-10"
+        },
+        {
+            "company": "Tether",
+            "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-9"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of AI Expansion",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/head-of-ai-expansion-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Regulatory Affairs-Europe ( Digital Assets & Fintech exposure)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/head-of-regulatory-affairs-europe-digital-assets-fintech-exposure"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Regulatory Affairs - Japan",
+            "location": "Remote / Tokyo, Japan",
+            "link": "https://tether.recruitee.com/o/head-of-regulatory-affairs-japan"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Systems Integrators & Technical Alliances",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Systems Integrators & Technical Alliances",
+            "location": "Remote / Munich, Germany",
+            "link": "https://tether.recruitee.com/o/head-of-systems-integrators-technical-alliances-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Underwriting - Digital Asset Financing",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Underwriting - Digital Asset Financing",
+            "location": "Remote / Luxemburg, Luxembourg",
+            "link": "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Head of Underwriting - Digital Asset Financing",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/head-of-underwriting-digital-asset-financing"
+        },
+        {
+            "company": "Tether",
+            "title": "HRIS & People Technology Operations Specialist",
+            "location": "Remote / Budapest, Hungary",
+            "link": "https://tether.recruitee.com/o/hris-people-technology-operations-specialist-hungray"
+        },
+        {
+            "company": "Tether",
+            "title": "Legal Operations Assistant",
+            "location": "Remote / San Salvador, El Salvador",
+            "link": "https://tether.recruitee.com/o/legal-operations-assistant-2"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote)",
+            "location": "Remote / Lahore, Pakistan",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote)",
+            "location": "Remote / Yerevan, Armenia",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/mobile-engineer-react-native-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-sw"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-uae"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Lisbon, Portugal",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-port"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead (QVAC) (100% remote)",
+            "location": "Remote / Delhi, India",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-india"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Tel Aviv, Israel",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-12"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Montreal, Canada",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-10"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Andorra la Vella, Andorra",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-8"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Nicosia, Cyprus",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Bangalore, India",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-8"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Product Manager On-Ramp & Swap (100% remote)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/product-manager-on-ramp-swap-100-remote-1"
+        },
+        {
+            "company": "Tether",
+            "title": "Regulatory Affairs & licensing Expert (Thailand Lead)",
+            "location": "Remote / Bangkok, Thailand",
+            "link": "https://tether.recruitee.com/o/regulatory-affairs-licensing-expert-thailand-lead"
+        },
+        {
+            "company": "Tether",
+            "title": "Regulatory Affairs and Licensing -  Southern Africa Lead (100% remote)",
+            "location": "Remote / Johannesburg, South Africa",
+            "link": "https://tether.recruitee.com/o/regulatory-affairs-and-licensing-southern-africa-lead-100-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Research Engineer Intern (Multimodal LLM)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/research-engineer-intern-videomultimodal-llm-remote"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / Brussels, Belgium",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-5"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide-3"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Business Analyst - M&A (100% remote Worldwide)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/senior-business-analyst-ma-100-remote-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Sao Paulo, Brazil",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-8"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Mexico City, Mexico",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-6"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / Warsaw, Poland",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-4"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Compliance Specialist (Regulatory Compliance)",
+            "location": "Remote / United Kindom, United Kingdom",
+            "link": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
+            "location": "Remote / Prague, Czechia",
+            "link": "https://tether.recruitee.com/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide-17"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-ireland"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Zagreb, Croatia",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-croatia"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Strategic Sourcing Specialist",
+            "location": "Remote / Rome, Italy",
+            "link": "https://tether.recruitee.com/o/seniorstrategicsourcingspecialist-rome"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Dubai, United Arab Emirates",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-13"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Lugano, Switzerland",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-11"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Barcelona, Spain",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-9"
+        },
+        {
+            "company": "Tether",
+            "title": "Senior Technical Product Manager - Keet (100% Remote)",
+            "location": "Remote / Buenos Aires, Argentina",
+            "link": "https://tether.recruitee.com/o/senior-technical-product-manager-keet-100-remote-7"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/technical-content-creator-worldwide"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Delhi, India",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-ind"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Dublin, Ireland",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-ire"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Tbilisi, Georgia",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-100-remote-geo"
+        },
+        {
+            "company": "Tether",
+            "title": "Technical Product Manager, P2P Core (100% Remote)",
+            "location": "Remote / Madrid, Spain",
+            "link": "https://tether.recruitee.com/o/technical-product-manager-p2p-core-sp"
+        },
+        {
+            "company": "Tether",
+            "title": "Trading Operations associate ( hedge-fund exposure)",
+            "location": "Remote / London, United Kingdom",
+            "link": "https://tether.recruitee.com/o/trading-operations-associate-hedge-fund-exposure"
+        },
+        {
+            "company": "Tether",
+            "title": "VP of Tech Expansion (100% REMOTE)",
+            "location": "Remote / Singapore, Singapore",
+            "link": "https://tether.recruitee.com/o/vp-of-tech-expansion-100-remote-4"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Associate General Counsel - NYC",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/4c1440f4-08d2-4672-adce-1f8669a7fc2a"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior CX Solutions Manager - HK",
+            "location": "Hong Kong, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/6a9ebb01-5c94-44dc-99bb-f97ddc7c8d54"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Staff CX Software Engineer-UK",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/42235cbd-bd22-4be3-997c-0169fa3f48c1"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior CX Solutions Manager - US",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/e10b377a-af9f-431d-94c4-34ccc8b74b3e"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Software Engineer - Canton Network Team",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/3c0fa559-865a-4d5a-9d01-1ba6b041daf2"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Backend Software Engineer - SDK",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/9452000a-89ea-447a-9a1f-0ec3f8ca2c01"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Staff Software Engineer, Ledger - CH",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/c6eed374-525d-40c8-a4b3-b0f84b84f548"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Director of Engineering",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/4b94033d-7a58-4674-acaa-a83297795f61"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Software Engineer - Canton Network Team",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/81807545-72ce-4075-b991-8d34b7d91272"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Software Engineer, Financial Engineering",
+            "location": "Hong Kong, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/4a3fc35e-d950-4f6a-af5e-daf8aa8ac6ac"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Frontend Engineer, Financial Engineering - CH",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/a4d359f8-c6f0-4972-af92-96d3667734bb"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Software Engineer, Financial Engineering",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/d2d8da2a-08f6-42d5-95e6-ef660135a7a1"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Frontend Engineer, Financial Engineering - UK",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/eb9b5d2c-6e4d-42f3-bb26-77adfcd3627a"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Brand Designer",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/c8dd9c86-db69-47b5-8683-2872d3b37177"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Events Manager - NYC",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/f6b145c8-0c20-44a7-a953-aa1f89210a1b"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Documentation Lead",
+            "location": "Hong Kong, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/3e5d905e-0f41-4106-8aab-bc4db6057699"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Technical Product Manager - SDK",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/3e97aa5f-4d2b-4c78-8422-f1e292e7555e"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Technical Product Manager - Ledger",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/78ce1c38-6c80-4f29-953f-7607fa5122fb"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager, Splice - CH",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/2de5e249-888d-417b-8cd6-c51096f3a83d"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Documentation Lead",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/26641874-678c-455e-acf9-a536154f2be6"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager - Stablecoins & Payments - CH",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/7f5ab8f6-06a7-49e2-b5dd-36eb0b00a6d4"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager, Canton Network Ecosystem",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/daa1134f-d435-4439-beed-95cc1318b499"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Product Manager - Financial Apps",
+            "location": "Switzerland, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/bf0d9b33-53e1-4813-baad-d5557d7fc54a"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Documentation Lead",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/0785aee2-3fb4-4a2b-86cd-c8fd33848e84"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager - Stablecoins & Payments - UK",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/9fbb415c-ade2-40cb-a8f4-4ed1dbafdf3c"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager, Splice - US",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/0683ed6d-f595-4d09-8de8-eff27ca2121c"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager - Stablecoins & Payments - NYC",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/21b0d3b5-a555-4172-801b-4b1e7d9ad7fc"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Principal Product Manager, Canton Network Ecosystem",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/f3812d90-4896-4ec8-8f9f-a1de690da10a"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Senior Director of Sales - Banking - UK",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/a66b1a06-7427-4bf7-bc80-a97e6167bc29"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "APPSEC Security Engineer",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/42f9b066-1e53-42b8-8c7c-de54ede087b7"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Technical Support Engineer - HK",
+            "location": "Hong Kong, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/9f630760-b2aa-40aa-8dd1-61919a218146"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Technical Support Engineer - UK",
+            "location": "UK, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/d7c10232-e13d-46a1-abc1-842e37a9f036"
+        },
+        {
+            "company": "Digital Asset",
+            "title": "Technical Support Engineer - NYC",
+            "location": "US, Hybrid",
+            "link": "https://digitalasset.careers.hibob.com/jobs/1c86796c-b926-4fe7-86d4-1547a016c725"
         },
         {
             "company": "bitso",
-            "title": "Head of VIP Accounts",
-            "location": "Mexico City, Cuauht\u00e9moc (Hybrid)",
-            "link": "https://bitso.bamboohr.com/careers/1012"
-        },
-        {
-            "company": "bitso",
-            "title": "Onboarding Operations Analyst",
-            "location": "Mexico City, Cuauht\u00e9moc",
-            "link": "https://bitso.bamboohr.com/careers/1010"
-        },
-        {
-            "company": "bitso",
-            "title": "Senior Sales Executive - Bitso Business",
-            "location": "Mexico City, Cuauht\u00e9moc (Hybrid)",
-            "link": "https://bitso.bamboohr.com/careers/1009"
-        },
-        {
-            "company": "fireblocks",
-            "title": "AMER Regional Marketing Manager",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4736191006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Director, (Mexico and Central America)",
-            "location": "Mexico City, Mexico City, Mexico",
-            "link": "https://www.fireblocks.com/careers/positions/4734708006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Salesforce Administrator",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4735330006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Engineer",
-            "location": "Toronto, Ontario, Canada",
-            "link": "https://www.fireblocks.com/careers/positions/4735162006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Engineer",
-            "location": "United States",
-            "link": "https://www.fireblocks.com/careers/positions/4735161006"
-        },
-        {
-            "company": "fireblocks",
-            "title": "Sales Engineer",
-            "location": "New York",
-            "link": "https://www.fireblocks.com/careers/positions/4735159006"
+            "title": "Product Director",
+            "location": "Remote",
+            "link": "https://bitso.bamboohr.com/careers/1014"
         },
         {
             "company": "circle",
-            "title": "Principal Security Engineer, Detection And Response (Security And AI Data Platform)",
-            "location": "undefined:\nIreland",
-            "link": "https://careers.circle.com/us/en/job/JR101051/Principal-Security-Engineer-Detection-and-Response-Security-and-AI-Data-Platform"
+            "title": "Senior Talent Acquisition Partner (6 Month Fixed Term)",
+            "location": "undefined:\nIndia",
+            "link": "https://careers.circle.com/us/en/job/JR101253/Senior-Talent-Acquisition-Partner-6-Month-Fixed-Term"
         },
         {
             "company": "circle",
-            "title": "Senior Director, SEC Reporting And Technical Accounting",
+            "title": "Principal Product Manager",
             "location": "US",
-            "link": "https://careers.circle.com/us/en/job/JR101245/Senior-Director-SEC-Reporting-and-Technical-Accounting"
+            "link": "https://careers.circle.com/us/en/job/JR101221/Principal-Product-Manager"
         },
         {
             "company": "binance",
-            "title": "Security Engineer, Application Security & Penetration Testing (APAC Remote)",
-            "location": "Hong Kong; Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5071820101"
+            "title": "Affiliate Relationship Manager (APAC)",
+            "location": "Hong Kong; Malaysia; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5079934101"
         },
         {
             "company": "binance",
-            "title": "AI Evaluation Product Manager",
-            "location": "Hong Kong",
-            "link": "https://www.binance.com/en/careers/job?id=5077744101"
+            "title": "User Journey Operations Specialist",
+            "location": "Hong Kong; Malaysia; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5079121101"
         },
         {
             "company": "binance",
-            "title": "AI Evaluation Product Manager - Data",
-            "location": "Hong Kong",
-            "link": "https://www.binance.com/en/careers/job?id=5077743101"
-        },
-        {
-            "company": "binance",
-            "title": "KYB Product Manager",
-            "location": "Hong Kong; Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5073275101"
-        },
-        {
-            "company": "binance",
-            "title": "Product Manager, On-chain Trading (DEX & CEX-DEX)",
-            "location": "Hong Kong",
-            "link": "https://www.binance.com/en/careers/job?id=5057155101"
-        },
-        {
-            "company": "binance",
-            "title": "IT Support Engineer",
-            "location": "Singapore",
-            "link": "https://www.binance.com/en/careers/job?id=5073273101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior Cloud AI Engineer (Legal Product)",
-            "location": "United States",
-            "link": "https://www.binance.com/en/careers/job?id=5002232101"
-        },
-        {
-            "company": "binance",
-            "title": "Senior QC Specialist",
-            "location": "United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5054695101"
-        },
-        {
-            "company": "binance",
-            "title": "Team Lead \u2014 Compliance Monitoring, Assurance & Testing (CMAT)",
-            "location": "United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5002226101"
-        },
-        {
-            "company": "binance",
-            "title": "Community & Events Manager (SEA)",
-            "location": "Indonesia; Philippines",
-            "link": "https://www.binance.com/en/careers/job?id=5002657101"
-        },
-        {
-            "company": "binance",
-            "title": "KOC BD & Operations Specialist- APAC",
-            "location": "Hong Kong; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5071985101"
-        },
-        {
-            "company": "binance",
-            "title": "PR Manager, Pakistan",
-            "location": "Pakistan",
-            "link": "https://www.binance.com/en/careers/job?id=5002236101"
-        },
-        {
-            "company": "binance",
-            "title": "Global Head of Brand Marketing",
-            "location": "Hong Kong; Malaysia; Taiwan; United Arab Emirates; United Kingdom",
-            "link": "https://www.binance.com/en/careers/job?id=5076301101"
-        },
-        {
-            "company": "binance",
-            "title": "Product Marketing Manager",
-            "location": "Bahrain; United Arab Emirates",
-            "link": "https://www.binance.com/en/careers/job?id=5052694101"
-        },
-        {
-            "company": "binance",
-            "title": "Binance Accelerator Program - Business Operations (Binance Pay)",
+            "title": "Senior Client Engineer - Social",
             "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5077767101"
+            "link": "https://www.binance.com/en/careers/job?id=5078139101"
         },
         {
             "company": "binance",
-            "title": "Binance Accelerator Program - Creator Partnership",
-            "location": "Kazakhstan; Kyrgyzstan",
-            "link": "https://www.binance.com/en/careers/job?id=5073956101"
-        },
-        {
-            "company": "binance",
-            "title": "Binance Content Editor",
-            "location": "Malaysia; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5073954101"
-        },
-        {
-            "company": "binance",
-            "title": "Customer Service Representative (Arabic & English)",
-            "location": "Malaysia",
-            "link": "https://www.binance.com/en/careers/job?id=5057294101"
-        },
-        {
-            "company": "binance",
-            "title": "Customer Service Representative ( French & English)",
-            "location": "Portugal; Turkey",
-            "link": "https://www.binance.com/en/careers/job?id=5045085101"
-        },
-        {
-            "company": "binance",
-            "title": "Customer Service Representative ( Ukrainian & English)",
-            "location": "Ukraine",
-            "link": "https://www.binance.com/en/careers/job?id=5073671101"
-        },
-        {
-            "company": "binance",
-            "title": "Talent Acquisition - Tech Sourcer (6 months contract, Remote)",
+            "title": "Front-end Developer (Futures)",
             "location": "Hong Kong; Singapore; Taiwan",
-            "link": "https://www.binance.com/en/careers/job?id=5002631101"
+            "link": "https://www.binance.com/en/careers/job?id=5072103101"
+        },
+        {
+            "company": "binance",
+            "title": "DevOps Architect",
+            "location": "Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5082396101"
+        },
+        {
+            "company": "binance",
+            "title": "AI Innovation Associate-Remote",
+            "location": "Australia; Hong Kong; Japan; Macau; Malaysia; New Zealand; Singapore; Taiwan; Thailand; United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5086691101"
+        },
+        {
+            "company": "binance",
+            "title": "Binance Accelerator Program - Security - Content & Product Operations",
+            "location": "Hong Kong; Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5075910101"
+        },
+        {
+            "company": "binance",
+            "title": "Anti-Bribery & Corruption (ABC) Specialist",
+            "location": "Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5078042101"
+        },
+        {
+            "company": "binance",
+            "title": "Monitor Liaison Office - Project Coordinator",
+            "location": "Singapore; United Arab Emirates; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5078031101"
+        },
+        {
+            "company": "binance",
+            "title": "Compliance Training Specialist- 12 months contract",
+            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5059048101"
+        },
+        {
+            "company": "binance",
+            "title": "Brand KOL (South Africa)",
+            "location": "South Africa",
+            "link": "https://www.binance.com/en/careers/job?id=5079283101"
+        },
+        {
+            "company": "binance",
+            "title": "Events & Community Intern(Brazil)",
+            "location": "Brazil",
+            "link": "https://www.binance.com/en/careers/job?id=5054520101"
+        },
+        {
+            "company": "binance",
+            "title": "PMO - Regional KOL (APAC Remote)",
+            "location": "Hong Kong; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5079285101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Growth Operations Manager (TradFi Ops - Greater China)",
+            "location": "Hong Kong; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5079321101"
+        },
+        {
+            "company": "binance",
+            "title": "Product Operations Manager",
+            "location": "Hong Kong",
+            "link": "https://www.binance.com/en/careers/job?id=5082464101"
+        },
+        {
+            "company": "binance",
+            "title": "Recommendation Strategy PM",
+            "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5086471101"
+        },
+        {
+            "company": "binance",
+            "title": "Global Financial Crime/Sanctions Counsel",
+            "location": "Hong Kong; Singapore",
+            "link": "https://www.binance.com/en/careers/job?id=5080168101"
+        },
+        {
+            "company": "binance",
+            "title": "Litigation Counsel",
+            "location": "United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5078856101"
+        },
+        {
+            "company": "binance",
+            "title": "Senior Privacy Counsel",
+            "location": "Belgium; Brazil; Portugal; Spain; United Kingdom",
+            "link": "https://www.binance.com/en/careers/job?id=5051849101"
+        },
+        {
+            "company": "binance",
+            "title": "Customer Service Representative (Chinese & English)",
+            "location": "Malaysia; Taiwan",
+            "link": "https://www.binance.com/en/careers/job?id=5082735101"
+        },
+        {
+            "company": "binance",
+            "title": "Finance Manager (Pakistan)",
+            "location": "Pakistan",
+            "link": "https://www.binance.com/en/careers/job?id=5079971101"
+        },
+        {
+            "company": "binance",
+            "title": "Internal Controls Lead",
+            "location": "Singapore; United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5080497101"
+        },
+        {
+            "company": "binance",
+            "title": "HR Business Partner",
+            "location": "Hong Kong; Malaysia; Singapore; United Arab Emirates",
+            "link": "https://www.binance.com/en/careers/job?id=5028795101"
         },
         {
             "company": "Swissquote",
-            "title": "Head of Banking Operations",
-            "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000167264360-head-of-banking-operations"
+            "title": "Credit & Collateral Operations",
+            "location": "Gland Switzerland",
+            "link": "https://jobs.smartrecruiters.com/Swissquote/744000167685514-credit-collateral-operations-"
         },
         {
             "company": "Swissquote",
-            "title": "Fraud Solution Engineer / Python",
-            "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000166960869-fraud-solution-engineer-python"
+            "title": "Liquidity and Interest Rate Risk Specialist (1LoD)",
+            "location": "Gland Switzerland",
+            "link": "https://jobs.smartrecruiters.com/Swissquote/744000167388549-liquidity-and-interest-rate-risk-specialist-1lod-"
         },
         {
             "company": "Swissquote",
-            "title": "Client Service Representative (6 mois)",
-            "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000167111605-client-service-representative-6-mois-"
-        },
-        {
-            "company": "Swissquote",
-            "title": "Compliance Officer \u2013 Onboarding, Reviews and Advisory Team",
-            "location": "Switzerland Gland",
-            "link": "https://jobs.smartrecruiters.com/Swissquote/744000166960245-compliance-officer-onboarding-reviews-and-advisory-team"
+            "title": "HNWI Client Lifecycle Associate",
+            "location": "Gland Switzerland",
+            "link": "https://jobs.smartrecruiters.com/Swissquote/744000168168529-hnwi-client-lifecycle-associate"
         },
         {
             "company": "ripple",
-            "title": "Manager, Software Engineering - Payments",
+            "title": "Manager, Red Team",
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8498860/"
+        },
+        {
+            "company": "ripple",
+            "title": "Staff Security Engineer, Product Security",
+            "location": "New York, NY, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8498696/"
+        },
+        {
+            "company": "ripple",
+            "title": "Staff Security Engineer, Product Security",
             "location": "San Francisco, CA, US",
-            "link": "https://ripple.com/careers/all-jobs/job/7786561/"
+            "link": "https://ripple.com/careers/all-jobs/job/8498684/"
         },
         {
             "company": "ripple",
-            "title": "Senior Security Engineer, Custody & Identity",
+            "title": "Staff Security Engineer, Product Security",
             "location": "London, UK",
-            "link": "https://ripple.com/careers/all-jobs/job/8474484/"
+            "link": "https://ripple.com/careers/all-jobs/job/8498692/"
         },
         {
             "company": "ripple",
-            "title": "Internal Audit Manager",
-            "location": "London, UK",
-            "link": "https://ripple.com/careers/all-jobs/job/8484588/"
+            "title": "Staff Software Engineer - Trust Platform",
+            "location": "San Francisco, CA, US",
+            "link": "https://ripple.com/careers/all-jobs/job/8495698/"
+        },
+        {
+            "company": "dragonflycapital",
+            "title": "Head of Social - Dragonfly Portfolio",
+            "location": "US (Remote) \u2022 Remote",
+            "link": "https://jobs.gem.com/dragonfly-careers/am9icG9zdDo5wj4VktbxZZmKTr720Q2G"
+        },
+        {
+            "company": "dragonflycapital",
+            "title": "ML Engineer, Reinforcement Learning - Dragonfly Portfolio",
+            "location": "San Francisco, New York City \u2022 Hybrid",
+            "link": "https://jobs.gem.com/dragonfly-careers/am9icG9zdDqYlY4LeUK9R4JXjeZm-NCb"
+        },
+        {
+            "company": "BitcoinSuisse",
+            "title": "Senior Backend Developer (.NET)\nBratislava | Full-time employee\nDetails",
+            "location": "Bratislava | Full-time employee",
+            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/jw1lv7qrk6frn3wlr2af2h0mfqqrjh2"
+        },
+        {
+            "company": "BitcoinSuisse",
+            "title": "Global Event Manager (Travel Involved)\nBratislava | Full-time employee\nDetails",
+            "location": "Bratislava | Full-time employee",
+            "link": "https://bitcoin-suisse.onlyfy.jobs/en/job/91i0gvffqweqs2nz7pigncxsq28kdp2"
+        },
+        {
+            "company": "crypto-finance",
+            "title": "Senior Cloud & DevOps Engineer",
+            "location": "Zurich Switzerland Z\u00fcrich",
+            "link": "https://apply.workable.com/crypto-finance/j/6046025298/"
         },
         {
             "company": "robinhood",
-            "title": "Fraud Investigator",
-            "location": "Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477226?gh_src=NaN&gh_jid=8477226"
+            "title": "Crypto Compliance Lead, Marketing Communications",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8508235?gh_src=NaN&gh_jid=8508235"
         },
         {
             "company": "robinhood",
-            "title": "Customer Experience Representative, Social",
+            "title": "Customer Experience Manager, Core Services",
             "location": "Denver, CO; Westlake, TX",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8436120?gh_src=NaN&gh_jid=8436120"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8495265?gh_src=NaN&gh_jid=8495265"
         },
         {
             "company": "robinhood",
-            "title": "Software Engineering Intern, Android (Summer 2027)",
+            "title": "Senior Trump Accounts Representative, Social",
+            "location": "Denver, CO; Westlake, TX",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8382041?gh_src=NaN&gh_jid=8382041"
+        },
+        {
+            "company": "robinhood",
+            "title": "Analytics Engineer, Finance & Strategy",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8464636?gh_src=NaN&gh_jid=8464636"
+        },
+        {
+            "company": "robinhood",
+            "title": "Data Scientist Product, Corporate Strategy",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477149?gh_src=NaN&gh_jid=8477149"
+        },
+        {
+            "company": "robinhood",
+            "title": "Data Solutions & Analytics Senior Analyst",
+            "location": "Westlake, TX",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469677?gh_src=NaN&gh_jid=8469677"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Data Scientist, Brokerage",
             "location": "Menlo Park, CA; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8142961?gh_src=NaN&gh_jid=8142961"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8502577?gh_src=NaN&gh_jid=8502577"
         },
         {
             "company": "robinhood",
-            "title": "Senior Counsel, Product",
-            "location": "Menlo Park, CA; New York, NY; Washington, DC",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8464435?gh_src=NaN&gh_jid=8464435"
-        },
-        {
-            "company": "robinhood",
-            "title": "Brokerage Risk, Senior Program Manager",
-            "location": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8469362?gh_src=NaN&gh_jid=8469362"
-        },
-        {
-            "company": "robinhood",
-            "title": "Compliance Testing & Monitoring Senior Specialist",
-            "location": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8430135?gh_src=NaN&gh_jid=8430135"
-        },
-        {
-            "company": "robinhood",
-            "title": "Applications Engineer, Corporate Systems",
+            "title": "Senior Machine Learning Engineer",
             "location": "Menlo Park, CA",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8348044?gh_src=NaN&gh_jid=8348044"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469457?gh_src=NaN&gh_jid=8469457"
         },
         {
             "company": "robinhood",
-            "title": "Android Engineer, Crypto Core Trading",
-            "location": "Menlo Park, CA",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477674?gh_src=NaN&gh_jid=8477674"
+            "title": "Senior Manager of Design, Brokerage",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8506828?gh_src=NaN&gh_jid=8506828"
         },
         {
             "company": "robinhood",
-            "title": "Android Engineer II, Government Products",
+            "title": "Senior Product Designer",
             "location": "New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8486131?gh_src=NaN&gh_jid=8486131"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469741?gh_src=NaN&gh_jid=8469741"
         },
         {
             "company": "robinhood",
-            "title": "Android Engineer II, Money Experience",
+            "title": "Senior Product Designer",
             "location": "Menlo Park, CA",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477799?gh_src=NaN&gh_jid=8477799"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469765?gh_src=NaN&gh_jid=8469765"
         },
         {
             "company": "robinhood",
-            "title": "Android Engineer II, Social",
+            "title": "Senior Product Designer, Prediction Markets",
             "location": "Menlo Park, CA; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477801?gh_src=NaN&gh_jid=8477801"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8333782?gh_src=NaN&gh_jid=8333782"
         },
         {
             "company": "robinhood",
-            "title": "iOS Engineer II, Government Products",
+            "title": "Senior Product Designer, Trading",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8457021?gh_src=NaN&gh_jid=8457021"
+        },
+        {
+            "company": "robinhood",
+            "title": "Finance & Strategy Analyst",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469660?gh_src=NaN&gh_jid=8469660"
+        },
+        {
+            "company": "robinhood",
+            "title": "Internal Audit Senior Associate",
             "location": "Menlo Park, CA",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477846?gh_src=NaN&gh_jid=8477846"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477154?gh_src=NaN&gh_jid=8477154"
         },
         {
             "company": "robinhood",
-            "title": "Senior Android Engineer, Crypto Expansion",
-            "location": "Menlo Park, CA; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477813?gh_src=NaN&gh_jid=8477813"
+            "title": "Senior Accountant, Financial Reporting",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469602?gh_src=NaN&gh_jid=8469602"
         },
         {
             "company": "robinhood",
-            "title": "Senior Android Engineer, Event Contracts",
+            "title": "Senior Credit Business Analyst",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469578?gh_src=NaN&gh_jid=8469578"
+        },
+        {
+            "company": "robinhood",
+            "title": "Strategy and Operations Manager",
             "location": "New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477820?gh_src=NaN&gh_jid=8477820"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469689?gh_src=NaN&gh_jid=8469689"
         },
         {
             "company": "robinhood",
-            "title": "Senior Android Engineer, Government Products",
+            "title": "Trading Specialist",
             "location": "New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477816?gh_src=NaN&gh_jid=8477816"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469737?gh_src=NaN&gh_jid=8469737"
         },
         {
             "company": "robinhood",
-            "title": "Senior Software Engineer, Backend",
-            "location": "Menlo Park, CA; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477909?gh_src=NaN&gh_jid=8477909"
-        },
-        {
-            "company": "robinhood",
-            "title": "Software Engineer II, Backend",
-            "location": "Menlo Park, CA; New York, NY",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8477890?gh_src=NaN&gh_jid=8477890"
-        },
-        {
-            "company": "robinhood",
-            "title": "Staff Web Engineer, Advisory Products",
+            "title": "Senior Account Manager",
             "location": "Toronto, Canada",
-            "link": "https://boards.greenhouse.io/robinhood/jobs/8302246?gh_src=NaN&gh_jid=8302246"
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8476915?gh_src=NaN&gh_jid=8476915"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Developer, Compute",
+            "location": "Toronto, Canada",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8496628?gh_src=NaN&gh_jid=8496628"
+        },
+        {
+            "company": "robinhood",
+            "title": "Manager of Quality & Supervision",
+            "location": "Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8457759?gh_src=NaN&gh_jid=8457759"
+        },
+        {
+            "company": "robinhood",
+            "title": "PeopleX Operations Specialist",
+            "location": "Chicago, IL; Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8430344?gh_src=NaN&gh_jid=8430344"
+        },
+        {
+            "company": "robinhood",
+            "title": "Associate Product Design",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469693?gh_src=NaN&gh_jid=8469693"
+        },
+        {
+            "company": "robinhood",
+            "title": "Associate Product Manager",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469698?gh_src=NaN&gh_jid=8469698"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Product Marketing Manager, National Impact",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8404508?gh_src=NaN&gh_jid=8404508"
+        },
+        {
+            "company": "robinhood",
+            "title": "Support Engineer",
+            "location": "Denver, CO",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8498950?gh_src=NaN&gh_jid=8498950"
+        },
+        {
+            "company": "robinhood",
+            "title": "Quality Engineer",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469234?gh_src=NaN&gh_jid=8469234"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469593?gh_src=NaN&gh_jid=8469593"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477118?gh_src=NaN&gh_jid=8477118"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469647?gh_src=NaN&gh_jid=8469647"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Software Engineer, Agentic Trading.",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8488643?gh_src=NaN&gh_jid=8488643"
+        },
+        {
+            "company": "robinhood",
+            "title": "Senior Software Engineer Web, Crypto Transfers",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8476413?gh_src=NaN&gh_jid=8476413"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Bellevue, WA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469412?gh_src=NaN&gh_jid=8469412"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477136?gh_src=NaN&gh_jid=8477136"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477132?gh_src=NaN&gh_jid=8477132"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477126?gh_src=NaN&gh_jid=8477126"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477099?gh_src=NaN&gh_jid=8477099"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469139?gh_src=NaN&gh_jid=8469139"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Bellevue, WA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469242?gh_src=NaN&gh_jid=8469242"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469399?gh_src=NaN&gh_jid=8469399"
+        },
+        {
+            "company": "robinhood",
+            "title": "Software Engineer, Credit Cards & Banking Platform",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469448?gh_src=NaN&gh_jid=8469448"
+        },
+        {
+            "company": "robinhood",
+            "title": "Staff Software Engineer",
+            "location": "Menlo Park, CA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8469740?gh_src=NaN&gh_jid=8469740"
+        },
+        {
+            "company": "robinhood",
+            "title": "Staff Software Engineer, Trading Tools",
+            "location": "Bellevue, WA",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8500641?gh_src=NaN&gh_jid=8500641"
+        },
+        {
+            "company": "robinhood",
+            "title": "Staff Software Engineer Web, Crypto Transfers",
+            "location": "Menlo Park, CA; New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8476404?gh_src=NaN&gh_jid=8476404"
+        },
+        {
+            "company": "robinhood",
+            "title": "Workplace Operations Specialist",
+            "location": "New York, NY",
+            "link": "https://boards.greenhouse.io/robinhood/jobs/8477277?gh_src=NaN&gh_jid=8477277"
+        },
+        {
+            "company": "paradigm.co",
+            "title": "Quantitative Delta1 Trader",
+            "location": "Singapore, Central Singapore",
+            "link": "https://careers.kula.ai/paradigm/7483-quantitative-delta1-trader"
         },
         {
             "company": "coinbase",
-            "title": "Compliance Senior Associate",
-            "location": "Remote - Bermuda",
-            "link": "https://www.coinbase.com/careers/positions/8460673"
+            "title": "Inbound Specialist II, Premium & Wealth",
+            "location": "Charlotte, NC",
+            "link": "https://www.coinbase.com/careers/positions/8499597"
         },
         {
             "company": "coinbase",
-            "title": "Senior Software Engineer, Consumer - Onboarding",
-            "location": "Remote - Singapore",
-            "link": "https://www.coinbase.com/careers/positions/8475722"
-        },
-        {
-            "company": "coinbase",
-            "title": "Software Engineer (Prime Spot)",
+            "title": "Staff Technical Program Manager",
             "location": "Remote - USA",
-            "link": "https://www.coinbase.com/careers/positions/8401028"
+            "link": "https://www.coinbase.com/careers/positions/8497265"
         },
         {
             "company": "coinbase",
-            "title": "Senior Compliance Asssociate",
-            "location": "Remote - UAE",
-            "link": "https://www.coinbase.com/careers/positions/8417743"
-        },
-        {
-            "company": "coinbase",
-            "title": "Associate Creative Director, Copywriter",
+            "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
             "location": "Remote - USA",
-            "link": "https://www.coinbase.com/careers/positions/8470800"
+            "link": "https://www.coinbase.com/careers/positions/8314303"
         },
         {
-            "company": "sygnum",
-            "title": "Senior Platform Engineer (80-100%)",
-            "location": "Zurich, Switzerland",
-            "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN317"
+            "company": "coinbase",
+            "title": "Senior Threat Intelligence Platform Engineer",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/8508296"
         },
         {
-            "company": "moonpay",
-            "title": "North American BSA/AML Officer",
-            "location": "US (EAST COAST TIME ZONE) - REMOTE / US - HYBRID,HYBRID",
-            "link": "https://jobs.lever.co/moonpay/f08a31b3-5ae3-485e-b35c-4f6889b839e3"
+            "company": "coinbase",
+            "title": "People Operations Associate Generalist",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/8501912"
         },
         {
-            "company": "moonpay",
-            "title": "Senior Product Manager, KYB - MoonPay Enterprise",
-            "location": "LONDON - HYBRID / UK - REMOTE,HYBRID",
-            "link": "https://jobs.lever.co/moonpay/91e69ea7-bfc1-4b8a-bbc5-8439bacfcb57"
+            "company": "coinbase",
+            "title": "Derivative Sales Associate",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/7676009"
         },
         {
-            "company": "impossiblecloud",
-            "title": "Product Manager / Director \u2013 Inference & GPU Services",
-            "location": "HAMBURG,HYBRID",
-            "link": "https://jobs.lever.co/impossiblecloud/78255efa-0423-4cf3-9bd8-8229e150616b"
+            "company": "coinbase",
+            "title": "Senior Manager, US Policy",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/8485330"
         },
         {
-            "company": "wintermute",
-            "title": "Infrastructure Support Engineer",
-            "location": "LONDON,ON-SITE",
-            "link": "https://jobs.lever.co/wintermute-trading/d59507d5-3a38-4d3a-b25e-9b39c89279fa"
+            "company": "coinbase",
+            "title": "Senior Product Manager, Derivatives",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/8498908"
         },
         {
-            "company": "coinspaid",
-            "title": "Documentation and Training Specialist",
-            "location": "REMOTE - EUROPEAN REGION,HYBRID",
-            "link": "https://jobs.eu.lever.co/coinspaid/225e52ee-70dc-48d0-8d60-5ccb4cacd44b"
+            "company": "coinbase",
+            "title": "Growth Operations Manager, Partner Programs",
+            "location": "Remote - USA",
+            "link": "https://www.coinbase.com/careers/positions/8502459"
         },
         {
             "company": "crypto",
-            "title": "Tax Manager",
-            "location": "CHICAGO,IL,HYBRID",
-            "link": "https://jobs.lever.co/crypto/0fe20675-d120-4cfc-82d3-636356f2d2e2"
+            "title": "VIP Trader Acquisition & Host \u2014 Prediction Markets & Perps",
+            "location": "NEW YORK / CHICAGO,IL,HYBRID",
+            "link": "https://jobs.lever.co/crypto/475b2bb5-7b03-4c7b-9a18-f854fa31f395"
         },
         {
-            "company": "animocabrands",
-            "title": "AI Product Manager",
+            "company": "crypto",
+            "title": "Financial Crime Compliance Data Scientist, Bulgaria",
+            "location": "SOFIA,HYBRID",
+            "link": "https://jobs.lever.co/crypto/75fb452d-5394-4db2-ba64-16d751be4764"
+        },
+        {
+            "company": "crypto",
+            "title": "Internal Controls and Testing Analyst (Malta)",
+            "location": "SAINT JULIAN'S, MALTA,HYBRID",
+            "link": "https://jobs.lever.co/crypto/46e45ceb-2a67-40de-bc0a-32e427a2e91f"
+        },
+        {
+            "company": "crypto",
+            "title": "Transaction Monitoring Rules Tuning Manager, Bulgaria",
+            "location": "SOFIA,HYBRID",
+            "link": "https://jobs.lever.co/crypto/e1b131f3-adfc-4027-9efc-b23dfa913b76"
+        },
+        {
+            "company": "crypto",
+            "title": "Senior Manager, Finance Systems (NetSuite) & Automation",
+            "location": "SHENZHEN,HYBRID",
+            "link": "https://jobs.lever.co/crypto/3bf58167-6d8c-445d-a514-92d6b40daa67"
+        },
+        {
+            "company": "crypto",
+            "title": "Customer Experience Associate with English (Day Shift), Bulgaria",
+            "location": "SOFIA,ON-SITE",
+            "link": "https://jobs.lever.co/crypto/4586a156-99a0-42cc-8bd4-a63a1ddb048c"
+        },
+        {
+            "company": "crypto",
+            "title": "Application Support Engineer (Weekend Coverage)",
+            "location": "BANGALORE,HYBRID",
+            "link": "https://jobs.lever.co/crypto/f2d6c07a-d6dc-4537-b40e-8c3666c7864c"
+        },
+        {
+            "company": "crypto",
+            "title": "Senior DevOps Engineer, United States",
+            "location": "SAN FRANCISCO / CALIFORNIA / NEW YORK / CHICAGO,IL,HYBRID",
+            "link": "https://jobs.lever.co/crypto/d39f52ad-f580-4ec1-87b0-4ae9bf9403d6"
+        },
+        {
+            "company": "crypto",
+            "title": "DevOps Engineer (Security)",
             "location": "HONG KONG,HYBRID",
-            "link": "https://jobs.lever.co/animocabrands/c3d9db47-ba20-4526-8221-52396aebcaf5"
+            "link": "https://jobs.lever.co/crypto/48c6cabf-8e58-4226-a89b-38176f61d7e5"
         },
         {
-            "company": "animocabrands",
-            "title": "Data Platform & Product Analytics Engineer",
-            "location": "HONG KONG,REMOTE",
-            "link": "https://jobs.lever.co/animocabrands/59f8d266-9f33-4d42-89f7-27243be06aff"
-        },
-        {
-            "company": "animocabrands",
-            "title": "Founding AI Engineer",
+            "company": "crypto",
+            "title": "Derivatives Trader",
             "location": "HONG KONG,HYBRID",
-            "link": "https://jobs.lever.co/animocabrands/cc86ab14-1f6b-4198-aaf0-1a61fb97b442"
+            "link": "https://jobs.lever.co/crypto/4a9e39c5-3d71-465d-9bc3-e14ab4860489"
         },
         {
-            "company": "Startale",
-            "title": "\u5e83\u5831\u30de\u30cd\u30fc\u30b8\u30e3\u30fc\uff08\u30b3\u30fc\u30dd\u30ec\u30fc\u30c8\u30fb\u30d7\u30ed\u30c0\u30af\u30c8\u5e83\u5831\uff09New",
-            "location": "Japan",
-            "link": "https://startale.com/career/5509633008?gh_jid=5509633008"
+            "company": "crypto",
+            "title": "Derivatives Trader",
+            "location": "LONDON,HYBRID",
+            "link": "https://jobs.lever.co/crypto/0881a6eb-540f-4311-a142-5bd78fa1f222"
+        },
+        {
+            "company": "gauntlet",
+            "title": "Software Engineer (Early Career)",
+            "location": "NEW YORK CITY / SAN FRANCISCO / LOS ANGELES / REMOTE,REMOTE",
+            "link": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"
+        },
+        {
+            "company": "gauntlet",
+            "title": "Product Manager, Credit",
+            "location": "NEW YORK CITY / SAN FRANCISCO / LOS ANGELES / REMOTE,REMOTE",
+            "link": "https://jobs.lever.co/gauntlet/2f8dd694-9f5a-499d-8a4b-123d2da5a2f0"
+        },
+        {
+            "company": "coingecko",
+            "title": "Full Stack Engineer (L2)",
+            "location": "SELANGOR,HYBRID",
+            "link": "https://jobs.lever.co/coingecko/e292fa7e-4727-4aa6-8681-f051e8364500"
+        },
+        {
+            "company": "coinmarketcap",
+            "title": "Smart Contracts & Backend Engineer - Atlas",
+            "location": "GLOBAL / HONG KONG / KUALA LUMPUR / SINGAPORE / TAIPEI,REMOTE",
+            "link": "https://jobs.lever.co/coinmarketcap/410c3285-0f31-4667-8544-932dd51ebc8b"
+        },
+        {
+            "company": "1inch",
+            "title": "Financial Controller",
+            "location": "UK / UAE - DUBAI,HYBRID",
+            "link": "https://jobs.lever.co/1inch/92de1a3b-7454-43cc-878b-1e8dd77239c0"
         },
         {
             "company": "figure",
-            "title": "Loan AnalystNew",
+            "title": "Draw Analyst, Construction",
             "location": "Remote",
-            "link": "https://job-boards.greenhouse.io/figure/jobs/8984285002"
+            "link": "https://job-boards.greenhouse.io/figure/jobs/8993326002"
         },
         {
             "company": "figure",
-            "title": "Post Close SpecialistNew",
-            "location": "Pittsburgh, PA",
-            "link": "https://job-boards.greenhouse.io/figure/jobs/8984289002"
-        },
-        {
-            "company": "figure",
-            "title": "Sales Development RepresentativeNew",
-            "location": "New York, NY; Charlotte, NC",
-            "link": "https://job-boards.greenhouse.io/figure/jobs/8965522002"
-        },
-        {
-            "company": "blockchain",
-            "title": "Business Lead",
-            "location": "Paris",
-            "link": "https://job-boards.greenhouse.io/blockchain/jobs/8221122"
-        },
-        {
-            "company": "blockchain",
-            "title": "Security GRC Analyst",
-            "location": "Buenos Aires",
-            "link": "https://job-boards.greenhouse.io/blockchain/jobs/6653072"
-        },
-        {
-            "company": "blockchain",
-            "title": "Accounting Manager \u2013 Digital Assets & Product AccountingNew",
-            "location": "London",
-            "link": "https://job-boards.greenhouse.io/blockchain/jobs/8488005"
-        },
-        {
-            "company": "blockchain",
-            "title": "Senior Talent Acquisition SpecialistNew",
-            "location": "Buenos Aires",
-            "link": "https://job-boards.greenhouse.io/blockchain/jobs/8488520"
+            "title": "Senior Application Security Engineer",
+            "location": "Remote",
+            "link": "https://job-boards.greenhouse.io/figure/jobs/8919758002"
         },
         {
             "company": "OKX",
-            "title": "Sr Data Scientist, Compliance New",
+            "title": "Data Science Director, Compliance & AI",
             "location": "San Jose, California, US",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8236609003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237409003"
         },
         {
             "company": "OKX",
-            "title": "Senior/Principal Product Manager, DEX Trading",
-            "location": "Singapore, Singapore",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/7671614003"
-        },
-        {
-            "company": "OKX",
-            "title": "Senior/Principal Product Manager, DEX Trading",
+            "title": "Senior/Staff Software Engineer, Liquidity Platform, Risk & Analytics",
             "location": "Hong Kong",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/7671615003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238432003"
         },
         {
             "company": "OKX",
-            "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
+            "title": "Senior Visual Designer",
+            "location": "San Jose, California, US",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238095003"
+        },
+        {
+            "company": "OKX",
+            "title": "Fraud Risk Strategy Expert, Anti-Scam",
             "location": "Hong Kong",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8025867003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239904003"
         },
         {
             "company": "OKX",
-            "title": "(Senior/Principal) Product Manager, Perp DEX Trading & APINew",
-            "location": "Singapore, Singapore",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8234292003"
+            "title": "Growth Risk Specialist (Senior Manager)",
+            "location": "Hong Kong; Singapore, Singapore",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8236657003"
         },
         {
             "company": "OKX",
-            "title": "(Senior) Product Manager, DEX Institution TradingNew",
+            "title": "(Principal/Senior) Product Manager, Advanced Trading",
             "location": "Hong Kong",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8233831003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239937003"
         },
         {
             "company": "OKX",
-            "title": "(Senior) Product Manager, DEX Institution TradingNew",
+            "title": "(Principal/Senior) Product Manager, Advanced Trading",
             "location": "Singapore, Singapore",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8233835003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239938003"
         },
         {
             "company": "OKX",
-            "title": "(Senior) Product Manager, Web3 Security and Risk ControlNew",
-            "location": "Singapore, Singapore",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8233840003"
-        },
-        {
-            "company": "OKX",
-            "title": "Head of Compliance, UK (SMF16)New",
-            "location": "London, England, UK",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8038802003"
-        },
-        {
-            "company": "OKX",
-            "title": "Compliance Analyst, Market SurveillanceNew",
+            "title": "Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal)",
             "location": "Hong Kong",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8235453003"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/7985107003"
         },
         {
             "company": "OKX",
-            "title": "Talent Acquisition",
-            "location": "New York, US; San Jose, California, US; US (US)",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/7977145003"
+            "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
+            "location": "Hong Kong",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239882003"
         },
         {
             "company": "OKX",
-            "title": "Customer Experience Specialist, Mandarin Speaking | Multiple HiringNew",
-            "location": "Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.greenhouse.io/okx/jobs/8234023003"
+            "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
+            "location": "Singapore, Singapore",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239897003"
         },
         {
-            "company": "bitgo",
-            "title": "Senior Software Engineer - Accounting & Ledger SystemsNew",
-            "location": "Palo Alto, California, US",
-            "link": "https://job-boards.greenhouse.io/bitgo/jobs/8987295002"
+            "company": "OKX",
+            "title": "Manager, Global KYC Compliance",
+            "location": "San Jose, California, US",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237406003"
         },
         {
-            "company": "bitgo",
-            "title": "Senior Software Engineer - Accounting & Ledger SystemsNew",
+            "company": "OKX",
+            "title": "Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory)",
+            "location": "San Jose, California, US",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239314003"
+        },
+        {
+            "company": "OKX",
+            "title": "Senior Audit Manager, FinCrime",
+            "location": "San Jose, California, US",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239243003"
+        },
+        {
+            "company": "OKX",
+            "title": "Senior Audit Manager, FinCrime",
             "location": "New York, US",
-            "link": "https://job-boards.greenhouse.io/bitgo/jobs/8987298002"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239244003"
         },
         {
-            "company": "bitgo",
-            "title": "Senior Software Engineer - Accounting & Ledger SystemsNew",
-            "location": "Toronto, Ontario, Canada",
-            "link": "https://job-boards.greenhouse.io/bitgo/jobs/8987300002"
+            "company": "OKX",
+            "title": "Senior Manager, Software and Digital Assets Technology Audit",
+            "location": "Singapore, Singapore",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8239935003"
         },
         {
-            "company": "bybit",
-            "title": "C&B LeadNew",
-            "location": "Abu Dhabi, UAE; Hong Kong SAR",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057153101"
+            "company": "OKX",
+            "title": "Senior Accountant",
+            "location": "San Jose, California, US; US (US)",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/7966539003"
         },
         {
-            "company": "bybit",
-            "title": "CFD Product ManagerNew",
-            "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5075474101"
+            "company": "OKX",
+            "title": "OD Expert",
+            "location": "Singapore, Singapore",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/6292850003"
         },
         {
-            "company": "bybit",
-            "title": "Head of Growth ProgrammeNew",
-            "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5074269101"
+            "company": "OKX",
+            "title": "Senior Agent, Customer Service (Dutch Speaker)",
+            "location": "Budapest, Budapest, Hungary",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8241470003"
         },
         {
-            "company": "bybit",
-            "title": "Head of Product Governance & LocalizationNew",
-            "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073354101"
+            "company": "OKX",
+            "title": "Senior Agent, Customer Service (German Speaker)",
+            "location": "Budapest, Budapest, Hungary",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8241463003"
         },
         {
-            "company": "bybit",
-            "title": "Operations LeadNew",
-            "location": "Hong Kong SAR",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073109101"
+            "company": "OKX",
+            "title": "Senior Agent, Customer Service (Polish Speaker)",
+            "location": "Budapest, Budapest, Hungary",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8241519003"
         },
         {
-            "company": "bybit",
-            "title": "Senior Law Enforcement SpecialistNew",
+            "company": "OKX",
+            "title": "On-Chain Data Operations Specialist",
             "location": "Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5074274101"
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237529003"
+        },
+        {
+            "company": "OKX",
+            "title": "Content Moderation & Community Governance Specialist (Web3)",
+            "location": "Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237534003"
+        },
+        {
+            "company": "OKX",
+            "title": "User Operations Specialist, KOL \u2013 Web3 Community Growth",
+            "location": "Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237525003"
+        },
+        {
+            "company": "OKX",
+            "title": "Assistant Relationship Manager, LatAm",
+            "location": "Remote Roles - LATAM",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238347003"
+        },
+        {
+            "company": "OKX",
+            "title": "Business Development Operations Associate, OKX Brazil",
+            "location": "S\u00e3o Paulo, Brazil",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237536003"
+        },
+        {
+            "company": "OKX",
+            "title": "Sr. Business Development Manager, Affiliates & KOLs",
+            "location": "Remote Roles - LATAM",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238342003"
+        },
+        {
+            "company": "OKX",
+            "title": "Sr. VIP Relationship Manager, LatAm",
+            "location": "Remote Roles - LATAM",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238344003"
+        },
+        {
+            "company": "OKX",
+            "title": "VIP Relationship Director, LatAm",
+            "location": "Argentina (Remote); Colombia (Remote); Mexico (Remote); Remote Roles - LATAM",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8238334003"
+        },
+        {
+            "company": "OKX",
+            "title": "VIP\u5ba2\u6237\u5173\u7cfb\u603b\u76d1",
+            "location": "APAC",
+            "link": "https://job-boards.greenhouse.io/okx/jobs/8237523003"
         },
         {
             "company": "bybit",
-            "title": "Test Development Engineer Intern - Trading EngineNew",
-            "location": "Hong Kong SAR",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101"
+            "title": "Blockchain Risk Control Analyst",
+            "location": "Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078872101"
         },
         {
             "company": "bybit",
-            "title": "Wallet and Custody ExpertNew",
-            "location": "Abu Dhabi, UAE; APAC - Remote; Europe - Remote; Kuala Lumpur, Malaysia",
-            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5077650101"
+            "title": "Client Disputes Counsel",
+            "location": "Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085937101"
+        },
+        {
+            "company": "bybit",
+            "title": "Compliance Specialist",
+            "location": "Istanbul, Turkey",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078873101"
+        },
+        {
+            "company": "bybit",
+            "title": "Data Analyst Director",
+            "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5003060101"
+        },
+        {
+            "company": "bybit",
+            "title": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
+            "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5082694101"
+        },
+        {
+            "company": "bybit",
+            "title": "Database Reliability Engineer Intern",
+            "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101"
+        },
+        {
+            "company": "bybit",
+            "title": "[EU] AML Specialist, KYB",
+            "location": "Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4988000101"
+        },
+        {
+            "company": "bybit",
+            "title": "Finance Manager",
+            "location": "Vilnius, Lithuania",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084235101"
+        },
+        {
+            "company": "bybit",
+            "title": "Head of Physical Security",
+            "location": "Abu Dhabi, UAE; APAC - Remote; Dubai, UAE; Europe - Remote; Global Remote; Middle East - Remote",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085157101"
+        },
+        {
+            "company": "bybit",
+            "title": "Infrastructure Operations Intern",
+            "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101"
+        },
+        {
+            "company": "bybit",
+            "title": "Java Backend Development Intern - Monitoring Platform",
+            "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101"
+        },
+        {
+            "company": "bybit",
+            "title": "Legal Counsel (Generalist)",
+            "location": "Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085938101"
+        },
+        {
+            "company": "bybit",
+            "title": "MLRO - UAE CMA",
+            "location": "Abu Dhabi, UAE; Dubai, UAE",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5048093101"
+        },
+        {
+            "company": "bybit",
+            "title": "Principal Backend Development Engineer",
+            "location": "Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008499101"
+        },
+        {
+            "company": "bybit",
+            "title": "Principle Blockchain Engineer",
+            "location": "Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085158101"
+        },
+        {
+            "company": "bybit",
+            "title": "Recruitment Operations Specialist",
+            "location": "Abu Dhabi, UAE",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5086849101"
+        },
+        {
+            "company": "bybit",
+            "title": "Regulatory Legal Counsel - Payments",
+            "location": "Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085936101"
+        },
+        {
+            "company": "bybit",
+            "title": "Risk Control Development Engineer",
+            "location": "Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019069101"
+        },
+        {
+            "company": "bybit",
+            "title": "Senior HR Systems Manager",
+            "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085156101"
+        },
+        {
+            "company": "bybit",
+            "title": "Senior Legal Counsel",
+            "location": "Brazil",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5085154101"
+        },
+        {
+            "company": "bybit",
+            "title": "Senior Operations Engineer",
+            "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/4945349101"
+        },
+        {
+            "company": "bybit",
+            "title": "The Global Head of Sanctions",
+            "location": "Dubai, UAE; Hong Kong SAR; Vienna, Austria; Vilnius, Lithuania",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5083457101"
+        },
+        {
+            "company": "bybit",
+            "title": "VIP Relationship Manager - Korean Speaking",
+            "location": "APAC - Remote",
+            "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057152101"
         },
         {
             "company": "bitpanda",
-            "title": "Senior Account Manager, Partner SuccessNew",
+            "title": "Specialist, IT Audit",
             "location": "Vienna, Vienna, Austria",
-            "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5079306101"
+            "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5075931101"
         },
         {
-            "company": "copperco",
-            "title": "HR and Payroll Specialist New",
+            "company": "bitpanda",
+            "title": "Product Manager",
+            "location": "Vienna, Vienna, Austria",
+            "link": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5047568101"
+        },
+        {
+            "company": "taxbit",
+            "title": "Senior Events Manager",
+            "location": "San Francisco, California",
+            "link": "https://job-boards.greenhouse.io/taxbit/jobs/6299515004"
+        },
+        {
+            "company": "taxbit",
+            "title": "Senior Events Manager",
+            "location": "New York, New York",
+            "link": "https://job-boards.greenhouse.io/taxbit/jobs/6299521004"
+        },
+        {
+            "company": "galaxydigital",
+            "title": "PMO Project Manager (Environment, Health, & Safety)",
+            "location": "Dallas, TX",
+            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6298408004"
+        },
+        {
+            "company": "galaxydigital",
+            "title": "Project Controls Manager - Cost (Data Center Construction)",
+            "location": "Dallas, TX",
+            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6300759004"
+        },
+        {
+            "company": "galaxydigital",
+            "title": "Technical Project Manager",
+            "location": "Dallas, Texas",
+            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6018827004"
+        },
+        {
+            "company": "galaxydigital",
+            "title": "Senior Director, AI Security",
+            "location": "Dallas, TX",
+            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6302992004"
+        },
+        {
+            "company": "ondo-finance",
+            "title": "Business Operations, Senior Associate",
+            "location": "Remote (US)",
+            "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4558343009"
+        },
+        {
+            "company": "bvnk",
+            "title": "Head of Banking- UK & Europe",
             "location": "London",
-            "link": "https://job-boards.eu.greenhouse.io/copperco/jobs/5078459101"
+            "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5040704101"
         },
         {
-            "company": "galaxydigital",
-            "title": "Technical Operations Manager (Data Centers)New",
-            "location": "Afton, Texas",
-            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6293761004"
-        },
-        {
-            "company": "galaxydigital",
-            "title": "2027 FP&A Intern - NYC",
-            "location": "New York",
-            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004"
-        },
-        {
-            "company": "galaxydigital",
-            "title": "VP, Head of Risk UK & EuropeNew",
-            "location": "London",
-            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6293266004"
-        },
-        {
-            "company": "galaxydigital",
-            "title": "Digital Asset Treasury Analyst, Finance",
-            "location": "New York, NY",
-            "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6282535004"
+            "company": "bvnk",
+            "title": "Senior Legal Counsel - Product & Commercial",
+            "location": "Malta / Spain / Bulgaria / Poland",
+            "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5080353101"
         },
         {
             "company": "meshpay",
-            "title": "Infrastructure EngineerNew",
-            "location": "New York",
-            "link": "https://job-boards.greenhouse.io/mesh/jobs/5509946008"
+            "title": "Legal Operations and Program Manager",
+            "location": "New York, NY, San Francisco, CA",
+            "link": "https://job-boards.greenhouse.io/mesh/jobs/5513097008"
         },
         {
             "company": "kraken",
-            "title": "Business Operations & Integration Lead",
+            "title": "Senior Software Engineer - Rust - Consumer Growth",
+            "location": "Poland; Argentina; Brazil; Bulgaria; Chile; Colombia; Cyprus; Czech Republic; Hungary; Mexico; Peru; Romania; South Africa; Sweden",
+            "link": "https://jobs.ashbyhq.com/kraken.com/1684f021-2d66-43fb-ae49-30feb46bbdab"
+        },
+        {
+            "company": "kraken",
+            "title": "Engineering Manager - Frontend - Pro",
+            "location": "Poland; Argentina; Brazil; Bulgaria; Chile; Colombia; Cyprus; Czech Republic; Estonia; Hungary; Lithuania; Mexico; Romania; Slovakia; South Africa; Sweden",
+            "link": "https://jobs.ashbyhq.com/kraken.com/5e27005f-4b8e-4960-9d63-55a7fa1dd85e"
+        },
+        {
+            "company": "kraken",
+            "title": "Performance Marketing Manager",
             "location": "US",
-            "link": "https://jobs.ashbyhq.com/kraken.com/f5b9f4f2-f160-4b96-823f-7bb0dcf65e08"
+            "link": "https://jobs.ashbyhq.com/kraken.com/94feae89-04e1-47df-850d-2529427e017f"
+        },
+        {
+            "company": "kraken",
+            "title": "Performance Marketing Manager",
+            "location": "UK; Brazil; Ireland; Lithuania; Portugal",
+            "link": "https://jobs.ashbyhq.com/kraken.com/f1c78f81-b125-4c76-bc53-6ee828806d2f"
         },
         {
             "company": "trmlabs",
-            "title": "Senior Recruiting Coordinator - Contractor",
-            "location": "Seattle, Washington; Los Angeles, California; Portland, OR",
-            "link": "https://jobs.ashbyhq.com/trm-labs/a0a01b27-d165-4366-9fa1-df5610c9a9f9"
+            "title": "Executive Operations, R&D",
+            "location": "US",
+            "link": "https://jobs.ashbyhq.com/trm-labs/ce807291-4536-4081-b7ff-5bbc8ea0a091"
         },
         {
             "company": "trmlabs",
-            "title": "US and Canada Government Channel Manager",
-            "location": "US",
-            "link": "https://jobs.ashbyhq.com/trm-labs/767c5ecf-1658-4ced-b6b7-b2e14c202715"
+            "title": "GTM AI Systems, Revenue Ops",
+            "location": "S\u00e3o Paulo, Brazil; Buenos Aires, Argentina; South America",
+            "link": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9"
         },
         {
             "company": "trmlabs",
-            "title": "Enterprise Security Engineer",
+            "title": "Senior AI Engineer - Legal",
             "location": "US",
-            "link": "https://jobs.ashbyhq.com/trm-labs/0ffc845c-4194-4c86-a175-1d49e20aa29d"
+            "link": "https://jobs.ashbyhq.com/trm-labs/4bc7db79-7e58-4ece-86d8-062d2a790521"
         },
         {
             "company": "trmlabs",
-            "title": "Head of Engineering, Ardence",
-            "location": "San Francisco, California",
-            "link": "https://jobs.ashbyhq.com/trm-labs/3472d260-da0b-498c-903a-e231ba57f50b"
+            "title": "Senior AI Engineer - Talent",
+            "location": "US; S\u00e3o Paulo, Brazil; Toronto, Canada",
+            "link": "https://jobs.ashbyhq.com/trm-labs/23198e82-f48b-4157-a55c-1eb2c6a91dce"
         },
         {
-            "company": "morpho",
-            "title": "Business Development Manager - Capital Markets",
+            "company": "trmlabs",
+            "title": "Senior Product Marketing Manager",
             "location": "US",
-            "link": "https://jobs.ashbyhq.com/morpho/6fa149a9-7e8b-4c56-90b1-f17c07992639"
+            "link": "https://jobs.ashbyhq.com/trm-labs/425c1f86-76a2-4cef-b9bb-33826e42c970"
         },
         {
-            "company": "morpho",
-            "title": "Institutional Token Holder Relations Lead",
-            "location": "New York",
-            "link": "https://jobs.ashbyhq.com/morpho/5bc4dfdc-2a7d-47fc-ba7e-3eb6a8feb89c"
+            "company": "phantom",
+            "title": "Head of VIP",
+            "location": "Remote-US",
+            "link": "https://jobs.ashbyhq.com/phantom/22ba52c8-d504-4e58-b1e7-1c32f7053eb3"
         },
         {
             "company": "paxos",
-            "title": "Senior Technical Account Manager",
-            "location": "Remote - US; Remote - NYC, New York",
-            "link": "https://jobs.ashbyhq.com/paxos/473af12a-896d-4caa-a0eb-95e71bfb37fb"
-        },
-        {
-            "company": "paxos",
-            "title": "Senior Compliance Associate",
+            "title": "Event Marketing Lead",
             "location": "Remote - US",
-            "link": "https://jobs.ashbyhq.com/paxos/02b1fcd6-2288-4f83-8cd9-da7a4fc3512f"
+            "link": "https://jobs.ashbyhq.com/paxos/5a3c2b03-311d-4735-bbf5-ecabc4ba2c8f"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Business Development Manager",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/29b4f0f6-547c-4db5-a2b1-42a0440e811e"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Sales Development Representative",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/37562c51-ae83-4623-a44b-807348bb82eb"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Product Marketer",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/abe0d49c-03e8-4b99-99d2-850561849187"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Operations Analyst",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/8c0fa0d4-5fba-4a86-ba2e-2525a79a8025"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Strategy & Operations Analyst, Bank Partnerships",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/bc60e105-6cc5-4d56-8ee8-b071394378e2"
+        },
+        {
+            "company": "coinflow.cash",
+            "title": "Strategy & Operations Manager",
+            "location": "Chicago",
+            "link": "https://jobs.ashbyhq.com/Coinflow/10e029cf-539e-4c95-aa64-ab5e84d6c5de"
+        },
+        {
+            "company": "dourolabs",
+            "title": "Financial Controller (Digital Assets)",
+            "location": "Europe - Remote",
+            "link": "https://jobs.ashbyhq.com/dourolabs.xyz/91c293e8-2cb9-4c95-9fce-7b613dd98897"
+        },
+        {
+            "company": "dourolabs",
+            "title": "Creative Producer, Video & Motion",
+            "location": "North America - Remote",
+            "link": "https://jobs.ashbyhq.com/dourolabs.xyz/d3e89313-50fc-45ff-a12b-962542feefe9"
         },
         {
             "company": "rain",
-            "title": "Product Marketing Manager",
+            "title": "Paralegal, Legal Operations",
             "location": "New York, NY",
-            "link": "https://jobs.ashbyhq.com/rain/8d7872fa-6818-4ab8-9993-3ba149df3d3e"
+            "link": "https://jobs.ashbyhq.com/rain/5e0ccb9d-352e-42b8-88ab-569b1d6871c1"
         },
         {
             "company": "paradigm.xyz",
-            "title": "Controller",
+            "title": "Business Operations Associate",
             "location": "San Francisco, CA",
-            "link": "https://jobs.ashbyhq.com/paradigm/5541426c-43f4-489e-84ee-617d5f1af57c"
+            "link": "https://jobs.ashbyhq.com/paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8"
         },
         {
             "company": "chainalysis",
-            "title": "Senior Manager, Accounting",
-            "location": "New York; Connecticut; Maryland; Massachusetts; New Hampshire; Pennsylvania; Virginia",
-            "link": "https://jobs.ashbyhq.com/chainalysis-careers/60b61abe-3a57-4258-a978-45e444e52e2b"
+            "title": "Blockchain Engineer II, Protocols",
+            "location": "New York Office",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/c46d0677-78e6-4f5a-b90d-7e9c9fa837c9"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Manager Engineering, Aggregation & Search",
+            "location": "Tel Aviv Office",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/f238e6a2-7990-4e59-914a-520237d73a06"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Senior Blockchain Engineer, Protocols",
+            "location": "New York Office",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/9446c281-6889-48e6-9719-689d83d0c64d"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Staff DevOps Engineer, Cyber Intelligence (TLV)",
+            "location": "Tel Aviv Office",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/f0dd2ad8-78ee-4b2e-976f-d4bef7242879"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Senior Business Operations Analyst",
+            "location": "Ireland; UK",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/399b7def-e1dc-426f-b2cc-b9b1b3301bd8"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Senior Business Operations Analyst",
+            "location": "India",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/ae2bdf9f-cd9a-40bc-810f-239ae5a61c03"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Senior Deal Operations Analyst",
+            "location": "India",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/4c8834a4-5859-41f5-b433-a3ce305647d4"
+        },
+        {
+            "company": "chainalysis",
+            "title": "Senior Deal Operations Analyst",
+            "location": "Ireland; UK",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/e3a4fdf2-7628-4ca4-be79-4dd2fbe74189"
+        },
+        {
+            "company": "chainalysis",
+            "title": "GTM Engineer, Revenue Intelligence",
+            "location": "Remote - USA; New York",
+            "link": "https://jobs.ashbyhq.com/chainalysis-careers/36e4f8a4-6c7f-4e8d-94cf-0d390343ad86"
+        },
+        {
+            "company": "nethermind",
+            "title": "Senior Institutional Business Development",
+            "location": "Remote",
+            "link": "https://jobs.ashbyhq.com/nethermind/102bf538-bc61-49e3-a80a-055492d21a1d"
+        },
+        {
+            "company": "dune",
+            "title": "Demand Gen Associate",
+            "location": "East Coast US & Europe (Remote)",
+            "link": "https://jobs.ashbyhq.com/dune/d2bf4f66-e4ec-41f6-888e-7486f794b7b8"
+        },
+        {
+            "company": "dune",
+            "title": "Solutions Engineer",
+            "location": "East Coast US & Europe (Remote)",
+            "link": "https://jobs.ashbyhq.com/dune/bdbaa819-db6e-46d7-9aab-cb2c824dacb5"
+        },
+        {
+            "company": "chainlink-labs",
+            "title": "Sales Executive, APAC - Banking & Capital Markets",
+            "location": "Japan",
+            "link": "https://jobs.ashbyhq.com/chainlink-labs/e6f26828-a3ca-46a6-9ce8-bac71a87a936"
+        },
+        {
+            "company": "chainlink-labs",
+            "title": "Senior Sales Executive - Banking and Capital Markets",
+            "location": "New York - NY",
+            "link": "https://jobs.ashbyhq.com/chainlink-labs/c329069d-2df7-4bf8-8570-e6917c50d18b"
+        },
+        {
+            "company": "chainlink-labs",
+            "title": "Assistant General Counsel , Corporate & Commercial",
+            "location": "New York - NY; Boston; Charlotte; Chicago; Washington DC",
+            "link": "https://jobs.ashbyhq.com/chainlink-labs/c563aa25-82e6-4659-a6ae-2141c559ba3e"
+        },
+        {
+            "company": "chainlink-labs",
+            "title": "People Systems Analyst",
+            "location": "US",
+            "link": "https://jobs.ashbyhq.com/chainlink-labs/28e37550-f644-493f-9ca7-d72aa96b73ff"
         },
         {
             "company": "block-labs",
-            "title": "Applied AI Engineer",
-            "location": "Portugal; Albania; Armenia; Bosnia and Herzegovina; Bulgaria; Croatia; Georgia; Greece; Ireland; Italy; Kosovo; Malta; Montenegro; Romania; Serbia; Spain",
-            "link": "https://jobs.ashbyhq.com/block-labs/c1594e88-f963-4438-998e-17327b2d9dec"
+            "title": "Staff Offensive Security Engineer",
+            "location": "Portugal; Armenia; Bosnia and Herzegovina; Bulgaria; Croatia; Georgia; Greece; Hungary ; Ireland; Italy; Kosovo; Malta; Montenegro; Poland; Romania; Serbia; South Africa; Spain",
+            "link": "https://jobs.ashbyhq.com/block-labs/282c0882-119a-45d4-9b66-ccc4d7b54280"
+        },
+        {
+            "company": "trust-wallet",
+            "title": "Senior Data Engineer",
+            "location": "Remote - Global",
+            "link": "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851"
+        },
+        {
+            "company": "ledger",
+            "title": "Commercial Legal Intern",
+            "location": "Paris, France",
+            "link": "https://jobs.ashbyhq.com/ledger/387e4c6d-1697-4073-a18d-929dee252505"
+        },
+        {
+            "company": "talos.com",
+            "title": "Senior Manager, Sales Operations & Revenue Systems",
+            "location": "New York",
+            "link": "https://jobs.ashbyhq.com/Talos-Trading/ce2272b7-ee33-4550-ab45-4ae62bdfc426"
         }
     ]
 }
