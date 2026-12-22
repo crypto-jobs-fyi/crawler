@@ -1,5 +1,40 @@
 [
     {
+        "company_name": "Eqvilent",
+        "company_url": "https://www.eqvilent.com",
+        "jobs_url": "https://boards.eu.greenhouse.io/embed/job_board?for=eqvilentjobs"
+    },
+    {
+        "company_name": "Alpaca",
+        "company_url": "https://alpaca.markets",
+        "jobs_url": "https://job-boards.greenhouse.io/alpaca"
+    },
+    {
+        "company_name": "Payscale",
+        "company_url": "https://www.payscale.com",
+        "jobs_url": "https://jobs.ashbyhq.com/Payscale"
+    },
+    {
+        "company_name": "Jane Street",
+        "company_url": "https://www.janestreet.com",
+        "jobs_url": "https://www.janestreet.com/join-jane-street/open-roles/?type=experienced-candidates&location=all-locations"
+    },
+    {
+        "company_name": "Evooq",
+        "company_url": "https://www.evooq.ch",
+        "jobs_url": "https://careers.smartrecruiters.com/Evooq"
+    },
+    {
+        "company_name": "ledgy",
+        "company_url": "https://ledgy.com",
+        "jobs_url": "https://job-boards.greenhouse.io/ledgy"
+    },
+    {
+        "company_name": "Ethos Life",
+        "company_url": "https://www.ethos.com",
+        "jobs_url": "https://job-boards.greenhouse.io/ethoslife"
+    },
+    {
         "company_name": "chime",
         "company_url": "https://www.chime.com",
         "jobs_url": "https://job-boards.greenhouse.io/embed/job_board?for=chime"
@@ -193,5 +228,10 @@
         "company_name": "G-20.Group",
         "company_url": "https://g20.group",
         "jobs_url": "https://apply.workable.com/g-20-advisors-ag"
+    },
+    {
+        "company_name": "Point72",
+        "company_url": "https://point72.com",
+        "jobs_url": "https://careers.point72.com/"
     }
 ]
