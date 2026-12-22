@@ -1,5 +1,40 @@
 [
     {
+        "company_name": "Invert",
+        "company_url": "https://invertbio.com",
+        "jobs_url": "https://jobs.ashbyhq.com/invert"
+    },
+    {
+        "company_name": "11x",
+        "company_url": "https://www.11x.ai",
+        "jobs_url": "https://jobs.gem.com/11x-ai"
+    },
+    {
+        "company_name": "Warp",
+        "company_url": "https://www.warp.dev",
+        "jobs_url": "https://job-boards.greenhouse.io/warp"
+    },
+    {
+        "company_name": "MariaDB",
+        "company_url": "https://mariadb.com",
+        "jobs_url": "https://job-boards.eu.greenhouse.io/mariadbplc"
+    },
+    {
+        "company_name": "TigerData",
+        "company_url": "https://www.tigerdata.com",
+        "jobs_url": "https://jobs.ashbyhq.com/TigerData"
+    },
+    {
+        "company_name": "Atlassian",
+        "company_url": "https://www.atlassian.com",
+        "jobs_url": "https://www.atlassian.com/company/careers/all-jobs"
+    },
+    {
+        "company_name": "OpenX",
+        "company_url": "https://www.openx.com",
+        "jobs_url": "https://jobs.lever.co/openx"
+    },
+    {
         "company_name": "Synthesia",
         "company_url": "https://www.synthesia.io",
         "jobs_url": "https://jobs.ashbyhq.com/synthesia"
@@ -118,5 +153,10 @@
         "company_name": "Firmus.co",
         "company_url": "https://firmus.co",
         "jobs_url": "https://job-boards.greenhouse.io/firmus"
+    },
+    {
+        "company_name": "CommIT",
+        "company_url": "https://www.comm-it.com",
+        "jobs_url": "https://www.comm-it.com/commit-jobs#career-sec"
     }
 ]
