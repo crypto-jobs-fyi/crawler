@@ -1,5 +1,20 @@
 [
     {
+        "company_name": "LM Studio",
+        "company_url": "https://lmstudio.ai",
+        "jobs_url": "https://lmstudio.ai/careers"
+    },
+    {
+        "company_name": "Gallatin",
+        "company_url": "https://www.gallatin.ai",
+        "jobs_url": "https://jobs.ashbyhq.com/gallatin"
+    },
+    {
+        "company_name": "Nexaminds",
+        "company_url": "https://nexaminds.ai",
+        "jobs_url": "https://boards.greenhouse.io/embed/job_board?for=nexaminds"
+    },
+    {
         "company_name": "Intrinsic",
         "company_url": "https://www.intrinsic.ai",
         "jobs_url": "https://www.intrinsic.ai/careers#roles"
@@ -610,6 +625,11 @@
         "jobs_url": "https://app.nodi.global/company/radical%20ai"
     },
     {
+        "company_name": "modelml.com",
+        "company_url": "https://www.modelml.com",
+        "jobs_url": "https://app.nodi.global/company/Model%20ML"
+    },
+    {
         "company_name": "zushealth",
         "company_url": "https://www.zushealth.com",
         "jobs_url": "https://jobs.ashbyhq.com/zus-health"
@@ -673,5 +693,15 @@
         "company_name": "Havoc AI",
         "company_url": "https://www.havocai.com",
         "jobs_url": "https://jobs.ashbyhq.com/havocai"
+    },
+    {
+        "company_name": "Lumenalta",
+        "company_url": "https://lumenalta.com",
+        "jobs_url": "https://lumenalta.com/remote-jobs"
+    },
+    {
+        "company_name": "Neural Concept",
+        "company_url": "https://www.neuralconcept.com",
+        "jobs_url": "https://jobs.ashbyhq.com/neuralconcept"
     }
 ]
