@@ -1405,15 +1405,6 @@
             "headless": true
         },
         {
-            "name": "bitcoindepot",
-            "jobs_url": "https://job-boards.greenhouse.io/bitcoindepot",
-            "scraper": "GREENHOUSE",
-            "company_url": "https://bitcoindepot.com",
-            "category": "crypto",
-            "enabled": true,
-            "headless": true
-        },
-        {
             "name": "parity.io",
             "jobs_url": "https://jobs.ashbyhq.com/parity",
             "scraper": "ASHBYHQ",
