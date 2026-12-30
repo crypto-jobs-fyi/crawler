@@ -3797,6 +3797,15 @@
             "category": "ai",
             "enabled": true,
             "headless": true
+        },
+        {
+            "name": "Proton",
+            "jobs_url": "https://job-boards.eu.greenhouse.io/proton",
+            "scraper": "GREENHOUSE",
+            "company_url": "https://proton.me",
+            "category": "tech",
+            "enabled": true,
+            "headless": true
         }
     ]
 }
