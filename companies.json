@@ -3806,6 +3806,15 @@
             "category": "tech",
             "enabled": true,
             "headless": true
+        },
+        {
+            "name": "Beam Up",
+            "jobs_url": "https://jobs.ashbyhq.com/beam-up",
+            "scraper": "ASHBYHQ",
+            "company_url": "https://jobs.ashbyhq.com/beam-up",
+            "category": "ai",
+            "enabled": true,
+            "headless": true
         }
     ]
 }
