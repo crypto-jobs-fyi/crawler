@@ -19,6 +19,12 @@
             "link": "https://www.google.com/about/careers/applications/jobs/results/90053169102365382-software-engineer-threat-intelligence-deepmind?company=DeepMind&utm_source=deepmind&utm_medium=partner-site&src=Online/Google+Website/deepmind"
         },
         {
+            "company": "deepmind",
+            "title": "Senior Research Scientist, DeepMind",
+            "location": "New York, NY, USA",
+            "link": "https://www.google.com/about/careers/applications/jobs/results/80511469757571782-senior-research-scientist-deepmind?company=DeepMind&utm_source=deepmind&utm_medium=partner-site&src=Online/Google+Website/deepmind"
+        },
+        {
             "company": "SpaceXSI",
             "title": "Field Engineer - ASEAN",
             "location": "Singapore",
@@ -68,9 +74,27 @@
         },
         {
             "company": "SpaceXSI",
+            "title": "Buyer, Construction (SpaceXSI)",
+            "location": "Memphis, TN",
+            "link": "https://boards.greenhouse.io/spacex/jobs/9000933002"
+        },
+        {
+            "company": "SpaceXSI",
             "title": "Sourcing Specialist, Construction (SpaceXSI)",
             "location": "Memphis, TN",
             "link": "https://boards.greenhouse.io/spacex/jobs/8997577002"
+        },
+        {
+            "company": "SpaceXSI",
+            "title": "Barista",
+            "location": "Memphis, TN",
+            "link": "https://boards.greenhouse.io/spacex/jobs/8969867002"
+        },
+        {
+            "company": "enjins",
+            "title": "Working Student (AI Engineering)",
+            "location": "North Holland Netherlands Amsterdam",
+            "link": "https://apply.workable.com/enjins/j/AA94D991F7/"
         },
         {
             "company": "nebius",
@@ -98,6 +122,12 @@
         },
         {
             "company": "nebius",
+            "title": "Financial Controller",
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=5080508101"
+        },
+        {
+            "company": "nebius",
             "title": "People Systems Administrator",
             "location": "US",
             "link": "https://careers.nebius.com/job?gh_jid=5073258101"
@@ -110,15 +140,39 @@
         },
         {
             "company": "nebius",
+            "title": "Senior Business and Data Analyst",
+            "location": "Tel Aviv",
+            "link": "https://careers.nebius.com/job?gh_jid=5054481101"
+        },
+        {
+            "company": "nebius",
+            "title": "Senior Customer AI Engineer - Token Factory",
+            "location": "Remote - US",
+            "link": "https://careers.nebius.com/job?gh_jid=5082350101"
+        },
+        {
+            "company": "nebius",
             "title": "Senior Recruiting Coordinator",
             "location": "London",
             "link": "https://careers.nebius.com/job?gh_jid=5087349101"
         },
         {
             "company": "nebius",
+            "title": "Technical Product Marketing Manager",
+            "location": "US",
+            "link": "https://careers.nebius.com/job?gh_jid=5082351101"
+        },
+        {
+            "company": "nebius",
             "title": "Warehouse Logistics Specialist",
             "location": "New Jersey",
             "link": "https://careers.nebius.com/job?gh_jid=5078655101"
+        },
+        {
+            "company": "oxylabs",
+            "title": "Technical Customer Success Specialist (Day shift)",
+            "location": "Vilnius, Oxylabs",
+            "link": "https://career.oxylabs.io/job/7bb46a5d/technical-customer-success-specialist-day-shift"
         },
         {
             "company": "c3.ai",
@@ -131,6 +185,12 @@
             "title": "Software Engineer - Customer Support",
             "location": "Guadalajara, Jalisco, Mexico",
             "link": "https://c3.ai/job-description/8760346002?gh_jid=8760346002"
+        },
+        {
+            "company": "soundhound",
+            "title": "Senior Accountant",
+            "location": "US (remote) \u2022 Remote",
+            "link": "https://jobs.gem.com/soundhound/am9icG9zdDrZfWBsaHgimX-FIEh_OyCB"
         },
         {
             "company": "hightouch",
@@ -155,6 +215,12 @@
             "title": "Forward Deployed Engineer - Banking",
             "location": "London",
             "link": "https://app.nodi.global/jobs/public/9a0cda92-62eb-4e4b-a17b-926577c87d42?utm_source=career_page&utm_medium=board"
+        },
+        {
+            "company": "Lumenalta",
+            "title": "Databricks Platform Engineer",
+            "location": "Remote",
+            "link": "https://lumenalta.com/jobs/dev-ops-engineer-databricks-platform-engineer-922"
         },
         {
             "company": "Gallatin",
@@ -241,6 +307,12 @@
             "link": "https://jobs.ashbyhq.com/poolside/ba9b4272-c37e-4da7-b1e2-2d12e8f33c29"
         },
         {
+            "company": "pangram.com",
+            "title": "Senior DevOps Engineer",
+            "location": "New York City",
+            "link": "https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6"
+        },
+        {
             "company": "modal.com",
             "title": "Revenue Accountant",
             "location": "San Francisco",
@@ -279,20 +351,14 @@
         {
             "company": "legora.com",
             "title": "Revenue Operations Manager, Field Operations",
-            "location": "London",
-            "link": "https://jobs.ashbyhq.com/legora/766a7f00-7836-497d-b8f9-24cd1454a6ff"
-        },
-        {
-            "company": "legora.com",
-            "title": "Revenue Operations Manager, Field Operations",
             "location": "New York City",
             "link": "https://jobs.ashbyhq.com/legora/00820aef-2db0-4bc6-82ce-44b9d2bdf677"
         },
         {
             "company": "legora.com",
-            "title": "Revenue Operations Manager, Field Operations - SMB",
-            "location": "Stockholm HQ",
-            "link": "https://jobs.ashbyhq.com/legora/d18b37e3-7f22-4f61-9b1c-480ef0a965e9"
+            "title": "Revenue Operations Manager, Field Operations",
+            "location": "London",
+            "link": "https://jobs.ashbyhq.com/legora/766a7f00-7836-497d-b8f9-24cd1454a6ff"
         },
         {
             "company": "legora.com",
@@ -302,21 +368,9 @@
         },
         {
             "company": "legora.com",
-            "title": "Technical Delivery Lead, EMEA",
-            "location": "London",
-            "link": "https://jobs.ashbyhq.com/legora/4c534493-f8c2-4489-9663-8f53c70448d6"
-        },
-        {
-            "company": "legora.com",
-            "title": "Technical Delivery Lead, EMEA",
-            "location": "Paris",
-            "link": "https://jobs.ashbyhq.com/legora/200336e6-da79-4d33-abc6-c4fa26b4bbd5"
-        },
-        {
-            "company": "legora.com",
-            "title": "Technical Delivery Lead, EMEA",
-            "location": "Milan",
-            "link": "https://jobs.ashbyhq.com/legora/c0c0062b-f58a-4b38-a54c-276a5261e53d"
+            "title": "Revenue Operations Manager, Field Operations - SMB",
+            "location": "Stockholm HQ",
+            "link": "https://jobs.ashbyhq.com/legora/d18b37e3-7f22-4f61-9b1c-480ef0a965e9"
         },
         {
             "company": "legora.com",
@@ -338,9 +392,51 @@
         },
         {
             "company": "legora.com",
+            "title": "Technical Delivery Lead, EMEA",
+            "location": "Paris",
+            "link": "https://jobs.ashbyhq.com/legora/200336e6-da79-4d33-abc6-c4fa26b4bbd5"
+        },
+        {
+            "company": "legora.com",
+            "title": "Technical Delivery Lead, EMEA",
+            "location": "Milan",
+            "link": "https://jobs.ashbyhq.com/legora/c0c0062b-f58a-4b38-a54c-276a5261e53d"
+        },
+        {
+            "company": "legora.com",
+            "title": "Technical Delivery Lead, EMEA",
+            "location": "London",
+            "link": "https://jobs.ashbyhq.com/legora/4c534493-f8c2-4489-9663-8f53c70448d6"
+        },
+        {
+            "company": "legora.com",
             "title": "Director of Revenue - BDR",
             "location": "Denver",
             "link": "https://jobs.ashbyhq.com/legora/5b7815ee-f919-4aef-b162-6c42a4c3fe50"
+        },
+        {
+            "company": "legora.com",
+            "title": "GTM Associate - Paris",
+            "location": "Paris",
+            "link": "https://jobs.ashbyhq.com/legora/f82e126d-6eb3-4cdc-9adb-f98a67dfb817"
+        },
+        {
+            "company": "legora.com",
+            "title": "GTM Manager - Public Sector",
+            "location": "London",
+            "link": "https://jobs.ashbyhq.com/legora/e640d4e2-0a66-47e3-9d5b-7515034a8f7f"
+        },
+        {
+            "company": "legora.com",
+            "title": "GTM Team Lead - FSI, Northern EU",
+            "location": "Stockholm HQ",
+            "link": "https://jobs.ashbyhq.com/legora/aee9300a-6a7d-4cd3-84f6-dd09506a8bce"
+        },
+        {
+            "company": "legora.com",
+            "title": "GTM Team Lead - Northern EU",
+            "location": "Stockholm HQ",
+            "link": "https://jobs.ashbyhq.com/legora/f9397a8d-3eaf-4e8c-a530-f08affa28057"
         },
         {
             "company": "legora.com",
@@ -350,15 +446,39 @@
         },
         {
             "company": "perplexityai",
-            "title": "Commercial Account Executive",
-            "location": "Austin",
-            "link": "https://jobs.ashbyhq.com/Perplexity/bc417600-17a8-4af7-b8e7-c7f8316a10d4"
+            "title": "Engineering Manager (Agent Engine)",
+            "location": "San Francisco",
+            "link": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
+        },
+        {
+            "company": "perplexityai",
+            "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+            "location": "San Francisco",
+            "link": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
+        },
+        {
+            "company": "perplexityai",
+            "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+            "location": "San Francisco; Washington D.C.",
+            "link": "https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725"
+        },
+        {
+            "company": "perplexityai",
+            "title": "AI Insights Lead",
+            "location": "San Francisco; New York City",
+            "link": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
         },
         {
             "company": "perplexityai",
             "title": "Commercial Account Executive",
             "location": "New York City",
             "link": "https://jobs.ashbyhq.com/Perplexity/073ac241-0218-40c6-a250-bb03394236e5"
+        },
+        {
+            "company": "perplexityai",
+            "title": "Commercial Account Executive",
+            "location": "Austin",
+            "link": "https://jobs.ashbyhq.com/Perplexity/bc417600-17a8-4af7-b8e7-c7f8316a10d4"
         },
         {
             "company": "perplexityai",
@@ -371,6 +491,12 @@
             "title": "Regional Sales Director, Enterprise Expansion",
             "location": "San Francisco; Austin; New York City",
             "link": "https://jobs.ashbyhq.com/Perplexity/d11aa34e-9b71-4246-a528-bc8ee1d87f66"
+        },
+        {
+            "company": "langchain",
+            "title": "Senior Software Engineer, Database Query Performance (SmithDB)",
+            "location": "Remote - Europe",
+            "link": "https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b"
         },
         {
             "company": "langchain",
@@ -453,12 +579,6 @@
         {
             "company": "Crusoe",
             "title": "Senior Manager, Strategic Finance \u2013 Managed AI",
-            "location": "Sunnyvale, CA - US",
-            "link": "https://jobs.ashbyhq.com/Crusoe/5deef373-a05c-4c93-9d0b-5869894a0ad4"
-        },
-        {
-            "company": "Crusoe",
-            "title": "Senior Manager, Strategic Finance \u2013 Managed AI",
             "location": "San Francisco, CA - US",
             "link": "https://jobs.ashbyhq.com/Crusoe/790a1eb6-1b9d-4b8a-ab8c-28ef8c05f6f9"
         },
@@ -467,6 +587,12 @@
             "title": "Senior Manager, Strategic Finance \u2013 Managed AI",
             "location": "Bellevue, WA - US",
             "link": "https://jobs.ashbyhq.com/Crusoe/adc96508-41f7-4ca5-bb9c-79019334d974"
+        },
+        {
+            "company": "Crusoe",
+            "title": "Senior Manager, Strategic Finance \u2013 Managed AI",
+            "location": "Sunnyvale, CA - US",
+            "link": "https://jobs.ashbyhq.com/Crusoe/5deef373-a05c-4c93-9d0b-5869894a0ad4"
         },
         {
             "company": "Crusoe",
@@ -517,12 +643,6 @@
             "link": "https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a"
         },
         {
-            "company": "sesame",
-            "title": "Director, Supply Operations",
-            "location": "San Francisco; Bellevue",
-            "link": "https://jobs.ashbyhq.com/sesame/1331ecf2-7efb-48b9-b938-c7961dff0e30"
-        },
-        {
             "company": "elevenlabs",
             "title": "Corporate Development",
             "location": "US; San Francisco",
@@ -539,6 +659,18 @@
             "title": "Senior Cloud Security Engineer",
             "location": "US (Remote)",
             "link": "https://jobs.ashbyhq.com/temporal/40ec7dd8-4b94-43da-b0aa-03af1fc7751c"
+        },
+        {
+            "company": "mistral",
+            "title": "Procurement Category Manager, GPU as a Service",
+            "location": "Paris; London",
+            "link": "https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab"
+        },
+        {
+            "company": "mistral",
+            "title": "Technical Recruiter, APAC",
+            "location": "Singapore",
+            "link": "https://jobs.ashbyhq.com/mistral.ai/69e04ad2-f097-4b6d-a477-f9070c67ad16"
         },
         {
             "company": "mistral",
@@ -620,6 +752,24 @@
         },
         {
             "company": "n8n",
+            "title": "GTM Strategy & Operations Manager, EMEA",
+            "location": "Germany; Albania; Austria; Belgium; Bosnia; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; London, UK; Netherlands; Norway; Poland; Portugal; Serbia; Slovenia; Spain; UK",
+            "link": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9"
+        },
+        {
+            "company": "n8n",
+            "title": "GTM Strategy & Operations Manager, Post-Sales",
+            "location": "Berlin, Germany; Albania; Austria; Belgium; Bosnia; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; Germany; Greece; Hungary; Ireland; Latvia; Lithuania; London, UK; Netherlands; Norway; Poland; Portugal; Serbia; Slovenia; Spain; UK",
+            "link": "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b"
+        },
+        {
+            "company": "n8n",
+            "title": "Head of Pricing (East Coast Based)",
+            "location": "New York, US; Boston, Massachusetts, US",
+            "link": "https://jobs.ashbyhq.com/n8n/80fc41ab-9e52-48a7-8cc2-75dd56ee62bc"
+        },
+        {
+            "company": "n8n",
             "title": "Talent Operations & Enablement Partner",
             "location": "Germany; Austria; Belgium; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Netherlands; Poland; Portugal; Serbia; Slovenia; Spain; UK",
             "link": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d"
@@ -635,6 +785,12 @@
             "title": "Low-touch Customer Success Manager - Remote (US Central)",
             "location": "Texas, US; Illinois, US",
             "link": "https://jobs.ashbyhq.com/n8n/4b44cb99-be47-425c-bba6-8f9976c71ca8"
+        },
+        {
+            "company": "n8n",
+            "title": "Senior Customer Success Manager - French speaking (Remote)",
+            "location": "Germany; Albania; Austria; Belgium; Bosnia; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; Finland; Greece; Hungary; Ireland; Kosovo; Latvia; Lithuania; Netherlands; Norway; Poland; Portugal; Serbia; Slovakia; Slovenia; Spain; UK",
+            "link": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776"
         },
         {
             "company": "turbopuffer",
@@ -705,14 +861,14 @@
         {
             "company": "harvey",
             "title": "Data Operations Engineer",
-            "location": "Remote",
-            "link": "https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4"
+            "location": "New York",
+            "link": "https://jobs.ashbyhq.com/harvey/43c53e4d-2808-4f2a-a542-dc9501daf1a0"
         },
         {
             "company": "harvey",
             "title": "Data Operations Engineer",
-            "location": "Dallas",
-            "link": "https://jobs.ashbyhq.com/harvey/4f5c1ab8-e90e-4090-ad34-746a7a49387d"
+            "location": "Remote",
+            "link": "https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4"
         },
         {
             "company": "harvey",
@@ -723,26 +879,20 @@
         {
             "company": "harvey",
             "title": "Data Operations Engineer",
-            "location": "New York",
-            "link": "https://jobs.ashbyhq.com/harvey/43c53e4d-2808-4f2a-a542-dc9501daf1a0"
-        },
-        {
-            "company": "harvey",
-            "title": "Contracts Manager",
-            "location": "Remote",
-            "link": "https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7"
-        },
-        {
-            "company": "harvey",
-            "title": "Contracts Manager",
-            "location": "San Francisco",
-            "link": "https://jobs.ashbyhq.com/harvey/cc8f74a2-19aa-4a30-b117-122c8404bc60"
+            "location": "Dallas",
+            "link": "https://jobs.ashbyhq.com/harvey/4f5c1ab8-e90e-4090-ad34-746a7a49387d"
         },
         {
             "company": "harvey",
             "title": "Contracts Manager",
             "location": "Dallas",
             "link": "https://jobs.ashbyhq.com/harvey/5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde"
+        },
+        {
+            "company": "harvey",
+            "title": "Contracts Manager",
+            "location": "San Francisco",
+            "link": "https://jobs.ashbyhq.com/harvey/cc8f74a2-19aa-4a30-b117-122c8404bc60"
         },
         {
             "company": "harvey",
@@ -758,15 +908,21 @@
         },
         {
             "company": "harvey",
-            "title": "Legal Operations Engineer",
-            "location": "San Francisco; New York",
-            "link": "https://jobs.ashbyhq.com/harvey/b0bbb813-d897-4627-905f-6352119321b7"
+            "title": "Contracts Manager",
+            "location": "Remote",
+            "link": "https://jobs.ashbyhq.com/harvey/d41d17e9-729f-4c85-9b8f-75179f88c6b7"
         },
         {
             "company": "harvey",
             "title": "Legal Operations Engineer",
             "location": "New York; San Francisco",
             "link": "https://jobs.ashbyhq.com/harvey/182d8510-61ba-412e-b9e8-2a6548fc9af2"
+        },
+        {
+            "company": "harvey",
+            "title": "Legal Operations Engineer",
+            "location": "San Francisco; New York",
+            "link": "https://jobs.ashbyhq.com/harvey/b0bbb813-d897-4627-905f-6352119321b7"
         },
         {
             "company": "harvey",
@@ -831,14 +987,14 @@
         {
             "company": "shieldai",
             "title": "Staff Systems Security Engineer",
-            "location": "Seattle, WA, US; Arlington, VA, US; Dallas, TX, US",
-            "link": "https://jobs.ashbyhq.com/shield/df28b279-6ce7-4c94-accf-9edaeae68f51"
+            "location": "Seattle, WA, US",
+            "link": "https://jobs.ashbyhq.com/shield/3fd423f0-8b7e-425b-b6a2-47ebd337c506"
         },
         {
             "company": "shieldai",
             "title": "Staff Systems Security Engineer",
-            "location": "Seattle, WA, US",
-            "link": "https://jobs.ashbyhq.com/shield/3fd423f0-8b7e-425b-b6a2-47ebd337c506"
+            "location": "Seattle, WA, US; Arlington, VA, US; Dallas, TX, US",
+            "link": "https://jobs.ashbyhq.com/shield/df28b279-6ce7-4c94-accf-9edaeae68f51"
         },
         {
             "company": "shieldai",
@@ -884,6 +1040,42 @@
         },
         {
             "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomous Pilot Integration - Emerging Domains",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/2b9a43c9-a6f3-4263-bdfe-911cb0c250b2"
+        },
+        {
+            "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomous Pilot Integration - Expeditionary",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/32f3dbb0-c385-48bf-ab8b-c99a0ce706d3"
+        },
+        {
+            "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomous Pilot Integration - Weapons",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/fe344c15-08a5-4a71-9956-4af9ba6d311c"
+        },
+        {
+            "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomous Pilot Integration*",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/50b9c11a-8f1d-4cba-8a1c-21139a5c0199"
+        },
+        {
+            "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomy Capabilities - Maritime",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/7a40c3f4-2f8f-4271-b447-d8c3892314bc"
+        },
+        {
+            "company": "shieldai",
+            "title": "Senior Software Engineer, Autonomy Capabilities - Space",
+            "location": "Arlington, VA, US; Boston, MA, US; San Diego, CA, US",
+            "link": "https://jobs.ashbyhq.com/shield/f7d7f79c-0236-4495-a23e-0b3d8f296fae"
+        },
+        {
+            "company": "shieldai",
             "title": "Engineer I, Flight Test - New Grad - 6219",
             "location": "San Diego, CA, US",
             "link": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6"
@@ -893,6 +1085,18 @@
             "title": "Engineer I, Software Test and Automation - New Grad - 6218",
             "location": "San Diego, CA, US; Arlington, VA, US",
             "link": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"
+        },
+        {
+            "company": "shieldai",
+            "title": "Engineer II, Integration - New Grad - 6202",
+            "location": "Arlington, VA, US",
+            "link": "https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989"
+        },
+        {
+            "company": "shieldai",
+            "title": "Chief of Staff",
+            "location": "Arlington, VA, US",
+            "link": "https://jobs.ashbyhq.com/shield/21cc782c-c00f-4227-a5e0-0f335ec565bb"
         },
         {
             "company": "dust",
@@ -950,7 +1154,7 @@
         },
         {
             "company": "applied_intuition",
-            "title": "Job Posting Template",
+            "title": "Founding Engineering Technician",
             "location": "Riyadh",
             "link": "https://jobs.ashbyhq.com/applied/ceabb540-1f6d-45b2-b60d-2897a3e99ef2"
         },
@@ -962,9 +1166,15 @@
         },
         {
             "company": "Lambda",
-            "title": "Software Development Engineer",
-            "location": "Bellevue Office",
-            "link": "https://jobs.ashbyhq.com/Lambda/0233ed0a-7fcb-4bf9-bbac-2b253395b681"
+            "title": "Senior Software Engineer - Billing & Payments Fraud",
+            "location": "San Francisco Office (Fremont St)",
+            "link": "https://jobs.ashbyhq.com/Lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0"
+        },
+        {
+            "company": "Lambda",
+            "title": "Staff Software Engineer - Billing & Commerce",
+            "location": "San Francisco Office (Fremont St)",
+            "link": "https://jobs.ashbyhq.com/Lambda/3b85e51c-2e57-4201-9d23-d151b4db6058"
         },
         {
             "company": "Lambda",
@@ -977,6 +1187,12 @@
             "title": "Product Content Producer - AI Cloud",
             "location": "San Francisco Office (Second St); Bellevue Office; San Jose Office (First St)",
             "link": "https://jobs.ashbyhq.com/Lambda/e6443c6f-3b70-4e11-8784-0b7f636a7407"
+        },
+        {
+            "company": "recall.ai",
+            "title": "Growth marketer for Tier 1 accounts, aka. Whale hunter [In Person, SF]",
+            "location": "San Francisco",
+            "link": "https://jobs.ashbyhq.com/recall/ebd421b3-c4cc-47b7-9910-717799eeafa4"
         },
         {
             "company": "fireworks.ai",
@@ -1016,6 +1232,18 @@
         },
         {
             "company": "harmattan-ai",
+            "title": "Automation & Industrialization Director",
+            "location": "\u00eele-de-France",
+            "link": "https://jobs.ashbyhq.com/harmattan-ai/2cbe53cd-8dd8-4c3f-a061-4e860229809c"
+        },
+        {
+            "company": "harmattan-ai",
+            "title": "Logistics Coordinator",
+            "location": "Riyadh",
+            "link": "https://jobs.ashbyhq.com/harmattan-ai/aed520ab-9a32-4617-b03b-d8bfd7590643"
+        },
+        {
+            "company": "harmattan-ai",
             "title": "Global Sourcing Manager",
             "location": "Paris",
             "link": "https://jobs.ashbyhq.com/harmattan-ai/877b1275-108c-4f68-aa55-52fdda05c55b"
@@ -1028,7 +1256,7 @@
         },
         {
             "company": "inworld-ai",
-            "title": "Product Lead, AI - USA",
+            "title": "Product Lead, Interaction Models - USA",
             "location": "Mountain View, California, USA",
             "link": "https://jobs.ashbyhq.com/inworld-ai/4a349d0f-2132-4d20-9020-dca600276cd6"
         },
@@ -1093,6 +1321,18 @@
             "link": "https://jobs.ashbyhq.com/outtake/139b72a3-f49e-41e1-bcef-4a958262ae74"
         },
         {
+            "company": "firecrawl",
+            "title": "GTM Engineer",
+            "location": "San Francisco, CA",
+            "link": "https://jobs.ashbyhq.com/firecrawl/f2e77dcc-0198-4bd2-bdc0-f9463da7792a"
+        },
+        {
+            "company": "firecrawl",
+            "title": "Sales Engineer",
+            "location": "San Francisco, CA",
+            "link": "https://jobs.ashbyhq.com/firecrawl/d35c74ec-bd98-485f-81e7-663cfe2d5dc3"
+        },
+        {
             "company": "granola.ai",
             "title": "Field Marketing Manager (San Francisco)",
             "location": "San Francisco Office",
@@ -1117,6 +1357,24 @@
             "link": "https://jobs.ashbyhq.com/fal-ai/ed0b6d3d-a010-44bc-8ca2-e925601b0c57"
         },
         {
+            "company": "usepylon.com",
+            "title": "Customer Marketing Manager",
+            "location": "San Francisco; New York",
+            "link": "https://jobs.ashbyhq.com/pylon-labs/ee3cc004-f385-4a31-8f5f-93efdc435aad"
+        },
+        {
+            "company": "usepylon.com",
+            "title": "Integrated Campaigns Manager",
+            "location": "San Francisco; New York",
+            "link": "https://jobs.ashbyhq.com/pylon-labs/d8a73818-eaf4-465b-ac4f-122adbd65a82"
+        },
+        {
+            "company": "usepylon.com",
+            "title": "Social + Brand Marketing Lead",
+            "location": "San Francisco; New York",
+            "link": "https://jobs.ashbyhq.com/pylon-labs/9e2f17b6-37a6-4a95-afbf-d88974e757ca"
+        },
+        {
             "company": "WisprFlow",
             "title": "Product Lead - Core Product",
             "location": "San Francisco",
@@ -1133,6 +1391,24 @@
             "title": "Forward Deployed Engineer - Switzerland",
             "location": "Lausanne; Zurich",
             "link": "https://jobs.ashbyhq.com/neuralconcept/534580d2-7848-431e-9a42-b0d53187f4f5"
+        },
+        {
+            "company": "Nexaminds",
+            "title": "Sr. Data Analytics  Engineer",
+            "location": "Mexico",
+            "link": "https://nexaminds.ai/careers?gh_jid=5338575007"
+        },
+        {
+            "company": "Nexaminds",
+            "title": "Senior Software Engineer (.NET / C#)",
+            "location": "Mexico",
+            "link": "https://nexaminds.ai/careers?gh_jid=5333704007"
+        },
+        {
+            "company": "ai71",
+            "title": "Software Engineer - Backend",
+            "location": "Abu Dhabi, UAE",
+            "link": "https://job-boards.eu.greenhouse.io/ai71ai/jobs/5089952101"
         },
         {
             "company": "anthropic",
@@ -1160,9 +1436,39 @@
         },
         {
             "company": "anthropic",
+            "title": "Strategic Sourcing Business Partner, Life Sciences",
+            "location": "San Francisco, CA; Seattle, WA",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
+        },
+        {
+            "company": "anthropic",
+            "title": "Commercial Counsel, EMEA",
+            "location": "Dublin, IE",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+        },
+        {
+            "company": "anthropic",
             "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
             "location": "New York City, NY; San Francisco, CA; Seattle, WA",
             "link": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008"
+        },
+        {
+            "company": "anthropic",
+            "title": "Commercial Counsel, Japan",
+            "location": "Tokyo, Japan",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008"
+        },
+        {
+            "company": "anthropic",
+            "title": "Compute & Infrastructure Counsel, Hardware",
+            "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+        },
+        {
+            "company": "anthropic",
+            "title": "Legal Program Manager, AI Model Development",
+            "location": "San Francisco, CA | New York City, NY",
+            "link": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008"
         },
         {
             "company": "anthropic",
@@ -1220,9 +1526,51 @@
         },
         {
             "company": "scaleai",
+            "title": "Head of Commercial Operations",
+            "location": "San Francisco, CA",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4766925005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Strategic Projects Lead, Finance Superintelligence",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Strategic Projects Lead, Legal Superintelligence",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Strategic Projects Lead, Scientific Superintelligence",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005"
+        },
+        {
+            "company": "scaleai",
+            "title": "Strategic Projects Lead, Superintelligence",
+            "location": "San Francisco, CA; New York, NY",
+            "link": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005"
+        },
+        {
+            "company": "scaleai",
             "title": "Head of Mission Success",
             "location": "Washington, DC",
             "link": "https://job-boards.greenhouse.io/scaleai/jobs/4766564005"
+        },
+        {
+            "company": "machinify",
+            "title": "Content Innovation, Claims Editing  - NY Medicaid (Multiple Levels)",
+            "location": "Remote - US",
+            "link": "https://job-boards.greenhouse.io/machinifyinc/jobs/4454568009"
         },
         {
             "company": "assemblyai",
@@ -1268,6 +1616,18 @@
         },
         {
             "company": "glean",
+            "title": "Partner Manager, Japan",
+            "location": "Remote - Japan",
+            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4767037005"
+        },
+        {
+            "company": "glean",
+            "title": "Commercial Account Executive",
+            "location": "Amsterdam, Netherlands",
+            "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4766480005"
+        },
+        {
+            "company": "glean",
             "title": "Regional Sales Manager, Enterprise Install Base (Remote, East & Central)",
             "location": "Remote - US",
             "link": "https://job-boards.greenhouse.io/gleanwork/jobs/4764837005"
@@ -1286,15 +1646,15 @@
         },
         {
             "company": "harness.io",
-            "title": "Deployment Strategist",
-            "location": "U.S. (Remote)",
-            "link": "https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007"
-        },
-        {
-            "company": "harness.io",
             "title": "AI Applied Engineer",
             "location": "U.S. (Remote)",
             "link": "https://www.harness.io/company/jobs/apply?gh_jid=5336506007&gh_jid=5336506007"
+        },
+        {
+            "company": "harness.io",
+            "title": "Forward Deployed Engineer (Implementation Engineering)",
+            "location": "Indianapolis, Indiana, US; Ohio, US",
+            "link": "https://www.harness.io/company/jobs/apply?gh_jid=5338764007&gh_jid=5338764007"
         },
         {
             "company": "browserbase",
@@ -1316,6 +1676,12 @@
         },
         {
             "company": "Box",
+            "title": "Senior Engineering Manager, Desktop",
+            "location": "Redwood City, CA",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8512848"
+        },
+        {
+            "company": "Box",
             "title": "Technical Accounting Manager",
             "location": "Chicago, IL",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8509780"
@@ -1334,15 +1700,51 @@
         },
         {
             "company": "Box",
+            "title": "Enterprise Account Executive",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8510390"
+        },
+        {
+            "company": "Box",
+            "title": "Enterprise Account Executive (Finance)",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8493935"
+        },
+        {
+            "company": "Box",
+            "title": "Enterprise Account Executive (Osaka)",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8500483"
+        },
+        {
+            "company": "Box",
+            "title": "Enterprise Account Executive (Public Sector)",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8512529"
+        },
+        {
+            "company": "Box",
             "title": "Mid Market Account Executive, Nordics or Benelux",
             "location": "London",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8511221"
         },
         {
             "company": "Box",
+            "title": "Channel Account Manager (Distributor)",
+            "location": "Japan",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8508393"
+        },
+        {
+            "company": "Box",
             "title": "Senior Partner Sales Account Executive",
             "location": "Paris, France",
             "link": "https://job-boards.greenhouse.io/boxinc/jobs/8446923"
+        },
+        {
+            "company": "Box",
+            "title": "Team Manager, Mid-Market Sales",
+            "location": "Austin, Texas, US",
+            "link": "https://job-boards.greenhouse.io/boxinc/jobs/8397142"
         },
         {
             "company": "anybotics",
